@@ -1,0 +1,157 @@
+import { readFileSync } from 'node:fs';
+import { AREA, CRITERIA } from './config.mjs';
+
+// ---------- HTTP ----------
+const UA =
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export function makeHttp(stats) {
+  async function get(url, { json = false, headers = {}, tries = 3 } = {}) {
+    let lastErr;
+    for (let i = 0; i < tries; i++) {
+      try {
+        const ctl = new AbortController();
+        const t = setTimeout(() => ctl.abort(), 30000);
+        const r = await fetch(url, {
+          signal: ctl.signal,
+          headers: {
+            'User-Agent': UA,
+            'Accept-Language': 'nl-BE,nl;q=0.9,en;q=0.8',
+            Accept: json ? 'application/json, text/plain, */*' : 'text/html,application/xhtml+xml,*/*;q=0.8',
+            ...headers,
+          },
+        });
+        clearTimeout(t);
+        stats.requests++;
+        if (r.status === 403 || r.status === 429 || r.status === 401) {
+          throw Object.assign(new Error(`HTTP ${r.status} (blocked?) ${url}`), { blocked: true });
+        }
+        if (!r.ok) throw new Error(`HTTP ${r.status} ${url}`);
+        const body = json ? await r.json() : await r.text();
+        await sleep(400 + Math.random() * 600);
+        return body;
+      } catch (e) {
+        lastErr = e;
+        if (e.blocked && i >= 1) break;
+        await sleep(1500 * (i + 1));
+      }
+    }
+    throw lastErr;
+  }
+  return {
+    text: (u, o) => get(u, o),
+    json: (u, o) => get(u, { ...o, json: true }),
+  };
+}
+
+// Run fn over items with limited concurrency.
+export async function pool(items, n, fn) {
+  const out = [];
+  let i = 0;
+  async function worker() {
+    while (i < items.length) {
+      const idx = i++;
+      try {
+        out[idx] = await fn(items[idx], idx);
+      } catch (e) {
+        out[idx] = { error: String(e.message || e) };
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: n }, worker));
+  return out;
+}
+
+// ---------- text helpers ----------
+export const clean = (s) => (s || '').replace(/\s+/g, ' ').trim();
+export function num(s) {
+  if (s === null || s === undefined || s === '') return null;
+  if (typeof s === 'number') return Number.isFinite(s) ? s : null;
+  const m = String(s).replace(/\u00a0/g, ' ').match(/-?\d[\d.\s]*(?:,\d+)?/);
+  if (!m) return null;
+  const v = parseFloat(m[0].replace(/[\s.]/g, '').replace(',', '.'));
+  return Number.isFinite(v) ? v : null;
+}
+export const slug = (s) =>
+  (s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
+export function normEpc(label) {
+  if (!label) return null;
+  const m = String(label).toUpperCase().replace('PLUS', '+').match(/A\+\+|A\+|[A-G]/);
+  return m ? m[0] : null;
+}
+
+// Address key used to merge the same house across sites and to store marks.
+export function addressKey(street, number, postcode) {
+  if (!street || !postcode) return null;
+  const st = slug(street).replace(/-/g, '');
+  const no = String(number || '').toLowerCase().match(/\d+/);
+  if (!no) return null;
+  return `${st}|${no[0]}|${postcode}`;
+}
+
+// ---------- geo ----------
+const STATIONS = JSON.parse(readFileSync(new URL('./stations.json', import.meta.url)));
+const R = 6371;
+const rad = (d) => (d * Math.PI) / 180;
+export function km(a, b, c, d) {
+  const h = Math.sin(rad(c - a) / 2) ** 2 + Math.cos(rad(a)) * Math.cos(rad(c)) * Math.sin(rad(d - b) / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+export function bearing(a, b, c, d) {
+  const y = Math.sin(rad(d - b)) * Math.cos(rad(c));
+  const x = Math.cos(rad(a)) * Math.sin(rad(c)) - Math.sin(rad(a)) * Math.cos(rad(c)) * Math.cos(rad(d - b));
+  let br = (Math.atan2(y, x) * 180) / Math.PI;
+  if (br > 180) br -= 360;
+  return br;
+}
+export function nearestStation(lat, lng) {
+  let best = null;
+  for (const [name, a, b] of STATIONS) {
+    const d = km(lat, lng, a, b);
+    if (!best || d < best.km) best = { name, km: d };
+  }
+  return { name: best.name, km: Math.round(best.km * 10) / 10 };
+}
+export function geoInfo(lat, lng) {
+  const [cl, cg] = AREA.center;
+  const d = km(cl, cg, lat, lng);
+  const br = bearing(cl, cg, lat, lng);
+  const inArea = d <= AREA.nearKm || (d <= AREA.maxKm && br >= AREA.minBearing && br <= AREA.maxBearing);
+  return { leuvenKm: Math.round(d * 10) / 10, bearing: Math.round(br), inArea, station: nearestStation(lat, lng) };
+}
+
+// ---------- criteria ----------
+// Returns null when the listing passes, otherwise the reason it was dropped.
+export function rejectReason(l) {
+  if (!l.price) return 'no price';
+  if (l.price > CRITERIA.maxPrice || l.price < CRITERIA.minPrice) return 'price';
+  if (!['house', 'apartment'].includes(l.type)) return 'type';
+  if (l.bedrooms != null && l.bedrooms < CRITERIA.minBedrooms) return 'bedrooms';
+  if (l.postcode && AREA.excludePostcodes.includes(l.postcode)) return 'area';
+  if (l.lat == null || l.lng == null) return 'no location';
+  if (!l.geo.inArea) return 'area';
+  if (l.geo.station.km > CRITERIA.maxStationKm) return 'station';
+  const epcOk = l.epc ? CRITERIA.epcLabels.includes(l.epc) : l.epcKwh != null && l.epcKwh <= CRITERIA.maxEpcKwh;
+  if (!epcOk) return 'epc';
+  if (l.isNew) return 'new build';
+  if (l.year && l.year > CRITERIA.maxBuildYear) return 'new build';
+  if (l.type === 'house' && CRITERIA.houseNeedsGarden) {
+    const garden = l.hasGarden === true || (l.garden || 0) > 0 || (l.hasGarden == null && (l.plot || 0) >= CRITERIA.minHousePlot);
+    if (!garden) return 'no garden';
+  }
+  return null;
+}
+
+export function finalize(l) {
+  l.epc = normEpc(l.epc);
+  if (l.lat != null && l.lng != null) l.geo = geoInfo(l.lat, l.lng);
+  l.key = addressKey(l.street, l.number, l.postcode) || `${l.source}:${l.sourceId}`;
+  return l;
+}

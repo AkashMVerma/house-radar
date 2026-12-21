@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>House Radar</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 15 16 5l12 10v12H20v-8h-8v8H4z' fill='%231f6f5c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12H20v-8h-8v8H4z"/></svg>
+      <div>
+        <h1>House Radar</h1>
+        <p id="updated">Loading…</p>
+      </div>
+    </div>
+    <button id="settingsBtn" class="ghost" aria-label="Settings">Settings</button>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <nav class="tabs" role="tablist">
+    <button data-tab="best" class="on">Best matches</button>
+    <button data-tab="new">New</button>
+    <button data-tab="liked">Liked</button>
+    <button data-tab="hidden">Not interested</button>
+  </nav>
+
+  <section class="controls">
+    <div class="seg" id="typeSeg">
+      <button data-type="all" class="on">All</button>
+      <button data-type="house">Houses</button>
+      <button data-type="apartment">Apartments</button>
+    </div>
+    <label>Max € <input id="maxPrice" type="number" step="5000" inputmode="numeric"></label>
+    <label>Sort
+      <select id="sort">
+        <option value="match">Match</option>
+        <option value="new">Newest</option>
+        <option value="price">Price</option>
+        <option value="station">Station distance</option>
+      </select>
+    </label>
+    <span id="count" class="muted"></span>
+  </section>
+
+  <main id="list" class="list"></main>
+
+  <footer class="foot">
+    <div id="sources"></div>
+    <p class="muted">Area: north to east of Leuven up to ~45 km (towards Mol). Price ≤ €480k, EPC A–C, 2+ bedrooms, built 2024 or earlier, houses with a garden, station ≤ 10 km in a straight line. "Match" compares each listing with the ones you two liked.</p>
+  </footer>
+
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>Settings</h2>
+      <p class="muted">Marks are saved in your private <code>house-radar-marks</code> repository, so you both see the same likes. Each phone needs the access key once.</p>
+      <label>Your name <input id="whoInput" placeholder="Akash"></label>
+      <label>GitHub access key <input id="tokenInput" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+      <details>
+        <summary>How to make the access key</summary>
+        <ol>
+          <li>On GitHub: Settings › Developer settings › Fine-grained personal access tokens › Generate new token.</li>
+          <li>Repository access: <b>Only select repositories</b> → <code>house-radar-marks</code>.</li>
+          <li>Permissions › Repository › <b>Contents: Read and write</b>. Nothing else.</li>
+          <li>Generate, copy, and paste it here. It stays on this phone only.</li>
+        </ol>
+      </details>
+      <menu>
+        <button value="cancel" class="ghost">Close</button>
+        <button id="saveSettings" value="save">Save</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

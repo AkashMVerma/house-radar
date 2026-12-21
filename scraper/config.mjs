@@ -1,0 +1,64 @@
+// Search settings for House Radar. Edit these and the next run picks them up.
+
+export const CRITERIA = {
+  maxPrice: 480000,
+  minPrice: 50000,
+  minBedrooms: 2,
+  epcLabels: ['A++', 'A+', 'A', 'B', 'C'], // also accepts energy score <= maxEpcKwh when no label
+  maxEpcKwh: 300,
+  maxBuildYear: 2024, // "not younger than 2 years": built 2024 or earlier
+  maxStationKm: 10, // straight-line km to the nearest served train station
+  houseNeedsGarden: true, // houses need a garden (any size); apartments don't
+  minHousePlot: 250, // if a house's garden flag is unknown, a plot this big counts as having one
+};
+
+// Area: Leuven towards Mol. Kept: within maxKm of Leuven AND bearing between
+// minBearing and maxBearing (0 = north, 90 = east), or anything within nearKm of Leuven.
+export const AREA = {
+  center: [50.8798, 4.7005], // Leuven station
+  maxKm: 47,
+  nearKm: 6,
+  minBearing: -15,
+  maxBearing: 100,
+  excludePostcodes: ['3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350'],
+};
+
+// Postcodes in the search area, with a town name (used for Immoweb, Century 21 and Realo).
+export const POSTCODES = {
+  '3000': 'leuven', '3001': 'heverlee', '3010': 'kessel-lo', '3012': 'wilsele', '3018': 'wijgmaal',
+  '3020': 'herent', '3110': 'rotselaar', '3111': 'wezemaal', '3118': 'werchter', '3120': 'tremelo',
+  '3128': 'baal', '3130': 'begijnendijk', '3200': 'aarschot', '3201': 'langdorp', '3202': 'rillaar',
+  '3210': 'lubbeek', '3211': 'binkom', '3212': 'pellenberg', '3220': 'holsbeek', '3221': 'nieuwrode',
+  '3270': 'scherpenheuvel', '3271': 'zichem', '3272': 'testelt', '3290': 'diest', '3293': 'kaggevinne',
+  '3294': 'molenstede', '3380': 'glabbeek', '3381': 'kapellen', '3384': 'attenrode', '3390': 'tielt-winge',
+  '3391': 'meensel-kiezegem', '3460': 'bekkevoort', '3461': 'molenbeek-wersbeek', '3470': 'kortenaken',
+  '3471': 'hoeleden', '3472': 'kersbeek-miskom', '3473': 'waanrode', '2220': 'heist-op-den-berg',
+  '2221': 'booischot', '2222': 'itegem', '2223': 'schriek', '2230': 'herselt', '2235': 'hulshout',
+  '2250': 'olen', '2260': 'westerlo', '2270': 'herenthout', '2400': 'mol', '2430': 'laakdal',
+  '2431': 'veerle', '2440': 'geel', '2450': 'meerhout', '2490': 'balen', '2491': 'olmen',
+  '3545': 'halen', '3540': 'herk-de-stad', '3560': 'lummen', '3580': 'beringen', '3581': 'beverlo',
+  '3582': 'koersel', '3583': 'paal', '3945': 'ham', '3980': 'tessenderlo',
+};
+
+export const IMMOSCOOP_MUNICIPALITIES = [
+  'LEUVEN', 'HERENT', 'ROTSELAAR', 'TREMELO', 'BEGIJNENDIJK', 'AARSCHOT', 'LUBBEEK', 'HOLSBEEK',
+  'SCHERPENHEUVEL_ZICHEM', 'DIEST', 'GLABBEEK', 'TIELT_WINGE', 'BEKKEVOORT', 'KORTENAKEN',
+  'HEIST_OP_DEN_BERG', 'HERSELT', 'HULSHOUT', 'WESTERLO', 'HERENTHOUT', 'OLEN', 'GEEL', 'LAAKDAL',
+  'MEERHOUT', 'MOL', 'BALEN', 'TESSENDERLO', 'HAM', 'BERINGEN', 'HALEN', 'HERK_DE_STAD', 'LUMMEN',
+];
+
+export const ZIMMO_PROVINCES = ['vlaams-brabant', 'antwerpen', 'limburg'];
+
+// ERA's own municipality ids (only these are known; ERA listings also show up on the portals).
+export const ERA_MUNICIPALITIES = [163, 464, 378, 394, 596, 373, 488, 285, 649, 610, 202, 348, 203];
+
+// Each source can be switched off here.
+export const SOURCES = {
+  immoweb: true,
+  zimmo: true,
+  immoscoop: true,
+  realo: true,
+  century21: true,
+  heylen: true,
+  era: true,
+};

@@ -1,0 +1,14 @@
+{
+  "name": "house-radar",
+  "private": true,
+  "type": "module",
+  "description": "Daily search for houses between Leuven and Mol, published as a static page.",
+  "scripts": {
+    "scrape": "node scraper/run.mjs",
+    "serve": "npx --yes serve site"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "linkedom": "^0.18.5"
+  }
+}

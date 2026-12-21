@@ -1,0 +1,78 @@
+import { CRITERIA, IMMOSCOOP_MUNICIPALITIES } from '../config.mjs';
+import { pool, num, clean, normEpc } from '../lib.mjs';
+
+const BASE = 'https://www.immoscoop.be';
+
+export default async function immoscoop({ http, parse, cache, log }) {
+  const muni = IMMOSCOOP_MUNICIPALITIES.map((m) => `municipalities=${m}`).join('&');
+  const epc = 'epcLabels=A%2B%2B%2CA%2B%2CA&epcLabels=B&epcLabels=C';
+  const cards = new Map();
+  for (const type of ['HOUSE', 'APARTMENT']) {
+    const q = `${muni}&offerTypes=FOR_SALE&price.max=${CRITERIA.maxPrice}&types=${type}&${epc}`;
+    for (let page = 1; page <= 25; page++) {
+      const doc = parse(await http.text(`${BASE}/zoeken/query?${q}&page=${page}`));
+      const as = [...doc.querySelectorAll('a[data-selector^="property-card:card"]')];
+      if (!as.length) break;
+      for (const a of as) {
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('/project/') || cards.has(href)) continue;
+        const g = (t) => num(a.querySelector(`[title="${t}"]`)?.textContent);
+        cards.set(href, {
+          href,
+          type: type === 'HOUSE' ? 'house' : 'apartment',
+          price: num(a.querySelector('[data-selector="property-card:price"]')?.textContent),
+          living: g('Bewoonbare oppervlakte (m²)'),
+          plot: g('Perceeloppervlakte (m²)'),
+          bedrooms: g('Aantal slaapkamers'),
+          epc: normEpc(a.querySelector('[title="EPC"]')?.textContent),
+          photo: a.querySelector('img')?.getAttribute('src') || null,
+        });
+      }
+      if (as.length < 20) break;
+    }
+  }
+  log(`immoscoop: ${cards.size} results`);
+
+  const list = [...cards.values()].filter((c) => !c.bedrooms || c.bedrooms >= CRITERIA.minBedrooms);
+  const need = list.filter((c) => !cache[c.href]);
+  log(`immoscoop: fetching ${need.length} detail pages`);
+  await pool(need, 3, async (c) => {
+    const h = await http.text(BASE + c.href);
+    const doc = parse(h);
+    const t = clean((doc.querySelector('main') || doc.body).textContent);
+    const g = (re) => (t.match(re) || [])[1];
+    const geo = h.match(/"latitude":([0-9.]+),"longitude":([0-9.]+)/);
+    const ad = h.match(/"streetAddress":"([^"]*)","addressLocality":"([^"]*)","postalCode":"(\d{4})"/);
+    const sm = ad ? ad[1].match(/^(.*?)\s+(\d+\S*)/) : null;
+    cache[c.href] = {
+      street: sm ? sm[1] : ad?.[1] || null,
+      number: sm ? sm[2] : null,
+      town: ad?.[2] || null,
+      postcode: ad?.[3] || (c.href.match(/\/(\d{4})-/) || [])[1] || null,
+      year: num(g(/Bouwjaar\s?(\d{4})/)),
+      garden: num(g(/Oppervlakte tuin\s?([\d.]+)\s?m²/)),
+      hasGarden: /\bTuin\b/.test(t.slice(0, 400)) ? true : null,
+      plot: num(g(/Perceeloppervlakte\s?([\d.]+)\s?m²/)),
+      epcKwh: num(g(/EPC-score \(kWh\/\(m² jaar\)\)\s?(\d+)/)),
+      facades: { Open: 4, Halfopen: 3, Gesloten: 2 }[g(/Type bebouwing\s?(Open|Halfopen|Gesloten)/)] || null,
+      isNew: /Staat pand\s?Nieuwbouw|Nieuwbouw/.test(t.slice(0, 300)),
+      lat: geo ? +geo[1] : null,
+      lng: geo ? +geo[2] : null,
+      agency: clean(g(/Contacteer de (?:makelaar|verkoper)\s?(.{2,50}?)(?:[A-Z][a-z]+straat|Bel de|Kenmerken|$)/)) || null,
+    };
+  });
+
+  return list
+    .filter((c) => cache[c.href] && !cache[c.href].error)
+    .map((c) => {
+      const d = cache[c.href];
+      return {
+        source: 'immoscoop',
+        sourceId: c.href.split('/').pop(),
+        url: BASE + c.href,
+        ...c,
+        ...Object.fromEntries(Object.entries(d).filter(([, v]) => v != null)),
+        epc: c.epc || null,
+      };
+    });
+}

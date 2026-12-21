@@ -1,0 +1,68 @@
+name: Daily search and deploy
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # 06:23 Brussels time in winter
+  workflow_dispatch:
+    inputs:
+      scrape:
+        description: "Fetch fresh listings"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Scrape on the schedule and on manual runs; a plain push (code change, or the Mac
+      # pushing fresh data) only redeploys.
+      SCRAPE: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scrape) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Fetch listings
+        if: env.SCRAPE == 'true' && vars.SCRAPE_ON_GITHUB != 'false'
+        run: node scraper/run.mjs
+
+      - name: Commit data
+        if: env.SCRAPE == 'true' && vars.SCRAPE_ON_GITHUB != 'false'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/listings.json data/cache.json
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -m "Listings $(date -u +%Y-%m-%d)"
+            git pull --rebase -X ours origin main || true
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
