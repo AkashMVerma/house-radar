@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T20:57:42.562Z",
+ "generatedAt": "2026-12-21T21:04:40.873Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -14,6 +14,7 @@
   "maxEpcKwh": 300,
   "maxBuildYear": 2024,
   "minBuildYear": 1970,
+  "minRenovationYear": 2015,
   "maxStationKm": 10,
   "houseNeedsGarden": true,
   "minHousePlot": 250,
@@ -42,9 +43,9 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 25,
-   "seconds": 29,
-   "kept": 186,
+   "requests": 525,
+   "seconds": 238,
+   "kept": 201,
    "found": 1248
   },
   {
@@ -59,33 +60,33 @@
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 373,
+   "requests": 398,
    "seconds": 219,
-   "kept": 70,
-   "found": 346
+   "kept": 74,
+   "found": 343
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 10,
+   "seconds": 8,
    "kept": 6,
    "found": 228
   },
   {
    "name": "era",
    "ok": true,
-   "requests": 14,
-   "seconds": 12,
+   "requests": 50,
+   "seconds": 26,
    "kept": 6,
    "found": 49
   },
   {
    "name": "heylen",
    "ok": true,
-   "requests": 1,
-   "seconds": 2,
-   "kept": 14,
+   "requests": 260,
+   "seconds": 132,
+   "kept": 15,
    "found": 259
   },
   {
@@ -99,16 +100,16 @@
   }
  ],
  "rejected": {
-  "epc": 645,
-  "too old": 109,
-  "area": 89,
-  "new build": 181,
-  "no garden": 23,
+  "epc": 646,
+  "area": 92,
+  "no garden": 25,
+  "new build": 179,
+  "too old": 78,
   "under option": 192,
   "no location": 50,
   "station": 9,
   "price": 12,
-  "no price": 218,
+  "no price": 222,
   "bedrooms": 227,
   "type": 93
  },
@@ -448,6 +449,7 @@
    "living": 90,
    "epc": "B",
    "epcKwh": 104,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/cc6c5b5a-debf-4553-a3af-211a28a4dfd0/300x300/b66b9dea70889e4abf0312e44f7e2ed6.jpg",
    "geo": {
@@ -821,6 +823,42 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "kortestraat|9|3000",
+   "type": "apartment",
+   "street": "Kortestraat",
+   "number": "9",
+   "postcode": "3000",
+   "town": "Leuven",
+   "lat": 50.87885172,
+   "lng": 4.70028162,
+   "price": 239000,
+   "living": 31,
+   "epc": "C",
+   "epcKwh": 275,
+   "year": 1958,
+   "renovationYear": 2016,
+   "facades": 2,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/53a366f2-837a-4b59-a5fb-a808e12990be-1024.jpg",
+   "geo": {
+    "leuvenKm": 0.1,
+    "bearing": -172,
+    "inArea": true,
+    "station": {
+     "name": "Leuven",
+     "km": 1.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3000-leuven/135KF",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "leokempenaarstraat|44|2223",
    "type": "apartment",
    "subtype": "apartment",
@@ -969,42 +1007,6 @@
    "lastSeen": "2026-12-21"
   },
   {
-   "key": "ernestclaesstraat|33|3271",
-   "type": "house",
-   "street": "Ernest Claesstraat",
-   "number": "33",
-   "postcode": "3271",
-   "town": "Zichem",
-   "lat": 51.0031051,
-   "lng": 4.987749,
-   "price": 249000,
-   "bedrooms": 3,
-   "living": 149,
-   "plot": 290,
-   "epc": "C",
-   "epcKwh": 273,
-   "facades": 2,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/a6379e32-761f-4e45-bb30-7c56f828fb7d-1024.jpg",
-   "geo": {
-    "leuvenKm": 24.4,
-    "bearing": 56,
-    "inArea": true,
-    "station": {
-     "name": "Zichem",
-     "km": 0.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3271-zichem/1S3OH",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
    "key": "leeuwerikenstraat|55|3001",
    "type": "apartment",
    "street": "Leeuwerikenstraat",
@@ -1019,6 +1021,7 @@
    "epc": "B",
    "epcKwh": 191,
    "year": 1977,
+   "renovationYear": 2014,
    "photo": "https://d3bxv7ictuaqp8.cloudfront.net/7ac93431-4c46-403c-aa8e-670929e48482-1024.jpg",
    "geo": {
     "leuvenKm": 2.1,
@@ -1150,6 +1153,44 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "diestsesteenweg|352|3202",
+   "type": "apartment",
+   "subtype": "duplex",
+   "street": "Diestsesteenweg",
+   "number": "352",
+   "postcode": "3202",
+   "town": "RILLAAR",
+   "lat": 50.9747125,
+   "lng": 4.8937586,
+   "price": 265000,
+   "bedrooms": 2,
+   "living": 138,
+   "epc": "B",
+   "epcKwh": 155,
+   "year": 1952,
+   "renovated": true,
+   "facades": 2,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/de0a5903-dbca-4de8-8a3f-18a8ee8cc6f2/300x300/9655abdcc541b868105dfb320925dac5.jpg",
+   "geo": {
+    "leuvenKm": 17.2,
+    "bearing": 52,
+    "inArea": true,
+    "station": {
+     "name": "Langdorp",
+     "km": 3.7
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/rillaar/3202/21822702",
+     "agency": "Lissens"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "parelsbergstraat|2|3290",
    "type": "apartment",
    "subtype": "apartment",
@@ -1186,6 +1227,44 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "eduardrobeynslaan|40|3290",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Eduard Robeynslaan",
+   "number": "40",
+   "postcode": "3290",
+   "town": "Diest",
+   "lat": 50.9783221,
+   "lng": 5.0584425,
+   "price": 269000,
+   "bedrooms": 2,
+   "living": 75,
+   "epc": "B",
+   "epcKwh": 197,
+   "year": 1952,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/444c005d-62f7-4715-b44c-2d75d1eea60d/300x300/183f4bf0c1e5464d37d4fdddc281343c.jpg",
+   "geo": {
+    "leuvenKm": 27.4,
+    "bearing": 66,
+    "inArea": true,
+    "station": {
+     "name": "Diest",
+     "km": 1.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/diest/3290/22015728",
+     "agency": "Janssen en Janssen Leopoldsburg"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "mathildelaan|2|3200",
    "type": "apartment",
    "subtype": "service_flat",
@@ -1201,6 +1280,7 @@
    "epc": "B",
    "epcKwh": 120,
    "year": 2015,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/b314d883-1bd4-4a6f-9bda-a14154fb2123/300x300/e990345e33be05ac806841ccceebd79a.jpg",
    "geo": {
     "leuvenKm": 15.3,
@@ -1253,11 +1333,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
      "agency": "Immo Persyn"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3270-scherpenheuvel/1SDHJ",
-     "agency": "Immo PersynNoordervest 18, 3270 Scherpenheuvel"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -1356,6 +1431,7 @@
    "living": 85,
    "epc": "B",
    "year": 2010,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/e8335179-2bed-4c06-b629-cfcbc59e880b/300x300/3f5fe0281164a780e1866e6b247a5359.jpg",
    "geo": {
     "leuvenKm": 19.7,
@@ -1572,6 +1648,7 @@
    "epc": "B",
    "epcKwh": 128,
    "year": 2003,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/b6b2e12e-4c69-486f-a50d-23b1e32bab2b/300x300/0cb13c8983b09899404c18892b4e2660.jpg",
    "geo": {
@@ -1722,6 +1799,7 @@
    "epc": "A",
    "epcKwh": 70,
    "year": 2022,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/e999a776-f435-4128-8a4a-c4db2bcdcd14/300x300/cfc8fe12c4914f8caea28c354941afb3.jpg",
    "geo": {
     "leuvenKm": 25.4,
@@ -1757,6 +1835,7 @@
    "living": 70,
    "epc": "C",
    "year": 2004,
+   "renovated": true,
    "facades": 1,
    "photo": "https://media-resize.immowebstatic.be/classifieds/0cbeb399-7ac8-4da1-8f71-a4b90dc8e2d4/300x300/20851b537f38dc5521a89d8ac408b20e.jpg",
    "geo": {
@@ -1872,6 +1951,7 @@
    "epc": "B",
    "epcKwh": 170,
    "year": 2012,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/be9893da-f480-4ea1-8ca0-8cf88be4c227/300x300/ed855dec9daa265311bc3792d5de27cf.jpg",
    "geo": {
@@ -1888,6 +1968,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
+     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -1908,6 +1993,7 @@
    "epc": "A",
    "epcKwh": 96,
    "year": 2017,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/dd310d69-9677-4c57-9a3c-546f4537a35f/300x300/f101bd7cf272fe0316da330fe4583422.jpg",
    "geo": {
     "leuvenKm": 21.9,
@@ -2137,6 +2223,7 @@
    "epc": "B",
    "epcKwh": 110,
    "year": 2012,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/e5759ff1-46b1-4f0d-9d9c-51ac7dff26c7/300x300/ae91ff0a6d27562f57691acc8d54a6b8.jpg",
    "geo": {
     "leuvenKm": 30.1,
@@ -2212,6 +2299,7 @@
    "epc": "B",
    "epcKwh": 151,
    "year": 1996,
+   "renovated": true,
    "facades": 2,
    "photo": "https://d3bxv7ictuaqp8.cloudfront.net/229fc5fc-c388-4968-a763-442aae6d73b6-1024.jpg",
    "geo": {
@@ -2406,6 +2494,7 @@
    "epc": "B",
    "epcKwh": 194,
    "year": 1976,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/1f4a30ea-17b3-469a-9940-938cf8a41800/300x300/936bfd4bc5b9ce459e2cd97e8ea9675d.jpg",
    "geo": {
     "leuvenKm": 2.4,
@@ -2572,6 +2661,45 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "diestsesteenweg|364|3202",
+   "type": "house",
+   "subtype": "house",
+   "street": "Diestsesteenweg",
+   "number": "364",
+   "postcode": "3202",
+   "town": "Aarschot",
+   "lat": 50.9745161,
+   "lng": 4.894268800000001,
+   "price": 326000,
+   "bedrooms": 3,
+   "living": 164,
+   "plot": 734,
+   "epc": "C",
+   "epcKwh": 225,
+   "year": 1961,
+   "renovated": true,
+   "facades": 2,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/6946a563-3308-4efc-8fa4-d72ea52edf5b/300x300/ecb77d04b3fb6a48db8f7715c091eb20.jpg",
+   "geo": {
+    "leuvenKm": 17.2,
+    "bearing": 52,
+    "inArea": true,
+    "station": {
+     "name": "Langdorp",
+     "km": 3.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/aarschot/3202/22033476",
+     "agency": "CENTURY 21 Sophimo"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "pastorijstraat|2|3110",
    "type": "apartment",
    "subtype": "apartment",
@@ -2587,6 +2715,7 @@
    "epc": "B",
    "epcKwh": 102,
    "year": 1993,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/b49fc896-4aeb-4a05-82fd-ed5cc48e3a95/300x300/ecb3fe31f0e9651e764210d282b992d9.jpg",
    "geo": {
     "leuvenKm": 8.1,
@@ -2701,6 +2830,7 @@
    "living": 86,
    "epc": "B",
    "epcKwh": 175,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/e109b014-b74b-4d48-a22b-607f22f55d52/300x300/4b86e321858466408873ff089196fdfa.jpg",
    "geo": {
     "leuvenKm": 15.1,
@@ -2857,6 +2987,7 @@
    "epc": "B",
    "epcKwh": 110,
    "year": 2014,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/0ab2bf1d-00d9-4abe-9e03-62c113645aec/300x300/54e1159cbc7da76f41c0f50ae6495166.jpg",
    "geo": {
     "leuvenKm": 21.9,
@@ -2893,6 +3024,7 @@
    "epc": "B",
    "epcKwh": 133,
    "year": 1995,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/bc19a19e-ce95-43ec-b17a-988315ee88ee/300x300/4faffab8bb91d12a1bb122942520983f.jpg",
    "geo": {
@@ -3053,6 +3185,7 @@
    "epc": "A",
    "epcKwh": 36,
    "year": 2021,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/a3299c8b-c211-4582-95be-d88e9cb50326/300x300/67ac4be8b4697d056ceac45352b95ac6.jpg",
    "geo": {
@@ -3388,6 +3521,49 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "brusselsestraat|214|3000",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Brusselsestraat",
+   "number": "214",
+   "postcode": "3000",
+   "town": "Leuven",
+   "lat": 50.8817629,
+   "lng": 4.6902674,
+   "price": 349000,
+   "bedrooms": 2,
+   "living": 71,
+   "epc": "A",
+   "epcKwh": 92,
+   "year": 1966,
+   "renovated": true,
+   "facades": 2,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/33789126-7305-45ae-ba83-a6709214b019/300x300/66da56c1414faea73ef0568819f88326.jpg",
+   "geo": {
+    "leuvenKm": 0.8,
+    "bearing": -73,
+    "inArea": true,
+    "station": {
+     "name": "Leuven",
+     "km": 1.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/leuven/3000/22058945",
+     "agency": "CENTURY 21 Sophimo"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3000-leuven/1S94K",
+     "agency": "SophimoAarschotsesteenweg 210 A, 3111 Wezenmaal"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "diestsevest|33|3000",
    "type": "apartment",
    "subtype": "apartment",
@@ -3616,6 +3792,45 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "halensebaan|141|3390",
+   "type": "house",
+   "subtype": "house",
+   "street": "Halensebaan",
+   "number": "141",
+   "postcode": "3390",
+   "town": "Tielt-Winge",
+   "lat": 50.9125123,
+   "lng": 4.9060099,
+   "price": 355000,
+   "bedrooms": 2,
+   "living": 137,
+   "plot": 486,
+   "epc": "C",
+   "epcKwh": 230,
+   "year": 1930,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/94a6b2c7-f33b-4553-8106-c30a1138bb45/300x300/f53cee64bd11cd4e8f13b283ce8a7af7.jpg",
+   "geo": {
+    "leuvenKm": 14.9,
+    "bearing": 76,
+    "inArea": true,
+    "station": {
+     "name": "Vertrijk",
+     "km": 9.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/tielt-winge/3390/22015109",
+     "agency": "IMMOLIGHT"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "diestsesteenweg|269|3200",
    "type": "apartment",
    "street": "Diestsesteenweg",
@@ -3742,6 +3957,7 @@
    "epc": "B",
    "epcKwh": 111,
    "year": 2005,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/05912cb6-65e3-42f0-8c36-214da66a6432/300x300/1e258d8b4a1430e79f32fd4fd63d4bb1.jpg",
    "geo": {
@@ -3888,6 +4104,7 @@
    "epc": "C",
    "epcKwh": 254,
    "year": 1972,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/297ad9ae-0171-456d-a774-a8a97ac142c8/300x300/4709f6bf831461b991b3021a645ee73d.jpg",
    "geo": {
@@ -4190,6 +4407,7 @@
    "epc": "A",
    "epcKwh": 30,
    "year": 2021,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/9bef0af6-9311-4b79-bfbf-edb0a3f0cb33/300x300/917c369fbbb832ffcbf5abc11c8c913e.jpg",
    "geo": {
     "leuvenKm": 16.3,
@@ -4226,6 +4444,7 @@
    "epc": "A",
    "epcKwh": 72,
    "year": 2014,
+   "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/a1cb8059-b9b6-4f23-9118-062f8e0fc2f7/300x300/274ec2e4f79c1d6959e9369fd1928bd0.jpg",
    "geo": {
@@ -4338,6 +4557,7 @@
    "epc": "B",
    "epcKwh": 119,
    "year": 2015,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/e4b811ff-fa86-4d0c-9d35-fcd43ae75323/300x300/f9b6e66754dcd26803b6a4cd067c6078.jpg",
    "geo": {
@@ -4374,6 +4594,7 @@
    "plot": 280,
    "epcKwh": 140,
    "year": 1975,
+   "renovationYear": 2020,
    "facades": 2,
    "photo": "https://d3bxv7ictuaqp8.cloudfront.net/9ba34bf4-adb8-4e5f-bdad-fcaf16fa17cd-1024.jpg",
    "geo": {
@@ -4390,6 +4611,50 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3128-baal/1S8IP",
      "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "strijdersstraat|64|3000",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Strijdersstraat",
+   "number": "64",
+   "postcode": "3000",
+   "town": "Leuven",
+   "lat": 50.8845328,
+   "lng": 4.7069917,
+   "price": 375000,
+   "bedrooms": 2,
+   "living": 80,
+   "plot": 3194,
+   "epc": "B",
+   "epcKwh": 121,
+   "year": 1969,
+   "renovationYear": 2026,
+   "renovated": true,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/54325def-ee2b-4e7d-9f35-6e98bd7847d6/300x300/0798f6806ecd6643c27ed031b9d41b26.jpg",
+   "geo": {
+    "leuvenKm": 0.7,
+    "bearing": 41,
+    "inArea": true,
+    "station": {
+     "name": "Leuven",
+     "km": 0.7
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/leuven/3000/22054173",
+     "agency": "Viva Immo"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3000-leuven/1S8K8",
+     "agency": "Viva Immo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4447,6 +4712,7 @@
    "living": 95,
    "epc": "A",
    "year": 2020,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/bacdbba6-14eb-474c-be1b-555416a31bad/300x300/d87c673d39f66c5f5ee80f4f6800894a.jpg",
    "geo": {
@@ -4463,6 +4729,46 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/heist-op-den-berg/2220/21977655",
      "agency": "MAAT Vastgoed & Landmeten"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "stationsstraat|102|2235",
+   "type": "apartment",
+   "subtype": "ground_floor",
+   "street": "Stationsstraat",
+   "number": "102",
+   "postcode": "2235",
+   "town": "Westmeerbeek",
+   "lat": 51.0594239,
+   "lng": 4.8257822,
+   "price": 375000,
+   "bedrooms": 4,
+   "living": 231,
+   "garden": 435,
+   "hasGarden": true,
+   "epc": "B",
+   "epcKwh": 166,
+   "year": 1954,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
+   "geo": {
+    "leuvenKm": 21.8,
+    "bearing": 24,
+    "inArea": true,
+    "station": {
+     "name": "Booischot",
+     "km": 4.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
+     "agency": "Immo De Groot & Celen BV"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4608,6 +4914,7 @@
    "epc": "C",
    "epcKwh": 290,
    "year": 1976,
+   "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d74552eb-7649-47fc-b5ea-ad50e74c42ea/300x300/ea0846728c0c00b56a49ba0279643d4d.jpg",
    "geo": {
@@ -4624,6 +4931,51 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/veerle/2431/21931805",
      "agency": "Verlinden Vastgoed"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "kardinaalmercierlaan|38|3001",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Kardinaal Mercierlaan",
+   "number": "38",
+   "postcode": "3001",
+   "town": "Heverlee",
+   "lat": 50.86745740000001,
+   "lng": 4.6958651,
+   "price": 380000,
+   "bedrooms": 2,
+   "living": 55,
+   "plot": 55,
+   "epc": "B",
+   "epcKwh": 196,
+   "year": 1960,
+   "renovationYear": 2026,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/1328a8fa-fcd8-4d86-bee7-560e28cb36a0/300x300/b0fc995296f0b71222574f035e60916b.jpg",
+   "geo": {
+    "leuvenKm": 1.4,
+    "bearing": -167,
+    "inArea": true,
+    "station": {
+     "name": "Heverlee",
+     "km": 0.5
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/heverlee/3001/21798318",
+     "agency": "HOMIÉS"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3001-heverlee/1E5IU",
+     "agency": "Homiés - Verkoop"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4835,6 +5187,7 @@
    "epc": "A",
    "epcKwh": 76,
    "year": 2018,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/195a76ef-a30b-4250-8432-ab4cb59cf0e4/300x300/025ec0aa239a1bf953775aa33440294d.jpg",
    "geo": {
     "leuvenKm": 14.8,
@@ -4952,6 +5305,7 @@
    "epc": "A",
    "epcKwh": 81,
    "year": 2017,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/5e18e17c-bb00-490c-8b55-a15264a69b10/300x300/bff9179ad76ea216a9283627bbb2228e.jpg",
    "geo": {
     "leuvenKm": 27.6,
@@ -4988,6 +5342,7 @@
    "epc": "B",
    "epcKwh": 110,
    "year": 2015,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/1bdf0b9f-d19b-4263-a4f3-a37772d91f75/300x300/16c7729cd7f01372f829fe3a92b11942.jpg",
    "geo": {
     "leuvenKm": 12.8,
@@ -5023,6 +5378,7 @@
    "living": 150,
    "plot": 533,
    "epc": "A",
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/1abd72dd-531a-4f8b-96a1-2ecabdb7aa97/300x300/a9db39705d49b79c56a9e7588b27f9b1.jpg",
    "geo": {
@@ -5059,6 +5415,7 @@
    "living": 150,
    "plot": 563,
    "epc": "A",
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/30c357ae-286e-4188-ac47-c1d594db2d7c/300x300/0d3f2fee084028c2d282e7be9888ba14.jpg",
    "geo": {
@@ -5151,11 +5508,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
      "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3272-messelbroek/1S9B6",
-     "agency": "Dupont Vastgoed"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5202,6 +5554,47 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "molenstraat|42|3270",
+   "type": "house",
+   "subtype": "house",
+   "street": "MOLENSTRAAT",
+   "number": "42",
+   "postcode": "3270",
+   "town": "SCHERPENHEUVEL-ZICHEM",
+   "lat": 50.981881,
+   "lng": 4.974632,
+   "price": 395000,
+   "bedrooms": 3,
+   "living": 163,
+   "plot": 929,
+   "garden": 560,
+   "hasGarden": true,
+   "epc": "B",
+   "epcKwh": 110,
+   "year": 1968,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/2905ad35-1390-4f4d-abbe-32952eeec505/300x300/a1c8fd9f7ae5bfdc19063ed9251fe5a5.jpg",
+   "geo": {
+    "leuvenKm": 22.3,
+    "bearing": 59,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 2.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22062562",
+     "agency": "IMMO-TIME"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "populierenhof|28|2220",
    "type": "apartment",
    "subtype": "apartment",
@@ -5233,6 +5626,44 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/heist-op-den-berg/2220/22072046",
      "agency": "Buytaert Immo Consulting"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "meulemanslaan|15|2260",
+   "type": "apartment",
+   "subtype": "ground_floor",
+   "street": "Meulemanslaan",
+   "number": "15",
+   "postcode": "2260",
+   "town": "Westerlo Tongerlo",
+   "lat": 51.104052,
+   "lng": 4.914216199999999,
+   "price": 395000,
+   "bedrooms": 3,
+   "living": 119,
+   "epc": "C",
+   "epcKwh": 256,
+   "year": 1950,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/aa040842-7f41-4e4d-ad2d-49e26f29abfb/300x300/b900afcc90798061392af0bc285fcc3e.jpg",
+   "geo": {
+    "leuvenKm": 29.1,
+    "bearing": 31,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 7.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westerlo-tongerlo/2260/22066585",
+     "agency": "IMMO VL Tessenderlo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5331,6 +5762,7 @@
    "epc": "B",
    "epcKwh": 157,
    "year": 1971,
+   "renovationYear": 2019,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/af941270-5506-4bb3-b264-ae64454587e1/300x300/80d3b99f755796e0eaf5255c9952c3ac.jpg",
    "geo": {
@@ -5559,6 +5991,7 @@
    "epc": "B",
    "epcKwh": 156,
    "year": 2008,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/387adbc4-fdf2-439b-aaff-4f64e38fa95a/300x300/64ae7a302834275a3cea9fecc2a3474b.jpg",
    "geo": {
@@ -5716,6 +6149,7 @@
    "living": 130,
    "epc": "A",
    "year": 2021,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d1f4669f-5f8b-4cd5-a14c-475fd8922394/300x300/1dc0c75df8ae0fda4da787a01d991de9.jpg",
    "geo": {
     "leuvenKm": 29.9,
@@ -5794,6 +6228,7 @@
    "living": 212,
    "epc": "B",
    "epcKwh": 126,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/c9828867-129f-441e-84d1-d4904a972816/300x300/1b8d50be5de79d202e5568e8c6934075.jpg",
    "geo": {
@@ -5830,6 +6265,8 @@
    "living": 86,
    "epc": "B",
    "epcKwh": 139,
+   "renovationYear": 2019,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/62871379-e7f7-411e-9d26-575c9dfe477a/300x300/5fc33937baa9461315d7538287fd2f10.jpg",
    "geo": {
@@ -5981,6 +6418,7 @@
    "epc": "A",
    "epcKwh": 88,
    "year": 2014,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/c560c966-735e-469a-b846-d161556c6db9/300x300/f7d99ad0e24727a160cd4de3a12dc176.jpg",
    "geo": {
@@ -6251,6 +6689,7 @@
    "epc": "A",
    "epcKwh": 91,
    "year": 2022,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/f43306ad-3963-4b26-baaa-4bf15f60aae1/300x300/f84e5a80d2b9ed76c603f22e18c8188e.jpg",
    "geo": {
     "leuvenKm": 22,
@@ -6325,6 +6764,7 @@
    "epc": "A",
    "epcKwh": 82,
    "year": 1976,
+   "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/a7e19004-8a7e-4d8b-a823-be040f270e15/300x300/2e29a58a793b01dc0369a6c0fc4851a5.jpg",
    "geo": {
@@ -6362,6 +6802,7 @@
    "epc": "A",
    "epcKwh": 55,
    "year": 2021,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d97d125c-fd7c-40ac-879b-d5ab8ff43a4e/300x300/4ea609b876d93d88eeae2923b05258ed.jpg",
    "geo": {
@@ -6418,6 +6859,45 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/westerlo/2260/21751081",
      "agency": "Immo De Groot & Celen BV"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "maasstraat|52|3272",
+   "type": "house",
+   "subtype": "house",
+   "street": "Maasstraat",
+   "number": "52",
+   "postcode": "3272",
+   "town": "Scherpenheuvel-Zichem",
+   "lat": 50.9885987,
+   "lng": 4.9266834,
+   "price": 425000,
+   "bedrooms": 3,
+   "living": 146,
+   "plot": 1664,
+   "epc": "B",
+   "epcKwh": 198,
+   "year": 1950,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/3a83a28a-dd6a-45c6-8df6-9f4cba7cee50/300x300/4fce32522a100e91539386ba9e7cd04b.jpg",
+   "geo": {
+    "leuvenKm": 19.9,
+    "bearing": 53,
+    "inArea": true,
+    "station": {
+     "name": "Testelt",
+     "km": 2.7
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22078254",
+     "agency": "Homixx Vastgoed"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -6513,6 +6993,8 @@
    "living": 125,
    "epc": "A",
    "epcKwh": 34,
+   "renovationYear": 2026,
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d0189bfa-5513-4af7-a890-d6881ba89e02/300x300/1588b6ae8672962f570e8b77316fc7ff.jpg",
    "geo": {
@@ -6555,6 +7037,8 @@
    "plot": 115,
    "epc": "B",
    "epcKwh": 139,
+   "renovationYear": 2018,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/366b99cb-c971-4d24-a129-c18721e43219/300x300/3ff58b8e0b1bde97b7c2d36a58ebd715.jpg",
    "geo": {
     "leuvenKm": 1.9,
@@ -6634,6 +7118,7 @@
    "epc": "A",
    "epcKwh": 41,
    "year": 2021,
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/015753b6-d658-4ee7-a026-82ccce0ff2db/300x300/b7f33b2e9a85341e69cad3a498c033f2.jpg",
    "geo": {
@@ -6671,6 +7156,7 @@
    "epc": "A",
    "epcKwh": 90,
    "year": 2010,
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/ba8d1021-8adb-46e9-9c93-1a2f4153f7f9/300x300/912cdb0164c73083ed91e2e370931a82.jpg",
    "geo": {
@@ -6787,6 +7273,7 @@
    "hasGarden": false,
    "epc": "B",
    "epcKwh": 113,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/23bae1a8-54da-4db3-8741-8a10fe3a20d7/300x300/8c8b221b0b1231e04b19a02c18d55004.jpg",
    "geo": {
@@ -6834,6 +7321,7 @@
    "epc": "A",
    "epcKwh": 18,
    "year": 2024,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/ab4acb77-fc83-4982-9c88-0673af95e79d/300x300/1377c603b6770ececb0dcd4e67ef8717.jpg",
    "geo": {
@@ -6869,6 +7357,7 @@
    "living": 94,
    "epc": "A",
    "epcKwh": 0,
+   "renovationYear": 2026,
    "facades": 3,
    "photo": "https://d3bxv7ictuaqp8.cloudfront.net/04a97c91-5c87-4456-89dc-7bb5360ec743-1024.jpg",
    "geo": {
@@ -6943,6 +7432,7 @@
    "epc": "A",
    "epcKwh": 19,
    "year": 2016,
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/1c1c4862-c401-4749-b754-e73d1032357d/300x300/095f3f07e656f302718b35e596594964.jpg",
    "geo": {
@@ -7023,6 +7513,7 @@
    "bedrooms": 2,
    "living": 122,
    "epc": "A",
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/75a85aae-7d5d-4eb3-904c-a460b7ce35f3/300x300/d31d723e633ed2e62be12b89118f5c30.jpg",
    "geo": {
@@ -7084,6 +7575,43 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "tiensesteenweg|158|3000",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Tiensesteenweg",
+   "number": "158",
+   "postcode": "3000",
+   "town": "Leuven",
+   "lat": 50.8718435,
+   "lng": 4.7214266,
+   "price": 445000,
+   "bedrooms": 2,
+   "living": 99,
+   "epc": "A",
+   "epcKwh": 49,
+   "year": 1958,
+   "renovated": true,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/8587ded1-32ec-476e-a2b1-73114ab11daf/300x300/8139aa91cc60374b2c62abd51ec3249f.jpg",
+   "geo": {
+    "leuvenKm": 1.7,
+    "bearing": 121,
+    "inArea": true,
+    "station": {
+     "name": "Leuven",
+     "km": 1.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/leuven/3000/22072985",
+     "agency": "Viva Immo"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "diestsesteenweg|245|3010",
    "type": "apartment",
    "subtype": "triplex",
@@ -7135,6 +7663,8 @@
    "epc": "A",
    "epcKwh": 88,
    "year": 1971,
+   "renovationYear": 2017,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/3a0819c2-252f-4db6-bbe1-c4f0549c5779/300x300/95bf2bcf79681774faf9419da0b6f5e3.jpg",
    "geo": {
@@ -7362,6 +7892,51 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "makelstraat|44|2431",
+   "type": "house",
+   "subtype": "house",
+   "street": "Makelstraat",
+   "number": "44",
+   "postcode": "2431",
+   "town": "Veerle",
+   "lat": 51.068547,
+   "lng": 4.9951089,
+   "price": 449000,
+   "bedrooms": 3,
+   "living": 181,
+   "plot": 1254,
+   "hasGarden": true,
+   "epc": "B",
+   "epcKwh": 148,
+   "year": 1963,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/151e8708-c4e1-4fc7-a138-30ca28025d1f/300x300/686baa6cc0933a800b30f0bb22870858.jpg",
+   "geo": {
+    "leuvenKm": 29.4,
+    "bearing": 44,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 6.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/veerle/2431/22053465",
+     "agency": "Heylen Vastgoed Geel"
+    },
+    {
+     "site": "heylen",
+     "url": "https://www.heylenvastgoed.be/kopen/x/295066",
+     "agency": "Heylen Vastgoed"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "schoenmakersstraat|3|3290",
    "type": "house",
    "subtype": "house",
@@ -7442,6 +8017,43 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "trapstraat|17|2260",
+   "type": "house",
+   "street": "Trapstraat",
+   "number": "17",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.112727,
+   "lng": 4.866634,
+   "price": 449000,
+   "bedrooms": 4,
+   "living": 184,
+   "plot": 602,
+   "epcKwh": 153,
+   "year": 1964,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/52d8d46c-b8f9-4a39-88fa-0e9aba6d67f4-1024.jpg",
+   "geo": {
+    "leuvenKm": 28.4,
+    "bearing": 24,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 7.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1SAU2",
+     "agency": "Particuliere eigenaar€ 449.000"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "schoorstraat|22|2220",
    "type": "house",
    "street": "Schoorstraat",
@@ -7473,6 +8085,46 @@
      "site": "heylen",
      "url": "https://www.heylenvastgoed.be/kopen/x/345753",
      "agency": "Heylen Vastgoed"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "vossekotstraat|124|3271",
+   "type": "house",
+   "subtype": "house",
+   "street": "Vossekotstraat",
+   "number": "124",
+   "postcode": "3271",
+   "town": "Scherpenheuvel-Zichem",
+   "lat": 50.9829521,
+   "lng": 4.9589637,
+   "price": 450000,
+   "bedrooms": 3,
+   "living": 197,
+   "plot": 619,
+   "garden": 200,
+   "hasGarden": true,
+   "epc": "C",
+   "year": 1960,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/801919f2-85bf-464e-b71c-f6be6e927dec/300x300/d6a9e17c796992b9d4a6c360eb1f99a3.jpg",
+   "geo": {
+    "leuvenKm": 21.4,
+    "bearing": 58,
+    "inArea": true,
+    "station": {
+     "name": "Testelt",
+     "km": 3.1
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3271/21951270",
+     "agency": "PRIVATE"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -7534,6 +8186,7 @@
    "hasGarden": true,
    "epc": "A",
    "year": 2022,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/6179fd38-c26b-4040-8b75-8555618dfa58/300x300/5312ba4d9e0c5e3ce808581dc16ea9ad.jpg",
    "geo": {
@@ -7556,6 +8209,51 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "tolkamerstraat|29|3473",
+   "type": "house",
+   "subtype": "house",
+   "street": "Tolkamerstraat",
+   "number": "29",
+   "postcode": "3473",
+   "town": "Kortenaken",
+   "lat": 50.9201562,
+   "lng": 4.992361199999999,
+   "price": 459000,
+   "bedrooms": 4,
+   "living": 207,
+   "plot": 1300,
+   "epc": "B",
+   "epcKwh": 126,
+   "year": 1957,
+   "renovationYear": 2026,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/48e1c5fe-6229-42a0-bf37-e1a7fc31e90c/300x300/c5f36da244e446c61f555d2cf44adb51.jpg",
+   "geo": {
+    "leuvenKm": 21,
+    "bearing": 78,
+    "inArea": true,
+    "station": {
+     "name": "Diest",
+     "km": 9.1
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/kortenaken/3473/22064579",
+     "agency": "PRIVATE"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3473-waanrode/1SBHV",
+     "agency": "Particuliere eigenaar€ 459.000"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "doornestraat|71|2270",
    "type": "house",
    "subtype": "house",
@@ -7571,6 +8269,7 @@
    "plot": 400,
    "epc": "C",
    "epcKwh": 265,
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/ed27f836-a48d-40d3-b024-7a43fa59f9dc/300x300/7e837d8a969c2fcfe9e97eb825978de0.jpg",
    "geo": {
     "leuvenKm": 28.3,
@@ -7611,6 +8310,7 @@
    "living": 167,
    "plot": 851,
    "epc": "A+",
+   "renovated": true,
    "photo": "https://media-resize.immowebstatic.be/classifieds/043cafa3-270d-44df-a6ef-f96426fe562e/300x300/1671000e7ab6ed22bf773b419f0b26a8.jpg",
    "geo": {
     "leuvenKm": 9.9,
@@ -7689,6 +8389,7 @@
    "epc": "B",
    "epcKwh": 175,
    "year": 2015,
+   "renovated": true,
    "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/81158056-a354-4e81-abb8-3604ccd0d324/300x300/5b56ee9fbd8d7b33271e817d5ee29dd3.jpg",
    "geo": {
@@ -7886,6 +8587,7 @@
    "epc": "B",
    "epcKwh": 103,
    "year": 2012,
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/742bb8c8-9588-46ab-b8ad-2c4bff3194ec/300x300/2976714b28f54812517dc8dd3e1b190c.jpg",
    "geo": {
@@ -8026,6 +8728,7 @@
    "epc": "B",
    "epcKwh": 186,
    "year": 1981,
+   "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/a026a1b8-9a00-4f3f-97e1-48a762e432df/300x300/062d8b84560eb37df916673dca7be70f.jpg",
    "geo": {
@@ -8179,6 +8882,7 @@
    "epc": "B",
    "epcKwh": 199,
    "year": 1978,
+   "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/0425397a-4e26-4e77-9577-7e7f45fdf645/300x300/356b47d845f1b4d6fe9f1270dd1a7f4a.jpg",
    "geo": {
