@@ -18,7 +18,7 @@ export const CRITERIA = {
 // minBearing and maxBearing (0 = north, 90 = east), or anything within nearKm of Leuven.
 export const AREA = {
   center: [50.8798, 4.7005], // Leuven station
-  maxKm: 31, // up to Diest: Diest centre is ~28 km, its edges ~31 km
+  maxKm: 32, // up to Diest: Diest centre is ~28 km from Leuven station, its outskirts (e.g. Barenbergseweg) ~31.5 km
   nearKm: 6,
   minBearing: -15,
   maxBearing: 100,
