@@ -25,9 +25,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      # Scrape on the schedule and on manual runs; a plain push (code change, or the Mac
-      # pushing fresh data) only redeploys.
-      SCRAPE: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scrape) }}
+      # Scrape on the schedule, on manual runs, and on pushes whose message has [scrape].
+      # A plain push (code change, or the Mac pushing fresh data) only redeploys.
+      SCRAPE: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.scrape) || contains(github.event.head_commit.message, '[scrape]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
