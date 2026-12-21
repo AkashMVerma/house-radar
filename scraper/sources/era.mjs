@@ -30,7 +30,7 @@ export default async function era({ http, parse, cache, log }) {
           epc: normEpc((t.match(/(?:grondoppervlakte|woonoppervlakte) (A\+\+|A\+|[A-G])\b/) || [])[1]),
           lat: num(d.attributes?.coordinates?.lat) && +d.attributes.coordinates.lat,
           lng: num(d.attributes?.coordinates?.long) && +d.attributes.coordinates.long,
-          underOption: /IN OPTIE|VERKOCHT/i.test(t),
+          underOption: /IN OPTIE|ONDER OPTIE|VERKOCHT/i.test(t),
         });
       }
       if ((j.data || []).length < 36) break;
@@ -47,7 +47,7 @@ export default async function era({ http, parse, cache, log }) {
     cache[f.path] = {
       year: num((t.match(/Bouwjaar (\d{4})/) || [])[1]),
       hasGarden: /Tuin\b/.test(t) ? true : null,
-      isNew: /Bouwjaar 202[5-9]|nieuwbouw/i.test(t.slice(0, 4000)),
+      underOption: /\b(IN OPTIE|ONDER OPTIE|ONDER COMPROMIS)\b/i.test(t.slice(0, 2500)),
       photo: doc.querySelector('meta[property="og:image"]')?.getAttribute('content') || null,
     };
   });

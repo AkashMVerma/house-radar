@@ -7,6 +7,7 @@ export const CRITERIA = {
   epcLabels: ['A++', 'A+', 'A', 'B', 'C'], // also accepts energy score <= maxEpcKwh when no label
   maxEpcKwh: 300,
   maxBuildYear: 2024, // "not younger than 2 years": built 2024 or earlier
+  minBuildYear: 1970, // older is too old for you; listings with no build year are kept
   maxStationKm: 10, // straight-line km to the nearest served train station
   houseNeedsGarden: true, // houses need a garden (any size); apartments don't
   minHousePlot: 250, // if a house's garden flag is unknown, a plot this big counts as having one

@@ -18,6 +18,7 @@ export default async function immoweb({ http, cache, log }) {
         const loc = p.location || {};
         const flags = (r.flags && r.flags.secondary) || [];
         if (r.cluster && r.cluster.projectInfo) continue; // projects = new builds
+        if (flags.includes('new_real_estate_project') || flags.includes('life_annuity')) continue;
         out.push({
           source: 'immoweb',
           sourceId: String(r.id),
@@ -35,6 +36,7 @@ export default async function immoweb({ http, cache, log }) {
           plot: p.landSurface,
           epc: normEpc(r.transaction?.certificate),
           isNew: flags.includes('new_construction'),
+          underOption: ['under_option', 'sold', 'under_compromise'].includes(r.flags?.main),
           photo: r.media?.pictures?.[0]?.mediumUrl || null,
           agency: r.customerName || null,
           url: `${BASE}/nl/zoekertje/${nl}/te-koop/${slug(loc.locality)}/${loc.postalCode}/${r.id}`,

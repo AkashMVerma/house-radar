@@ -26,10 +26,12 @@ export default async function immoscoop({ http, parse, cache, log }) {
           bedrooms: g('Aantal slaapkamers'),
           epc: normEpc(a.querySelector('[title="EPC"]')?.textContent),
           photo: a.querySelector('img')?.getAttribute('src') || null,
+          underOption: /onder optie|in optie|onder compromis|verkocht/i.test(a.textContent),
         });
       }
       if (as.length < 20) break;
     }
+    log(`immoscoop: ${type} -> ${cards.size} cards so far`);
   }
   log(`immoscoop: ${cards.size} results`);
 
@@ -55,7 +57,8 @@ export default async function immoscoop({ http, parse, cache, log }) {
       plot: num(g(/Perceeloppervlakte\s?([\d.]+)\s?m²/)),
       epcKwh: num(g(/EPC-score \(kWh\/\(m² jaar\)\)\s?(\d+)/)),
       facades: { Open: 4, Halfopen: 3, Gesloten: 2 }[g(/Type bebouwing\s?(Open|Halfopen|Gesloten)/)] || null,
-      isNew: /Staat pand\s?Nieuwbouw|Nieuwbouw/.test(t.slice(0, 300)),
+      isNew: /Staat pand\s?Nieuwbouw/.test(t),
+      underOption: /Onder optie|In optie|Onder compromis|Verkocht/i.test(t.slice(0, 500)),
       lat: geo ? +geo[1] : null,
       lng: geo ? +geo[2] : null,
       agency: clean(g(/Contacteer de (?:makelaar|verkoper)\s?(.{2,50}?)(?:[A-Z][a-z]+straat|Bel de|Kenmerken|$)/)) || null,
@@ -73,6 +76,7 @@ export default async function immoscoop({ http, parse, cache, log }) {
         ...c,
         ...Object.fromEntries(Object.entries(d).filter(([, v]) => v != null)),
         epc: c.epc || null,
+        underOption: c.underOption || d.underOption,
       };
     });
 }

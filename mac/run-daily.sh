@@ -9,10 +9,12 @@ echo "=== $(date) ==="
 git pull --rebase --autostash -q
 [ -d node_modules ] || npm ci --silent
 node scraper/run.mjs
-git add site/data/listings.json data/cache.json
+git add site/data/listings.json site/data/runlog.txt data/cache.json
 if git diff --cached --quiet; then
   echo "No changes."
 else
   git commit -q -m "Listings $(date +%Y-%m-%d) (Mac)"
+  # If GitHub's own run pushed meanwhile, keep this Mac's (fuller) data.
+  git pull --rebase -X theirs -q || { git rebase --abort; exit 1; }
   git push -q
 fi

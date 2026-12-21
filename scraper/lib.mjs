@@ -56,6 +56,8 @@ export async function pool(items, n, fn) {
         out[idx] = await fn(items[idx], idx);
       } catch (e) {
         out[idx] = { error: String(e.message || e) };
+        pool.errors = (pool.errors || 0) + 1;
+        if (pool.errors <= 3) console.log('  detail error:', String(e.message || e).slice(0, 160));
       }
     }
   }
@@ -140,7 +142,9 @@ export function rejectReason(l) {
   if (l.geo.station.km > CRITERIA.maxStationKm) return 'station';
   const epcOk = l.epc ? CRITERIA.epcLabels.includes(l.epc) : l.epcKwh != null && l.epcKwh <= CRITERIA.maxEpcKwh;
   if (!epcOk) return 'epc';
+  if (l.underOption) return 'under option';
   if (l.isNew) return 'new build';
+  if (l.year && l.year < CRITERIA.minBuildYear) return 'too old';
   if (l.year && l.year > CRITERIA.maxBuildYear) return 'new build';
   if (l.type === 'house' && CRITERIA.houseNeedsGarden) {
     const garden = l.hasGarden === true || (l.garden || 0) > 0 || (l.hasGarden == null && (l.plot || 0) >= CRITERIA.minHousePlot);

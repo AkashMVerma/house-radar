@@ -10,6 +10,7 @@ function dms(s) {
 
 export default async function realo({ http, parse, cache, log }) {
   const found = new Map();
+  let pages = 0;
   const q = `priceMax=${CRITERIA.maxPrice}&bedroomsMin=${CRITERIA.minBedrooms}&energyConsumptionMax=${CRITERIA.maxEpcKwh}&yearbuiltMax=${CRITERIA.maxBuildYear}`;
   for (const [pc, name] of Object.entries(POSTCODES)) {
     for (const [type, nl] of [['house', 'huis'], ['apartment', 'appartement']]) {
@@ -22,6 +23,8 @@ export default async function realo({ http, parse, cache, log }) {
           break; // unknown slug: skip
         }
         const as = [...parse(h).querySelectorAll('div.address a')];
+        pages++;
+        if (pages === 12 && !found.size && !as.length) throw Object.assign(new Error('no results on 12 search pages (blocked?)'), { blocked: true });
         for (const a of as) {
           const u = (a.getAttribute('href') || '').split('?')[0].trim();
           if (u && !found.has(u)) found.set(u, { u, type, address: clean(a.textContent) });
@@ -55,7 +58,7 @@ export default async function realo({ http, parse, cache, log }) {
       epc: normEpc(g(/EPC-waarde \d+\s?kWh\/\(m2\/jaar\) \(([A-G+]+)\)/)),
       facades: { Open: 4, Halfopen: 3, Gesloten: 2 }[g(/Bebouwing (Open|Halfopen|Gesloten)/)] || null,
       hasGarden: /Tuin (?:Ja|aanwezig)|Tuinoppervlakte/.test(t) ? true : null,
-      isNew: /Nieuwbouw/.test(t.slice(0, 3000)),
+      underOption: /Onder optie|In optie|Onder compromis/i.test(t.slice(0, 2500)),
       lat: parts[0] ? dms(parts[0]) : null,
       lng: parts[1] ? dms(parts[1]) : null,
       photo: doc.querySelector('meta[property="og:image"]')?.getAttribute('content') || null,

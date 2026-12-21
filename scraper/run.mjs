@@ -15,11 +15,16 @@ const readJson = (u, d) => (existsSync(u) ? JSON.parse(readFileSync(u, 'utf8')) 
 const today = new Date().toISOString().slice(0, 10);
 const now = Date.now();
 
-const cacheAll = readJson(CACHE_FILE, {});
+const CACHE_VERSION = 2; // bump when a source's parsing changes, to re-read detail pages
+let cacheAll = readJson(CACHE_FILE, {});
+if (cacheAll._v !== CACHE_VERSION) cacheAll = { _v: CACHE_VERSION };
 const prev = readJson(OUT_FILE, { listings: [] });
 const prevByKey = new Map(prev.listings.map((l) => [l.key, l]));
 
 const parse = (html) => parseHTML(html).document;
+const runlog = [];
+const _log = console.log;
+console.log = (...a) => { runlog.push(a.join(' ')); _log(...a); };
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
 async function runSource(name) {
@@ -109,4 +114,5 @@ writeFileSync(CACHE_FILE, JSON.stringify(cacheAll));
 
 log(`done: ${listings.length} listings`, JSON.stringify(out.sources.map((s) => [s.name, s.ok ? s.kept : 'FAILED'])));
 log('dropped:', JSON.stringify(rejected));
+writeFileSync(new URL('site/data/runlog.txt', ROOT), runlog.join('\n') + '\n');
 if (results.every((r) => !r.ok)) process.exit(1);
