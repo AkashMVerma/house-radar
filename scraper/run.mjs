@@ -91,8 +91,10 @@ for (const p of prev.listings) {
   const cur = merged.get(p.key);
   if (cur) {
     for (const s of keep) if (!cur.sources.some((x) => x.site === s.site)) cur.sources.push(s);
-  } else if (!(p.year && p.year < CRITERIA.minBuildYear) && !(p.year && p.year > CRITERIA.maxBuildYear) && p.price <= CRITERIA.maxPrice) {
-    merged.set(p.key, { ...p, carriedOver: true });
+  } else {
+    const again = finalize({ ...p, source: keep[0].site, sourceId: p.key });
+    again.key = p.key;
+    if (!rejectReason(again)) merged.set(p.key, { ...again, sources: keep, carriedOver: true }); // re-check against today's criteria
   }
 }
 

@@ -10,7 +10,14 @@ export default async function immoscoop({ http, parse, cache, log }) {
   for (const type of ['HOUSE', 'APARTMENT']) for (const muni of IMMOSCOOP_MUNICIPALITIES) {
     const q = `municipalities=${muni}&offerTypes=FOR_SALE&price.max=${CRITERIA.maxPrice}&types=${type}&${epc}`;
     for (let page = 1; page <= 10; page++) {
-      const doc = parse(await http.text(`${BASE}/zoeken/query?${q}${page > 1 ? `&page=${page}` : ''}`));
+      let html;
+      try {
+        html = await http.text(`${BASE}/zoeken/query?${q}${page > 1 ? `&page=${page}` : ''}`, { tries: page > 1 ? 1 : 3 });
+      } catch (e) {
+        if (page > 1 && /HTTP 404/.test(e.message)) break; // past the last page
+        throw e;
+      }
+      const doc = parse(html);
       const as = [...doc.querySelectorAll('a[data-selector^="property-card:card"]')];
       if (!as.length) break;
       let fresh = 0;
