@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:04:40.873Z",
+ "generatedAt": "2026-12-21T21:08:21.212Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -23,7 +23,7 @@
     50.8798,
     4.7005
    ],
-   "maxKm": 31,
+   "maxKm": 32,
    "nearKm": 6,
    "minBearing": -15,
    "maxBearing": 100,
@@ -43,9 +43,9 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 525,
-   "seconds": 238,
-   "kept": 201,
+   "requests": 34,
+   "seconds": 37,
+   "kept": 206,
    "found": 1248
   },
   {
@@ -60,34 +60,34 @@
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 398,
-   "seconds": 219,
-   "kept": 74,
-   "found": 343
+   "requests": 55,
+   "seconds": 84,
+   "kept": 73,
+   "found": 338
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 8,
+   "seconds": 9,
    "kept": 6,
    "found": 228
   },
   {
    "name": "era",
    "ok": true,
-   "requests": 50,
-   "seconds": 26,
+   "requests": 14,
+   "seconds": 13,
    "kept": 6,
    "found": 49
   },
   {
    "name": "heylen",
    "ok": true,
-   "requests": 260,
-   "seconds": 132,
+   "requests": 45,
+   "seconds": 26,
    "kept": 15,
-   "found": 259
+   "found": 303
   },
   {
    "name": "realo",
@@ -100,18 +100,18 @@
   }
  ],
  "rejected": {
-  "epc": 646,
-  "area": 92,
-  "no garden": 25,
-  "new build": 179,
-  "too old": 78,
-  "under option": 192,
+  "epc": 663,
+  "no garden": 26,
+  "area": 65,
+  "new build": 189,
+  "too old": 80,
+  "under option": 198,
   "no location": 50,
   "station": 9,
   "price": 12,
-  "no price": 222,
+  "no price": 220,
   "bedrooms": 227,
-  "type": 93
+  "type": 121
  },
  "listings": [
   {
@@ -1785,6 +1785,39 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "vonckstraat|56|2270",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Vonckstraat",
+   "number": "56",
+   "postcode": "2270",
+   "town": "Herenthout",
+   "lat": 51.1384658,
+   "lng": 4.7600649,
+   "price": 293500,
+   "bedrooms": 2,
+   "epc": "B",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/127cb674-6794-42b7-9fc6-8d87ca0284d1/300x300/0b760c674d57b42af90ae3fe15f535f8.jpg",
+   "geo": {
+    "leuvenKm": 29.1,
+    "bearing": 8,
+    "inArea": true,
+    "station": {
+     "name": "Bouwel",
+     "km": 3.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herenthout/2270/22078568",
+     "agency": "PRIVATE"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "tiensestraat|22|3470",
    "type": "apartment",
    "subtype": "apartment",
@@ -3249,6 +3282,48 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "kerkstraat|1|2430",
+   "type": "apartment",
+   "subtype": "duplex",
+   "street": "Kerkstraat",
+   "number": "1",
+   "postcode": "2430",
+   "town": "Laakdal",
+   "lat": 51.0792784,
+   "lng": 5.0203118,
+   "price": 339000,
+   "bedrooms": 3,
+   "living": 134,
+   "epc": "A",
+   "epcKwh": 93,
+   "year": 2014,
+   "facades": 2,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/1a62d2a3-4651-4414-8d0d-58f44ac4032f/300x300/219ef291149ed984e25d853b39c449b2.jpg",
+   "geo": {
+    "leuvenKm": 31.5,
+    "bearing": 45,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 8.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21932561",
+     "agency": "De Piramide"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1SEEY",
+     "agency": "ERA De Piramide - DiestHalensebaan 68, 3290 Diest"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "naamsesteenweg|539|3001",
    "type": "apartment",
    "subtype": "apartment",
@@ -3858,6 +3933,42 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1Q9N0",
      "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "wolfsdonksesteenweg|1|2230",
+   "type": "apartment",
+   "street": "Wolfsdonksesteenweg",
+   "number": "1",
+   "postcode": "2230",
+   "town": "Herselt",
+   "lat": 51.05198704,
+   "lng": 4.8807621,
+   "price": 357270,
+   "bedrooms": 2,
+   "living": 97,
+   "epc": "A",
+   "epcKwh": 35,
+   "year": 2021,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/590973cc-0010-4cdc-ba57-db49491e71ef-1024.jpg",
+   "geo": {
+    "leuvenKm": 22.9,
+    "bearing": 33,
+    "inArea": true,
+    "station": {
+     "name": "Langdorp",
+     "km": 5.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1B6B4",
+     "agency": "Debaco Immobiliën"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4592,6 +4703,7 @@
    "bedrooms": 2,
    "living": 106,
    "plot": 280,
+   "epc": "B",
    "epcKwh": 140,
    "year": 1975,
    "renovationYear": 2020,
@@ -5172,6 +5284,48 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "smissestraat|70|2430",
+   "type": "apartment",
+   "subtype": "duplex",
+   "street": "Smissestraat",
+   "number": "70",
+   "postcode": "2430",
+   "town": "Laakdal",
+   "lat": 51.0797624,
+   "lng": 5.0278728,
+   "price": 385000,
+   "bedrooms": 3,
+   "living": 117,
+   "epc": "A",
+   "epcKwh": 61,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/16834a0e-dfc5-4ee6-8f05-aec5ce912e0e/300x300/c85cf173ff4ea4aa547f712979aa1501.jpg",
+   "geo": {
+    "leuvenKm": 31.9,
+    "bearing": 46,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 8.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
+     "agency": "Immo Point Kempen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "betekomsesteenweg|6|3200",
    "type": "apartment",
    "subtype": "apartment",
@@ -5248,6 +5402,48 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/halen/3545/22020632",
      "agency": "ERA Nobis - Herk-de-Stad"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "tongerlostraat|36|2260",
+   "type": "apartment",
+   "subtype": "duplex",
+   "street": "Tongerlostraat",
+   "number": "36",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.1328223,
+   "lng": 4.9042467,
+   "price": 389000,
+   "bedrooms": 3,
+   "living": 157,
+   "epc": "B",
+   "epcKwh": 105,
+   "year": 2015,
+   "facades": 2,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/0f509b5f-d6b1-4424-b3b6-0da4bded0a26/300x300/85c267e4f530e93bbee281c6a0460fe3.jpg",
+   "geo": {
+    "leuvenKm": 31.5,
+    "bearing": 27,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 4.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westerlo/2260/22051720",
+     "agency": "Immo De Groot & Celen BV"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1S82T",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5820,6 +6016,40 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3221-nieuwrode/100DF",
      "agency": "Immo Liv'ItMechelsesteenweg 382, 3020 Herent"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "stationsstraat|21|2230",
+   "type": "apartment",
+   "street": "Stationsstraat",
+   "number": "21",
+   "postcode": "2230",
+   "town": "Herselt",
+   "lat": 51.0323405,
+   "lng": 4.8308149,
+   "price": 395000,
+   "bedrooms": 2,
+   "living": 124,
+   "epc": "A",
+   "year": 2019,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/448f0b38-4325-40db-bba9-cf492d0d861a-1024.jpg",
+   "geo": {
+    "leuvenKm": 19.3,
+    "bearing": 28,
+    "inArea": true,
+    "station": {
+     "name": "Begijnendijk",
+     "km": 2.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
+     "agency": "Vastgoedpartners Mol"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -6519,43 +6749,6 @@
    "lastSeen": "2026-12-21"
   },
   {
-   "key": "ramselsesteenweg|62|2235",
-   "type": "house",
-   "street": "Ramselsesteenweg",
-   "number": "62",
-   "postcode": "2235",
-   "town": "Hulshout",
-   "lat": 51.0556369,
-   "lng": 4.8352681,
-   "price": 409000,
-   "bedrooms": 3,
-   "living": 271,
-   "plot": 1225,
-   "epc": "C",
-   "epcKwh": 234,
-   "year": 1989,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/a19db30d-6992-4a99-ae3e-0b8507645ea6-1024.jpg",
-   "geo": {
-    "leuvenKm": 21.7,
-    "bearing": 26,
-    "inArea": true,
-    "station": {
-     "name": "Begijnendijk",
-     "km": 4.5
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1S3K7",
-     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
    "key": "arthurdegreefstraat|14|3000",
    "type": "apartment",
    "subtype": "apartment",
@@ -6898,6 +7091,46 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22078254",
      "agency": "Homixx Vastgoed"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "key": "heidestraat|14|3545",
+   "type": "house",
+   "subtype": "house",
+   "street": "Heidestraat",
+   "number": "14",
+   "postcode": "3545",
+   "town": "Halen",
+   "lat": 50.9758982,
+   "lng": 5.1198654,
+   "price": 425000,
+   "bedrooms": 3,
+   "living": 239,
+   "plot": 1198,
+   "garden": 745,
+   "hasGarden": true,
+   "epc": "C",
+   "epcKwh": 219,
+   "year": 1976,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/f905b50e-8f8b-460e-9b09-cd7c4d805b39/300x300/155cce16b4359e5c8af747b7a07b321c.jpg",
+   "geo": {
+    "leuvenKm": 31.3,
+    "bearing": 70,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 4.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/halen/3545/22077089",
+     "agency": "ERA Nobis - Herk-de-Stad"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -8091,6 +8324,47 @@
    "lastSeen": "2026-12-21"
   },
   {
+   "key": "barenbergseweg|118|3290",
+   "type": "house",
+   "subtype": "house",
+   "street": "Barenbergseweg",
+   "number": "118",
+   "postcode": "3290",
+   "town": "Diest",
+   "lat": 50.9969788,
+   "lng": 5.107046299999999,
+   "price": 450000,
+   "bedrooms": 4,
+   "living": 253,
+   "plot": 842,
+   "garden": 616,
+   "hasGarden": true,
+   "epc": "B",
+   "epcKwh": 172,
+   "year": 1994,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/0ae0c83c-def3-4e94-9c7f-517c70bfc7c9/300x300/d882b602c05452d6e41eaac03ca427f3.jpg",
+   "geo": {
+    "leuvenKm": 31.3,
+    "bearing": 65,
+    "inArea": true,
+    "station": {
+     "name": "Diest",
+     "km": 4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3290/22050177",
+     "agency": "Swevers Real Estate"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
    "key": "vossekotstraat|124|3271",
    "type": "house",
    "subtype": "house",
@@ -8610,108 +8884,6 @@
    "lastSeen": "2026-12-21"
   },
   {
-   "key": "mgrraeymaekersstraat|119|2235",
-   "type": "house",
-   "street": "Mgr. Raeymaekersstraat",
-   "number": "119",
-   "postcode": "2235",
-   "town": "Westmeerbeek",
-   "lat": 51.06061,
-   "lng": 4.82774,
-   "price": 467000,
-   "bedrooms": 3,
-   "living": 175,
-   "plot": 354,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/3b87666c-f3fe-4fba-9a64-6ee1b6e481ab-1024.jpg",
-   "geo": {
-    "leuvenKm": 22,
-    "bearing": 24,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1LWQU",
-     "agency": "Cloximmo"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "key": "mgrraeymaekersstraat|123|2235",
-   "type": "house",
-   "street": "Mgr. Raeymaekersstraat",
-   "number": "123",
-   "postcode": "2235",
-   "town": "Westmeerbeek",
-   "lat": 51.06061,
-   "lng": 4.82774,
-   "price": 467000,
-   "bedrooms": 3,
-   "living": 175,
-   "plot": 352,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/565c1252-50db-42f0-9412-06fe0c86b25a-1024.jpg",
-   "geo": {
-    "leuvenKm": 22,
-    "bearing": 24,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/137OQ",
-     "agency": "Cloximmo"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "key": "mgrraeymaekersstraat|121|2235",
-   "type": "house",
-   "street": "Mgr. Raeymaekersstraat",
-   "number": "121",
-   "postcode": "2235",
-   "town": "Westmeerbeek",
-   "lat": 51.06061,
-   "lng": 4.82774,
-   "price": 467000,
-   "bedrooms": 3,
-   "living": 175,
-   "plot": 353,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/76ecf659-c16c-4560-8952-518fb4b2e8ef-1024.jpg",
-   "geo": {
-    "leuvenKm": 22,
-    "bearing": 24,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1AJS8",
-     "agency": "Cloximmo"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
    "key": "borchtstraat|14|2230",
    "type": "house",
    "subtype": "house",
@@ -8745,40 +8917,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/22061931",
      "agency": "Immo Point Vleugels"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "key": "mgrraeymaekersstraat|115|2235",
-   "type": "house",
-   "street": "Mgr. Raeymaekersstraat",
-   "number": "115",
-   "postcode": "2235",
-   "town": "Westmeerbeek",
-   "lat": 51.06061,
-   "lng": 4.82774,
-   "price": 470000,
-   "bedrooms": 3,
-   "living": 208,
-   "plot": 356,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/b8516dc1-bdef-496d-8960-60e511eec163-1024.jpg",
-   "geo": {
-    "leuvenKm": 22,
-    "bearing": 24,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/13XS6",
-     "agency": "Cloximmo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -8933,40 +9071,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hallaar/2220/22066588",
      "agency": "InCigno Real Estate"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21"
-  },
-  {
-   "key": "mgrraeymaekersstraat|117|2235",
-   "type": "house",
-   "street": "Mgr. Raeymaekersstraat",
-   "number": "117",
-   "postcode": "2235",
-   "town": "Westmeerbeek",
-   "lat": 51.06061,
-   "lng": 4.82774,
-   "price": 475000,
-   "bedrooms": 3,
-   "living": 220,
-   "plot": 355,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/4984cc88-be7e-433d-9c60-d33c0cddaf48-1024.jpg",
-   "geo": {
-    "leuvenKm": 22,
-    "bearing": 24,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/174LZ",
-     "agency": "Cloximmo"
     }
    ],
    "firstSeen": "2026-12-21",
