@@ -144,7 +144,8 @@ export function rejectReason(l) {
   if (!epcOk) return 'epc';
   if (l.underOption) return 'under option';
   if (l.isNew) return 'new build';
-  if (l.year && l.year < CRITERIA.minBuildYear) return 'too old';
+  const renovated = l.renovated === true || (l.renovationYear && l.renovationYear >= CRITERIA.minRenovationYear);
+  if (l.year && l.year < CRITERIA.minBuildYear && !renovated) return 'too old';
   if (l.year && l.year > CRITERIA.maxBuildYear) return 'new build';
   if (l.type === 'house' && CRITERIA.houseNeedsGarden) {
     const garden = l.hasGarden === true || (l.garden || 0) > 0 || (l.hasGarden == null && (l.plot || 0) >= CRITERIA.minHousePlot);

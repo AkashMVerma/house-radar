@@ -60,6 +60,8 @@ export default async function immoscoop({ http, parse, cache, log }) {
       town: ad?.[2] || null,
       postcode: ad?.[3] || (c.href.match(/\/(\d{4})-/) || [])[1] || null,
       year: num(g(/Bouwjaar\s?(\d{4})/)),
+      renovationYear: num(g(/Renovatiejaar\s?(\d{4})/)),
+      renovated: /Staat pand\s?(Gerenoveerd|Pas gerenoveerd|Als nieuw)/.test(t) || null,
       garden: num(g(/Oppervlakte tuin\s?([\d.]+)\s?m²/)),
       hasGarden: /\bTuin\b/.test(t.slice(0, 400)) ? true : null,
       plot: num(g(/Perceeloppervlakte\s?([\d.]+)\s?m²/)),

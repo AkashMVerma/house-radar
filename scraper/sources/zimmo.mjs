@@ -50,6 +50,8 @@ export default async function zimmo({ http, parse, cache, log }) {
       plot: num(g(/Grondoppervlakte ([\d.]+)m²/)),
       living: num(g(/Woonoppervlakte ([\d.]+)m²/)),
       year: num(g(/Bouwjaar (\d{4})/)),
+      renovationYear: num(g(/Renovatiejaar (\d{4})/)),
+      renovated: /Staat van het gebouw (Vernieuwd|Nieuwe staat)/.test(t) || null,
       epc: normEpc(g(/energielabel is EPC ([A-G+\-]+)/)),
       epcKwh: num(g(/EPC-waarde (\d+)\s?kWh/)),
       bedrooms: num(g(/Aantal slaapkamers (\d+)/)),

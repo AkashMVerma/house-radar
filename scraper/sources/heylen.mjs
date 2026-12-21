@@ -38,6 +38,8 @@ export default async function heylen({ http, parse, cache, log }) {
       epcKwh: num(g(/Energieprestatie(\d+) kWh/)),
       hasGarden: /Tuin\s?Ja/.test(k) ? true : null,
       isNew: /Nieuwbouw/.test(staat),
+      renovated: /Gerenoveerd|Pas gerenoveerd/.test(staat) || null,
+      renovationYear: num(g(/Renovatiejaar(\d{4})/)),
       underOption: /Onder optie|In optie|Onder compromis/i.test(t.slice(0, 3000)),
       floor: /Verdieping\d/.test(k),
       photo: doc.querySelector('meta[property="og:image"]')?.getAttribute('content') || null,

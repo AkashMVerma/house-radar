@@ -15,7 +15,7 @@ const readJson = (u, d) => (existsSync(u) ? JSON.parse(readFileSync(u, 'utf8')) 
 const today = new Date().toISOString().slice(0, 10);
 const now = Date.now();
 
-const CACHE_VERSION = 2; // bump when a source's parsing changes, to re-read detail pages
+const CACHE_VERSION = 3; // bump when a source's parsing changes, to re-read detail pages
 let cacheAll = readJson(CACHE_FILE, {});
 if (cacheAll._v !== CACHE_VERSION) cacheAll = { _v: CACHE_VERSION };
 const prev = readJson(OUT_FILE, { listings: [] });
@@ -99,7 +99,7 @@ for (const p of prev.listings) {
 }
 
 const fields = ['key', 'type', 'subtype', 'street', 'number', 'postcode', 'town', 'lat', 'lng', 'price', 'bedrooms',
-  'living', 'plot', 'garden', 'hasGarden', 'epc', 'epcKwh', 'year', 'facades', 'photo', 'geo', 'sources', 'carriedOver'];
+  'living', 'plot', 'garden', 'hasGarden', 'epc', 'epcKwh', 'year', 'renovationYear', 'renovated', 'facades', 'photo', 'geo', 'sources', 'carriedOver'];
 const listings = [...merged.values()].map((l) => {
   const o = Object.fromEntries(fields.filter((f) => l[f] !== undefined && l[f] !== null).map((f) => [f, l[f]]));
   const p = prevByKey.get(l.key);

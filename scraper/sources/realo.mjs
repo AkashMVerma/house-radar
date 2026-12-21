@@ -54,6 +54,7 @@ export default async function realo({ http, parse, cache, log }) {
       living: num(g(/Bewoonbare oppervlakte ([\d.]+)\s?m2/)),
       bedrooms: num(g(/Slaapkamers (\d+)/)),
       year: num(g(/Bouwjaar (\d{4})/)),
+      renovationYear: num(g(/Renovatiejaar (\d{4})/)),
       epcKwh: num(g(/EPC-waarde (\d+)\s?kWh/)),
       epc: normEpc(g(/EPC-waarde \d+\s?kWh\/\(m2\/jaar\) \(([A-G+]+)\)/)),
       facades: { Open: 4, Halfopen: 3, Gesloten: 2 }[g(/Bebouwing (Open|Halfopen|Gesloten)/)] || null,

@@ -67,6 +67,7 @@ export default async function immoweb({ http, cache, log }) {
     cache[l.sourceId] = {
       year: b.constructionYear || null,
       condition: b.condition || null,
+      renovated: ['JUST_RENOVATED', 'AS_NEW'].includes(b.condition) || null,
       facades: b.facadeCount || null,
       garden: pr.gardenSurface || null,
       hasGarden: pr.hasGarden ?? null,

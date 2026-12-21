@@ -172,6 +172,7 @@ function card(l) {
     l.garden ? f(`${Math.round(l.garden)} m² garden`) : '',
     l.epc ? f(`EPC ${l.epc}`, 'epc') : l.epcKwh ? f(`${l.epcKwh} kWh/m²`, 'epc') : '',
     l.year ? f(`Built ${l.year}`) : '',
+    l.renovationYear ? f(`Renovated ${l.renovationYear}`) : l.renovated ? f('Renovated') : '',
     l.facades ? f({ 4: 'Detached', 3: 'Semi-detached', 2: 'Terraced' }[l.facades] || `${l.facades} façades`) : '',
   ].join('');
   const st = l.geo?.station;

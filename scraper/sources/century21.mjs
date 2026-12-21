@@ -55,6 +55,7 @@ export default async function century21({ http, log }) {
           year: p.yearOfConstruction ? +p.yearOfConstruction : null,
           facades: p.numberOfFacades || null,
           isNew: p.condition === 'NEW',
+          renovated: p.condition === 'RENOVATED' || null,
           photo: null,
           agency: 'Century 21',
           url: `https://www.century21.be/nl/pand/te-koop/${type === 'house' ? 'huis' : 'appartement'}/${slug(a.city)}/${p.id}`,
