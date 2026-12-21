@@ -1,0 +1,15 @@
+20:43:21 heylen: 3948 pins, 1104 in area under the price cap
+20:43:21 heylen: fetching 1104 detail pages
+20:43:21 zimmo FAILED: HTTP 403 (blocked?) https://www.zimmo.be/nl/provincie/vlaams-brabant/te-koop/huis/filter?price=480000&constructionYear=2024&bedrooms=2-&energyLabel=A_PLUS_PLUS,A_PLUS,A,A_MINUS,B_PLUS,B,B_MINUS,C_PLUS,C,C_MINUS!&spaces=garden&page=1
+20:43:29 century21: 217 results under the price cap
+20:43:30 realo FAILED: no results on 12 search pages (blocked?)
+20:43:37 era: 85 results, 49 houses/apartments
+20:43:37 era: fetching 36 detail pages
+20:43:53 immoweb: 1844 search results
+20:43:53 immoweb: fetching 810 detail pages
+20:43:54 immoscoop: HOUSE -> 23 cards so far
+20:44:26 immoscoop: APARTMENT -> 46 cards so far
+20:44:26 immoscoop: 46 results
+20:44:26 immoscoop: fetching 37 detail pages
+20:49:36 done: 403 listings [["immoweb",388],["zimmo","FAILED"],["immoscoop",19],["century21",4],["era",6],["heylen",50],["realo","FAILED"]]
+20:49:36 dropped: {"epc":1017,"too old":178,"under option":304,"new build":342,"station":35,"no garden":28,"no location":34,"area":40,"price":36,"bedrooms":258,"type":512}
