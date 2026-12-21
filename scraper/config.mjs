@@ -13,11 +13,11 @@ export const CRITERIA = {
   minHousePlot: 250, // if a house's garden flag is unknown, a plot this big counts as having one
 };
 
-// Area: Leuven towards Mol. Kept: within maxKm of Leuven AND bearing between
+// Area: Leuven towards Diest, not further. Kept: within maxKm of Leuven AND bearing between
 // minBearing and maxBearing (0 = north, 90 = east), or anything within nearKm of Leuven.
 export const AREA = {
   center: [50.8798, 4.7005], // Leuven station
-  maxKm: 47,
+  maxKm: 31, // up to Diest: Diest centre is ~28 km, its edges ~31 km
   nearKm: 6,
   minBearing: -15,
   maxBearing: 100,
@@ -35,17 +35,13 @@ export const POSTCODES = {
   '3391': 'meensel-kiezegem', '3460': 'bekkevoort', '3461': 'molenbeek-wersbeek', '3470': 'kortenaken',
   '3471': 'hoeleden', '3472': 'kersbeek-miskom', '3473': 'waanrode', '2220': 'heist-op-den-berg',
   '2221': 'booischot', '2222': 'itegem', '2223': 'schriek', '2230': 'herselt', '2235': 'hulshout',
-  '2250': 'olen', '2260': 'westerlo', '2270': 'herenthout', '2400': 'mol', '2430': 'laakdal',
-  '2431': 'veerle', '2440': 'geel', '2450': 'meerhout', '2490': 'balen', '2491': 'olmen',
-  '3545': 'halen', '3540': 'herk-de-stad', '3560': 'lummen', '3580': 'beringen', '3581': 'beverlo',
-  '3582': 'koersel', '3583': 'paal', '3945': 'ham', '3980': 'tessenderlo',
+  '2260': 'westerlo', '2270': 'herenthout', '2430': 'laakdal', '2431': 'veerle', '3545': 'halen',
 };
 
 export const IMMOSCOOP_MUNICIPALITIES = [
   'LEUVEN', 'HERENT', 'ROTSELAAR', 'TREMELO', 'BEGIJNENDIJK', 'AARSCHOT', 'LUBBEEK', 'HOLSBEEK',
   'SCHERPENHEUVEL_ZICHEM', 'DIEST', 'GLABBEEK', 'TIELT_WINGE', 'BEKKEVOORT', 'KORTENAKEN',
-  'HEIST_OP_DEN_BERG', 'HERSELT', 'HULSHOUT', 'WESTERLO', 'HERENTHOUT', 'OLEN', 'GEEL', 'LAAKDAL',
-  'MEERHOUT', 'MOL', 'BALEN', 'TESSENDERLO', 'HAM', 'BERINGEN', 'HALEN', 'HERK_DE_STAD', 'LUMMEN',
+  'HEIST_OP_DEN_BERG', 'HERSELT', 'HULSHOUT', 'WESTERLO', 'HERENTHOUT', 'LAAKDAL', 'HALEN',
 ];
 
 export const ZIMMO_PROVINCES = ['vlaams-brabant', 'antwerpen', 'limburg'];

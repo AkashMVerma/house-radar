@@ -8,7 +8,8 @@ exec >>"logs/$(date +%Y-%m).log" 2>&1
 echo "=== $(date) ==="
 git pull --rebase --autostash -q
 [ -d node_modules ] || npm ci --silent
-node scraper/run.mjs
+# Zimmo and Realo block GitHub's servers; GitHub fetches the other sites at 06:23.
+node scraper/run.mjs ${HOUSE_RADAR_SOURCES:-zimmo realo}
 git add site/data/listings.json site/data/runlog.txt data/cache.json
 if git diff --cached --quiet; then
   echo "No changes."

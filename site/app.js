@@ -33,7 +33,12 @@ const gh = (path, opts = {}) =>
     headers: { Authorization: `Bearer ${state.token}`, Accept: 'application/vnd.github+json', ...(opts.headers || {}) },
   });
 const b64decode = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
-const b64encode = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+const b64encode = (s) => {
+  const bytes = new TextEncoder().encode(s);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+};
 
 async function loadMarks() {
   if (!state.token) return;
@@ -119,9 +124,11 @@ function scoreAll(listings) {
 }
 
 // ---------- render ----------
+// "New" = first seen in the last 3 days, but not on the very first run (when everything is new).
 const isNew = (l) => {
+  if (!state.firstRun) state.firstRun = state.data.listings.reduce((m, x) => (x.firstSeen < m ? x.firstSeen : m), '9999');
   const days = (Date.parse(state.data.generatedAt) - Date.parse(l.firstSeen)) / 864e5;
-  return days < 3;
+  return days < 3 && l.firstSeen > state.firstRun;
 };
 
 function filtered() {
@@ -132,12 +139,25 @@ function filtered() {
   else if (state.tab === 'hidden') out = ls.filter((l) => mark(l) === 'no');
   else if (state.tab === 'new') out = ls.filter((l) => isNew(l) && mark(l) !== 'no');
   else out = ls.filter((l) => mark(l) !== 'no');
+  // Listings missing the sorted-on value go last.
+  const desc = (f) => (a, b) => (f(b) ?? -Infinity) - (f(a) ?? -Infinity);
+  const asc = (f) => (a, b) => (f(a) ?? Infinity) - (f(b) ?? Infinity);
+  const plotOrGarden = (l) => (l.type === 'apartment' ? l.garden ?? null : l.garden ?? l.plot ?? null);
   const by = {
     match: (a, b) => (b._score ?? -1) - (a._score ?? -1) || b.firstSeen.localeCompare(a.firstSeen),
     new: (a, b) => b.firstSeen.localeCompare(a.firstSeen) || (b._score ?? 0) - (a._score ?? 0),
-    price: (a, b) => a.price - b.price,
-    station: (a, b) => (a.geo?.station?.km ?? 99) - (b.geo?.station?.km ?? 99),
-  }[state.sort];
+    price: asc((l) => l.price),
+    priceDesc: desc((l) => l.price),
+    ppm: asc((l) => (l.living ? l.price / l.living : null)),
+    living: desc((l) => l.living),
+    plot: desc(plotOrGarden),
+    bedrooms: (a, b) => (b.bedrooms ?? 0) - (a.bedrooms ?? 0) || a.price - b.price,
+    year: desc((l) => l.year),
+    epc: (a, b) => (EPC_SCORE[b.epc] ?? -1) - (EPC_SCORE[a.epc] ?? -1) || (a.epcKwh ?? 999) - (b.epcKwh ?? 999),
+    station: asc((l) => l.geo?.station?.km),
+    leuven: asc((l) => l.geo?.leuvenKm),
+    priceDrop: desc((l) => (l.previousPrice && l.previousPrice > l.price ? l.previousPrice - l.price : null)),
+  }[state.sort] || ((a, b) => 0);
   return out.sort(by);
 }
 
@@ -161,9 +181,9 @@ function card(l) {
   const photo = l.photo ? `<img src="${esc(l.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
   return `<article class="card ${m?.status === 'liked' ? 'liked' : m?.status === 'no' ? 'no' : ''}">
     <a class="photo" href="${esc(l.sources?.[0]?.url)}" target="_blank" rel="noopener"><span class="ph">${esc(l.town || '')}</span>${photo}
-      <span class="badges">${isNew(l) ? '<span class="badge new">New</span>' : ''}${l.previousPrice ? '<span class="badge">Price changed</span>' : ''}${l.carriedOver ? '<span class="badge">Not re-checked today</span>' : ''}</span>${score}</a>
+      <span class="badges">${isNew(l) ? '<span class="badge new">New</span>' : ''}${l.previousPrice ? '<span class="badge">Price changed</span>' : ''}${(Date.parse(state.data.generatedAt) - Date.parse(l.lastSeen)) / 864e5 > 2 ? `<span class="badge">Last checked ${esc(l.lastSeen)}</span>` : ''}</span>${score}</a>
     <div class="body">
-      <div class="price">${eur(l.price)}${l.previousPrice ? `<s>${eur(l.previousPrice)}</s>` : ''}</div>
+      <div class="price">${eur(l.price)}${l.previousPrice ? `<s>${eur(l.previousPrice)}</s>` : ''}${l.living ? `<span class="ppm">${eur(l.price / l.living)}/m²</span>` : ''}</div>
       <div class="addr">${esc([l.street, l.number].filter(Boolean).join(' ') || 'Address on request')} <span class="town">· ${esc(l.postcode || '')} ${esc(l.town || '')}</span></div>
       <div class="facts">${facts}</div>
       <div class="muted">${st ? `${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.geo.leuvenKm} km from Leuven` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>

@@ -38,10 +38,19 @@
     <label>Max € <input id="maxPrice" type="number" step="5000" inputmode="numeric"></label>
     <label>Sort
       <select id="sort">
-        <option value="match">Match</option>
-        <option value="new">Newest</option>
-        <option value="price">Price</option>
-        <option value="station">Station distance</option>
+        <option value="match">Best match</option>
+        <option value="new">Newest listing</option>
+        <option value="price">Price: low to high</option>
+        <option value="priceDesc">Price: high to low</option>
+        <option value="ppm">Price per m² living</option>
+        <option value="living">Living area: largest</option>
+        <option value="plot">Plot / garden: largest</option>
+        <option value="bedrooms">Bedrooms: most</option>
+        <option value="year">Build year: newest</option>
+        <option value="epc">EPC: best first</option>
+        <option value="station">Closest to a station</option>
+        <option value="leuven">Closest to Leuven</option>
+        <option value="priceDrop">Price dropped</option>
       </select>
     </label>
     <span id="count" class="muted"></span>
@@ -51,7 +60,7 @@
 
   <footer class="foot">
     <div id="sources"></div>
-    <p class="muted">Area: north to east of Leuven up to ~45 km (towards Mol). Price ≤ €480k, EPC A–C, 2+ bedrooms, built 2024 or earlier, houses with a garden, station ≤ 10 km in a straight line. "Match" compares each listing with the ones you two liked.</p>
+    <p class="muted">Area: north to east of Leuven, up to Diest (~30 km). Price ≤ €480k, EPC A–C, 2+ bedrooms, built 2024 or earlier, houses with a garden, station ≤ 10 km in a straight line. "Match" compares each listing with the ones you two liked.</p>
   </footer>
 
   <dialog id="settings">

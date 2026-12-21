@@ -4,18 +4,20 @@ import { pool, num, clean, normEpc } from '../lib.mjs';
 const BASE = 'https://www.immoscoop.be';
 
 export default async function immoscoop({ http, parse, cache, log }) {
-  const muni = IMMOSCOOP_MUNICIPALITIES.map((m) => `municipalities=${m}`).join('&');
   const epc = 'epcLabels=A%2B%2B%2CA%2B%2CA&epcLabels=B&epcLabels=C';
   const cards = new Map();
-  for (const type of ['HOUSE', 'APARTMENT']) {
-    const q = `${muni}&offerTypes=FOR_SALE&price.max=${CRITERIA.maxPrice}&types=${type}&${epc}`;
-    for (let page = 1; page <= 25; page++) {
-      const doc = parse(await http.text(`${BASE}/zoeken/query?${q}&page=${page}`));
+  // One query per municipality: paging is unreliable outside a browser, and most towns fit on one page.
+  for (const type of ['HOUSE', 'APARTMENT']) for (const muni of IMMOSCOOP_MUNICIPALITIES) {
+    const q = `municipalities=${muni}&offerTypes=FOR_SALE&price.max=${CRITERIA.maxPrice}&types=${type}&${epc}`;
+    for (let page = 1; page <= 10; page++) {
+      const doc = parse(await http.text(`${BASE}/zoeken/query?${q}${page > 1 ? `&page=${page}` : ''}`));
       const as = [...doc.querySelectorAll('a[data-selector^="property-card:card"]')];
       if (!as.length) break;
+      let fresh = 0;
       for (const a of as) {
         const href = a.getAttribute('href') || '';
         if (href.startsWith('/project/') || cards.has(href)) continue;
+        fresh++;
         const g = (t) => num(a.querySelector(`[title="${t}"]`)?.textContent);
         cards.set(href, {
           href,
@@ -29,9 +31,8 @@ export default async function immoscoop({ http, parse, cache, log }) {
           underOption: /onder optie|in optie|onder compromis|verkocht/i.test(a.textContent),
         });
       }
-      if (as.length < 20) break;
+      if (as.length < 20 || !fresh) break;
     }
-    log(`immoscoop: ${type} -> ${cards.size} cards so far`);
   }
   log(`immoscoop: ${cards.size} results`);
 

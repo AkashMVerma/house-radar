@@ -37,7 +37,8 @@ async function runSource(name) {
   const t0 = Date.now();
   try {
     const items = await mod.default({ http: makeHttp(stats), parse, cache, log });
-    for (const [k, v] of Object.entries(cache)) if (!before.has(k) && v) v._at = now;
+    // spread expiry over 4 days so re-reads don't all land on the same day
+    for (const [k, v] of Object.entries(cache)) if (!before.has(k) && v) v._at = now - Math.random() * 4 * 864e5;
     cacheAll[name] = cache;
     return { name, ok: true, items, requests: stats.requests, seconds: Math.round((Date.now() - t0) / 1000) };
   } catch (e) {
@@ -81,10 +82,18 @@ for (const r of results) {
 }
 
 // Carry over listings from sources that failed this run, so a blocked site doesn't empty the page.
-const failed = new Set(results.filter((r) => !r.ok).map((r) => r.name));
+// Same for sources not run this time (the Mac runs only the sites that block GitHub, and vice versa).
+const okNow = new Set(results.filter((r) => r.ok).map((r) => r.name));
+const notFresh = (site) => !okNow.has(site);
 for (const p of prev.listings) {
-  if (merged.has(p.key)) continue;
-  if (p.sources.some((s) => failed.has(s.site))) merged.set(p.key, { ...p, carriedOver: true });
+  const keep = p.sources.filter((s) => notFresh(s.site));
+  if (!keep.length) continue;
+  const cur = merged.get(p.key);
+  if (cur) {
+    for (const s of keep) if (!cur.sources.some((x) => x.site === s.site)) cur.sources.push(s);
+  } else if (!(p.year && p.year < CRITERIA.minBuildYear) && !(p.year && p.year > CRITERIA.maxBuildYear) && p.price <= CRITERIA.maxPrice) {
+    merged.set(p.key, { ...p, carriedOver: true });
+  }
 }
 
 const fields = ['key', 'type', 'subtype', 'street', 'number', 'postcode', 'town', 'lat', 'lng', 'price', 'bedrooms',
