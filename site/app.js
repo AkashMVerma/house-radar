@@ -200,7 +200,7 @@ const TAB_RULES = {
 // Collections: listings from before collections existed were all "Direction Mol".
 const COLL_TEXT = {
   mol: 'Area: north to east of Leuven, up to Diest (32 km max), plus Geetbets and Boutersem.',
-  leuven: 'Area: anywhere within ~40 min by bike from the Grote Markt (~8.5 km straight line, any direction).',
+  leuven: 'Area: anywhere within ~40 min by e-bike from the Grote Markt (~10.7 km straight line, any direction).',
 };
 const collsOf = (l) => l.collections || ['mol'];
 const inColl = (l, c = state.coll) => collsOf(l).includes(c);
@@ -276,7 +276,7 @@ function card(l) {
       <div class="price">${l.price ? eur(l.price) : '—'}${l.previousPrice ? `<s>${eur(l.previousPrice)}</s>` : ''}${l.living ? `<span class="ppm">${eur(l.price / l.living)}/m²</span>` : ''}</div>
       <div class="addr">${addr}</div>
       <div class="facts">${facts}</div>
-      <div class="muted">${st ? `${l.approxLocation ? '~' : ''}${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.approxLocation ? '~' : ''}${l.geo.leuvenKm} km from Leuven` : ''}${state.coll === 'leuven' && l.geo?.bikeMin != null ? ` · ~${l.geo.bikeMin} min by bike to the Grote Markt` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>
+      <div class="muted">${st ? `${l.approxLocation ? '~' : ''}${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.approxLocation ? '~' : ''}${l.geo.leuvenKm} km from Leuven` : ''}${state.coll === 'leuven' && l.geo?.bikeMin != null ? ` · ~${l.geo.bikeMin} min by e-bike to the Grote Markt` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>
       <div class="links">${links}</div>
       <div class="actions">
         <button class="like ${m?.status === 'liked' ? 'on' : ''}" data-key="${esc(l.key)}" data-act="liked">♥ Like</button>

@@ -33,11 +33,11 @@ export const AREA = {
   excludePostcodes: ['3360', '3320', '3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350', '2440', '2400', '2250', '2450', '2490', '2200', '2460', '3580', '3583', '3560'] /* Bierbeek, Hoegaarden (they touch the Boutersem circle), Sint-Truiden, Tienen, Landen, Linter, + Geel, Mol, Olen, Meerhout, Balen, Herentals, Kasterlee, Beringen, Paal, Lummen */,
 };
 
-// "Near Leuven": anywhere within about 40 minutes by bike from the Grote Markt, in any direction.
-// 40 min at 16 km/h is ~10.7 km of road; roads wind ~25% more than a straight line, so ~8.5 km as the crow flies.
+// "Near Leuven": anywhere within about 40 minutes by e-bike from the Grote Markt, in any direction.
+// 40 min at 20 km/h is ~13.3 km of road; roads wind ~25% more than a straight line, so ~10.7 km as the crow flies.
 export const NEAR_LEUVEN = {
   center: [50.8789, 4.7010], // Grote Markt
-  bikeKmh: 16,
+  bikeKmh: 20, // e-bike (16 for a normal bike)
   detour: 1.25,
   maxMinutes: 40,
 };
@@ -61,7 +61,8 @@ export const POSTCODES = {
   // Near Leuven (other directions)
   '3040': 'huldenberg', '3050': 'oud-heverlee', '3051': 'sint-joris-weert', '3052': 'blanden', '3053': 'haasrode',
   '3054': 'vaalbeek', '3060': 'bertem', '3061': 'leefdaal', '3070': 'kortenberg', '3071': 'erps-kwerps',
-  '3078': 'everberg', '3150': 'haacht', '3360': 'bierbeek',
+  '3078': 'everberg', '3150': 'haacht', '3360': 'bierbeek', '3080': 'tervuren', '1910': 'kampenhout',
+  '1320': 'beauvechain', '1390': 'grez-doiceau',
 };
 
 export const IMMOSCOOP_MUNICIPALITIES = [
@@ -69,7 +70,7 @@ export const IMMOSCOOP_MUNICIPALITIES = [
   'SCHERPENHEUVEL_ZICHEM', 'DIEST', 'GLABBEEK', 'TIELT_WINGE', 'BEKKEVOORT', 'KORTENAKEN',
   'HEIST_OP_DEN_BERG', 'HERSELT', 'HULSHOUT', 'WESTERLO', 'HERENTHOUT', 'LAAKDAL', 'HALEN',
   'GEETBETS', 'BOUTERSEM',
-  'BIERBEEK', 'OUD_HEVERLEE', 'BERTEM', 'KORTENBERG', 'HULDENBERG', 'HAACHT',
+  'BIERBEEK', 'OUD_HEVERLEE', 'BERTEM', 'KORTENBERG', 'HULDENBERG', 'HAACHT', 'KAMPENHOUT', 'TERVUREN',
 ];
 
 export const ZIMMO_PROVINCES = ['vlaams-brabant', 'antwerpen', 'limburg'];

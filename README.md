@@ -14,8 +14,8 @@ Set in `scraper/config.mjs`:
   - **Direction Mol**: within ~31 km of Leuven (up to Diest), between due north and due east, plus anything
     within 6 km of Leuven, plus Geetbets and Boutersem (a 4 km circle around Vertrijk station). Sint-Truiden,
     Tienen, Landen, Linter, Bierbeek and Hoegaarden postcodes are excluded from this one.
-  - **Near Leuven**: anywhere within ~40 min by bike of the Grote Markt, in any direction (16 km/h, roads ~25%
-    longer than a straight line, so ~8.5 km as the crow flies). Change `NEAR_LEUVEN` in `scraper/config.mjs`.
+  - **Near Leuven**: anywhere within ~40 min by e-bike of the Grote Markt, in any direction (20 km/h, roads ~25%
+    longer than a straight line, so ~10.7 km as the crow flies). Change `NEAR_LEUVEN` in `scraper/config.mjs`.
   - All other rules (price, EPC, bedrooms, garden, build year, station) are the same for both.
 - Price ≤ €480,000, 2+ bedrooms, EPC A–C, built 2024 or earlier (no new builds, no projects).
 - Houses need a garden. Apartments are included without one.
