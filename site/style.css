@@ -83,7 +83,7 @@ dialog details { font-size: 13px; color: var(--muted); }
 .actions .optbtn.on { background: var(--warn); border-color: var(--warn); color: #fff; }
 .badge.opt { background: var(--warn); }
 .badge.applied { background: #2f5fb3; }
-.card.opt .photo img { filter: grayscale(.85); opacity: .7; }
+.card.opt .photo img { filter: grayscale(.85) brightness(1.08); }
 .card.applied { border-color: #2f5fb3; }
 .who b { color: var(--ink); }
 .controls label.check input { width: auto; }

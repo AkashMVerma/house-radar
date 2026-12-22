@@ -1,7 +1,8 @@
 # House Radar
 
 A daily search for houses and apartments between Leuven and Diest, published as one page on GitHub Pages.
-Every morning it reads Immoweb, Immoscoop, Century 21, ERA and Heylen, keeps what matches the
+Every morning it reads Immoweb, Immoscoop, Century 21, ERA, Heylen and the agency sites of Jan Stas, Marnix,
+Covas, Homies, BOND immo (formerly Verimass), We Invest and Immo Liv'it, keeps what matches the
 criteria, merges the same house found on several sites, and ranks everything by how close it is to the
 houses you liked.
 
@@ -24,6 +25,19 @@ Set in `scraper/config.mjs`:
   Each phone needs a fine-grained GitHub token with *Contents: read and write* on that one repo, entered
   once under Settings. The token stays in that browser.
 - **New** shows listings first seen in the last 3 days. Price changes are flagged.
+
+## Marks on the page
+
+Each card has four buttons, saved to the private `house-radar-marks` repository so you both see them:
+
+- **Like / Not interested**: used for ranking ("Best match"); Not interested also hides the listing.
+- **Applied**: who applied, when, and an optional note (visit time, offer). The Applied tab lists them, newest first,
+  and keeps showing a listing after it disappears from the sites.
+- **Under option**: for listings the sites haven't caught up on yet. Flagged listings leave Best matches and New
+  (tick "Show under option" to see them) and appear in the Under option tab. The daily run already drops anything a
+  site marks as under option.
+
+Immo 3000 isn't read: its listings only load through an API that needs the site's private key.
 
 ## Where it runs
 

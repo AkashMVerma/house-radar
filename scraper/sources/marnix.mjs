@@ -49,7 +49,9 @@ export default async function marnix({ http, parse, cache, log }) {
   await pool(need, 3, async (c) => {
     const h = await http.text(c.url);
     const doc = parse(h);
-    const ld = jsonLd(h).find((o) => o.address && o.address.postalCode) || {};
+    // The page also carries the agency's own address; take the block that describes this listing.
+    const lds = jsonLd(h).filter((o) => o.address && o.address.postalCode);
+    const ld = lds.find((o) => String(o['@id'] || '').includes(c.id)) || lds.find((o) => o.geo && o.numberOfBedrooms != null) || {};
     const t = clean(doc.body.textContent);
     const g = (re) => (t.match(re) || [])[1];
     const [street, number] = splitStreet(ld.address?.streetAddress || '');
