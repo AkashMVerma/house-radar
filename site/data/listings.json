@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:55:57.410Z",
+ "generatedAt": "2026-12-22T07:58:26.209Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -54,7 +54,7 @@
    "name": "immoweb",
    "ok": true,
    "requests": 24,
-   "seconds": 29,
+   "seconds": 27,
    "dropped": {
     "too old": 61,
     "epc": 575,
@@ -65,33 +65,33 @@
     "station": 9,
     "price": 1
    },
-   "kept": 208,
-   "found": 1245
+   "kept": 209,
+   "found": 1246
   },
   {
    "name": "immoscoop",
    "ok": true,
    "requests": 55,
-   "seconds": 75,
+   "seconds": 78,
    "dropped": {
     "no garden": 5,
-    "no price": 213,
+    "no price": 191,
     "price": 1,
-    "too old": 18,
-    "new build": 19,
-    "area": 2,
-    "epc": 3,
+    "too old": 19,
+    "new build": 22,
+    "area": 4,
+    "epc": 2,
     "under option": 7,
     "bedrooms": 10
    },
-   "kept": 64,
-   "found": 342
+   "kept": 74,
+   "found": 335
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 5,
    "dropped": {
     "bedrooms": 192,
     "epc": 27,
@@ -104,7 +104,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 12,
+   "seconds": 11,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -153,9 +153,9 @@
    "name": "marnix",
    "ok": true,
    "requests": 19,
-   "seconds": 12,
+   "seconds": 14,
    "dropped": {
-    "no location": 8,
+    "area": 8,
     "bedrooms": 4
    },
    "kept": 0,
@@ -165,7 +165,7 @@
    "name": "covas",
    "ok": true,
    "requests": 1,
-   "seconds": 2,
+   "seconds": 3,
    "dropped": {
     "epc": 2
    },
@@ -175,24 +175,24 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 36,
-   "seconds": 20,
+   "requests": 26,
+   "seconds": 17,
    "dropped": {
     "epc": 5,
-    "bedrooms": 11,
+    "bedrooms": 13,
     "under option": 2,
     "area": 2,
     "station": 1,
-    "new build": 6
+    "new build": 8
    },
    "kept": 3,
-   "found": 30
+   "found": 34
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 5,
-   "seconds": 7,
+   "seconds": 12,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -207,7 +207,7 @@
    "name": "weinvest",
    "ok": true,
    "requests": 7,
-   "seconds": 8,
+   "seconds": 9,
    "dropped": {
     "epc": 5,
     "new build": 3,
@@ -234,18 +234,17 @@
   }
  ],
  "rejected": {
-  "too old": 91,
-  "epc": 709,
+  "too old": 92,
+  "epc": 708,
   "no garden": 31,
-  "area": 86,
-  "new build": 218,
+  "area": 96,
+  "new build": 228,
   "under option": 214,
   "station": 10,
   "price": 12,
-  "no price": 213,
-  "bedrooms": 309,
-  "type": 121,
-  "no location": 8
+  "no price": 191,
+  "bedrooms": 311,
+  "type": 121
  },
  "listings": [
   {
@@ -432,6 +431,42 @@
    "lastSeen": "2026-12-22"
   },
   {
+   "key": "wolfsdonksesteenweg|1|2230",
+   "type": "apartment",
+   "street": "Wolfsdonksesteenweg",
+   "number": "1",
+   "postcode": "2230",
+   "town": "Herselt",
+   "lat": 51.05198704,
+   "lng": 4.8807621,
+   "price": 357270,
+   "bedrooms": 2,
+   "living": 97,
+   "epc": "A",
+   "epcKwh": 35,
+   "year": 2021,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/590973cc-0010-4cdc-ba57-db49491e71ef-1024.jpg",
+   "geo": {
+    "leuvenKm": 22.9,
+    "bearing": 33,
+    "inArea": true,
+    "station": {
+     "name": "Langdorp",
+     "km": 5.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1B6B4",
+     "agency": "Debaco Immobiliën"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
    "key": "franzschollaertsstraat|28|3010",
    "type": "apartment",
    "street": "Franz Schollaertsstraat",
@@ -462,6 +497,75 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3010-kessel-lo/1SF76",
      "agency": "Ontdek wat haalbaar lijkt voor jou"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "stationsstraat|21|2230",
+   "type": "apartment",
+   "street": "Stationsstraat",
+   "number": "21",
+   "postcode": "2230",
+   "town": "Herselt",
+   "lat": 51.0323405,
+   "lng": 4.8308149,
+   "price": 395000,
+   "bedrooms": 2,
+   "living": 124,
+   "epc": "A",
+   "year": 2019,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/448f0b38-4325-40db-bba9-cf492d0d861a-1024.jpg",
+   "geo": {
+    "leuvenKm": 19.3,
+    "bearing": 28,
+    "inArea": true,
+    "station": {
+     "name": "Begijnendijk",
+     "km": 2.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
+     "agency": "Vastgoedpartners Mol"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "dorpsstraat|47|3470",
+   "type": "house",
+   "street": "Dorpsstraat",
+   "number": "47",
+   "postcode": "3470",
+   "town": "Kortenaken",
+   "lat": 50.90977,
+   "lng": 5.05792,
+   "price": 415744,
+   "bedrooms": 4,
+   "plot": 2009,
+   "epc": "A",
+   "epcKwh": 0,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dccb8676-856b-4e41-a00a-b3d68ebbdcb5-1024.jpg",
+   "geo": {
+    "leuvenKm": 25.3,
+    "bearing": 82,
+    "inArea": true,
+    "station": {
+     "name": "Diest",
+     "km": 9.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
+     "agency": "SIBOMATOude"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -2029,6 +2133,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
+     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5274,6 +5383,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
