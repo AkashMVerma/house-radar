@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:14:06.051Z",
+ "generatedAt": "2026-12-22T17:19:41.623Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -53,8 +53,8 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 30,
-   "seconds": 37,
+   "requests": 24,
+   "seconds": 27,
    "dropped": {
     "too old": 59,
     "area": 59,
@@ -65,33 +65,33 @@
     "station": 9,
     "price": 1
    },
-   "kept": 207,
-   "found": 1236
+   "kept": 206,
+   "found": 1235
   },
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 58,
-   "seconds": 83,
+   "requests": 55,
+   "seconds": 81,
    "dropped": {
-    "no garden": 4,
-    "no price": 216,
+    "no garden": 3,
+    "no price": 221,
     "price": 1,
     "too old": 14,
-    "new build": 16,
-    "area": 2,
-    "epc": 1,
+    "new build": 8,
+    "epc": 2,
+    "area": 4,
     "under option": 7,
     "bedrooms": 10
    },
-   "kept": 63,
-   "found": 334
+   "kept": 61,
+   "found": 331
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 7,
    "dropped": {
     "bedrooms": 192,
     "epc": 27,
@@ -135,23 +135,32 @@
   },
   {
    "name": "janstas",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) https://immojanstas.be/nl/kopen",
-   "requests": 0,
-   "dropped": {},
-   "kept": 0,
-   "found": 0
+   "ok": true,
+   "requests": 2,
+   "seconds": 5,
+   "dropped": {
+    "bedrooms": 17,
+    "area": 5,
+    "too old": 1,
+    "epc": 7,
+    "under option": 14,
+    "no garden": 2
+   },
+   "kept": 6,
+   "found": 52
   },
   {
    "name": "marnix",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) https://www.marnixvastgoed.be/te-koop/woningen?pageindex=1",
-   "requests": 0,
-   "dropped": {},
-   "kept": 0,
-   "found": 0
+   "ok": true,
+   "requests": 7,
+   "seconds": 9,
+   "dropped": {
+    "area": 1,
+    "epc": 4,
+    "bedrooms": 4
+   },
+   "kept": 3,
+   "found": 12
   },
   {
    "name": "covas",
@@ -167,21 +176,22 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 87,
-   "seconds": 37,
+   "requests": 67,
+   "seconds": 31,
    "dropped": {
-    "bedrooms": 6,
-    "epc": 1,
-    "new build": 2
+    "bedrooms": 10,
+    "epc": 2,
+    "under option": 1,
+    "new build": 3
    },
-   "kept": 1,
-   "found": 10
+   "kept": 2,
+   "found": 18
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 5,
-   "seconds": 8,
+   "seconds": 7,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -196,7 +206,7 @@
    "name": "weinvest",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 8,
    "dropped": {
     "epc": 5,
     "new build": 3,
@@ -209,7 +219,7 @@
    "name": "immolivit",
    "ok": true,
    "requests": 11,
-   "seconds": 16,
+   "seconds": 15,
    "dropped": {
     "bedrooms": 9,
     "epc": 7,
@@ -223,26 +233,25 @@
   },
   {
    "name": "ardes",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) https://ardes.be/nl/te-koop",
-   "requests": 0,
+   "ok": true,
+   "requests": 2,
+   "seconds": 5,
    "dropped": {},
    "kept": 0,
    "found": 0
   }
  ],
  "rejected": {
-  "too old": 84,
-  "area": 78,
-  "epc": 693,
-  "no garden": 28,
-  "new build": 217,
-  "under option": 195,
+  "too old": 85,
+  "area": 86,
+  "epc": 706,
+  "no garden": 29,
+  "new build": 210,
+  "under option": 210,
   "station": 9,
   "price": 12,
-  "no price": 216,
-  "bedrooms": 283,
+  "no price": 221,
+  "bedrooms": 308,
   "type": 121
  },
  "listings": [
@@ -585,6 +594,8 @@
    "price": 389000,
    "bedrooms": 4,
    "living": 145,
+   "plot": 224,
+   "hasGarden": false,
    "epc": "C",
    "epcKwh": 214,
    "year": 1995,
@@ -643,41 +654,6 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
      "agency": "Vastgoedpartners Mol"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "dorpsstraat|47|3470",
-   "type": "house",
-   "street": "Dorpsstraat",
-   "number": "47",
-   "postcode": "3470",
-   "town": "Kortenaken",
-   "lat": 50.90977,
-   "lng": 5.05792,
-   "price": 415744,
-   "bedrooms": 4,
-   "plot": 2009,
-   "epc": "A",
-   "epcKwh": 0,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dccb8676-856b-4e41-a00a-b3d68ebbdcb5-1024.jpg",
-   "geo": {
-    "leuvenKm": 25.3,
-    "bearing": 82,
-    "inArea": true,
-    "station": {
-     "name": "Diest",
-     "km": 9.3
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
-     "agency": "SIBOMATOude"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -2197,6 +2173,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
+     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -3851,11 +3832,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4838,13 +4814,11 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
-   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
-   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -4862,11 +4836,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
-     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4951,11 +4920,6 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
-     "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -5313,6 +5277,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -6316,6 +6285,7 @@
    "bedrooms": 2,
    "living": 92,
    "plot": 92,
+   "hasGarden": false,
    "epc": "B",
    "epcKwh": 118,
    "year": 2010,
@@ -6342,11 +6312,17 @@
      "agency": "Homiés - Verkoop"
     },
     {
+     "site": "homies",
+     "url": "https://homies.be/panden/4525572/",
+     "agency": "Homies"
+    },
+    {
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
      "agency": "We Invest"
     }
    ],
+   "approxLocation": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -8578,6 +8554,7 @@
    "price": 464000,
    "bedrooms": 2,
    "living": 96,
+   "hasGarden": true,
    "epc": "B",
    "epcKwh": 175,
    "year": 2015,
