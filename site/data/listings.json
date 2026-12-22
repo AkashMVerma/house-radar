@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:19:41.623Z",
+ "generatedAt": "2026-12-22T22:05:05.093Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -27,7 +27,19 @@
    "nearKm": 6,
    "minBearing": -15,
    "maxBearing": 100,
+   "extraAreas": [
+    {
+     "name": "Boutersem",
+     "center": [
+      50.836,
+      4.836
+     ],
+     "km": 4
+    }
+   ],
    "excludePostcodes": [
+    "3360",
+    "3320",
     "3800",
     "3803",
     "3806",
@@ -53,77 +65,76 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 24,
-   "seconds": 27,
+   "requests": 35,
+   "seconds": 49,
    "dropped": {
+    "epc": 593,
+    "new build": 157,
+    "area": 68,
+    "no garden": 22,
     "too old": 59,
-    "area": 59,
-    "epc": 572,
-    "no garden": 21,
-    "new build": 153,
     "under option": 155,
-    "station": 9,
+    "station": 10,
     "price": 1
    },
-   "kept": 206,
-   "found": 1235
+   "kept": 208,
+   "found": 1273
   },
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 55,
-   "seconds": 81,
+   "requests": 67,
+   "seconds": 96,
    "dropped": {
-    "no garden": 3,
-    "no price": 221,
+    "no garden": 4,
+    "no price": 213,
     "price": 1,
-    "too old": 14,
-    "new build": 8,
+    "too old": 13,
+    "new build": 20,
+    "area": 10,
     "epc": 2,
-    "area": 4,
     "under option": 7,
     "bedrooms": 10
    },
-   "kept": 61,
-   "found": 331
+   "kept": 63,
+   "found": 343
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 10,
    "dropped": {
-    "bedrooms": 192,
-    "epc": 27,
-    "area": 2
+    "bedrooms": 191,
+    "epc": 26
    },
    "kept": 4,
-   "found": 225
+   "found": 221
   },
   {
    "name": "era",
    "ok": true,
-   "requests": 14,
-   "seconds": 16,
+   "requests": 15,
+   "seconds": 19,
    "dropped": {
     "too old": 4,
     "epc": 14,
-    "bedrooms": 25,
+    "bedrooms": 22,
     "price": 1
    },
    "kept": 5,
-   "found": 49
+   "found": 46
   },
   {
    "name": "heylen",
    "ok": true,
-   "requests": 1,
-   "seconds": 2,
+   "requests": 2,
+   "seconds": 3,
    "dropped": {
-    "type": 121,
+    "type": 120,
     "bedrooms": 18,
     "new build": 34,
-    "epc": 60,
+    "epc": 61,
     "too old": 4,
     "area": 9,
     "under option": 31,
@@ -137,11 +148,10 @@
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 5,
+   "seconds": 6,
    "dropped": {
     "bedrooms": 17,
-    "area": 5,
-    "too old": 1,
+    "area": 6,
     "epc": 7,
     "under option": 14,
     "no garden": 2
@@ -166,7 +176,7 @@
    "name": "covas",
    "ok": true,
    "requests": 1,
-   "seconds": 2,
+   "seconds": 3,
    "dropped": {
     "epc": 2
    },
@@ -176,22 +186,23 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 67,
-   "seconds": 31,
+   "requests": 51,
+   "seconds": 28,
    "dropped": {
-    "bedrooms": 10,
-    "epc": 2,
+    "bedrooms": 13,
+    "epc": 4,
     "under option": 1,
-    "new build": 3
+    "station": 1,
+    "new build": 4
    },
    "kept": 2,
-   "found": 18
+   "found": 25
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 5,
-   "seconds": 7,
+   "seconds": 8,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -205,15 +216,15 @@
   {
    "name": "weinvest",
    "ok": true,
-   "requests": 7,
-   "seconds": 8,
+   "requests": 9,
+   "seconds": 12,
    "dropped": {
-    "epc": 5,
+    "epc": 7,
     "new build": 3,
     "bedrooms": 19
    },
    "kept": 5,
-   "found": 32
+   "found": 34
   },
   {
    "name": "immolivit",
@@ -242,17 +253,17 @@
   }
  ],
  "rejected": {
-  "too old": 85,
-  "area": 86,
-  "epc": 706,
-  "no garden": 29,
-  "new build": 210,
+  "epc": 731,
+  "new build": 222,
+  "area": 100,
+  "no garden": 31,
+  "too old": 83,
   "under option": 210,
-  "station": 9,
+  "station": 11,
   "price": 12,
-  "no price": 221,
-  "bedrooms": 308,
-  "type": 121
+  "no price": 213,
+  "bedrooms": 307,
+  "type": 120
  },
  "listings": [
   {
@@ -287,6 +298,80 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22078914",
      "agency": "ERA Nobis - Herk-de-Stad"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "ernestclaesstraat|10|2260",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Ernest Claesstraat",
+   "number": "10",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.112551,
+   "lng": 4.8639285,
+   "price": 274000,
+   "bedrooms": 2,
+   "living": 83,
+   "garden": 240,
+   "hasGarden": true,
+   "epc": "A",
+   "epcKwh": 83,
+   "year": 1998,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/07f10751-37ba-4c2f-a497-1f3eced05a19/300x300/1e972ca53e013338a72914e1abc336d6.jpg",
+   "geo": {
+    "leuvenKm": 28.3,
+    "bearing": 24,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 7.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westerlo/2260/22081075",
+     "agency": "Immo De Groot & Celen BV"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "doelstraat|53|3545",
+   "type": "apartment",
+   "street": "Doelstraat",
+   "number": "53",
+   "postcode": "3545",
+   "town": "Halen",
+   "lat": 50.9473202,
+   "lng": 5.1129243,
+   "price": 275000,
+   "bedrooms": 2,
+   "living": 95,
+   "epc": "B",
+   "epcKwh": 191,
+   "year": 2008,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/317ee0b7-74e0-42b3-a822-cb8425aa78de-1024.jpg",
+   "geo": {
+    "leuvenKm": 29.9,
+    "bearing": 75,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 5.5
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3545-halen/1S9K1",
+     "agency": "Immo OxfordIsabellaplein 5/0, 3270 Scherpenheuvel"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -368,6 +453,45 @@
    "lastSeen": "2026-12-22"
   },
   {
+   "key": "heirbaan|103|3450",
+   "type": "house",
+   "subtype": "house",
+   "street": "Heirbaan",
+   "number": "103",
+   "postcode": "3450",
+   "town": "Geetbets",
+   "lat": 50.9069757,
+   "lng": 5.0997982,
+   "price": 298000,
+   "bedrooms": 2,
+   "living": 209,
+   "plot": 831,
+   "epc": "C",
+   "epcKwh": 261,
+   "year": 1979,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/43ddaf1f-e40e-4785-8a5c-de5b321cf094/300x300/869019e4f17b61aa4b389aacabb63170.jpg",
+   "geo": {
+    "leuvenKm": 28.2,
+    "bearing": 84,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 8.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/geetbets/3450/21952228",
+     "agency": "IMMOLIGHT"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
    "key": "immoweb:21973999",
    "type": "apartment",
    "subtype": "apartment",
@@ -436,6 +560,83 @@
     }
    ],
    "approxLocation": true,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "immoweb:21982087",
+   "type": "apartment",
+   "subtype": "apartment",
+   "postcode": "3370",
+   "town": "Zwijndrecht",
+   "lat": 50.84735,
+   "lng": 4.83362,
+   "price": 325000,
+   "bedrooms": 3,
+   "living": 95,
+   "garden": 72,
+   "hasGarden": true,
+   "epc": "B",
+   "epcKwh": 192,
+   "year": 1970,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/9db25473-e095-4af7-b036-f96b3152326f/300x300/d2f9ca65b97dda3518eb7bf91f449b4b.jpg",
+   "geo": {
+    "leuvenKm": 10,
+    "bearing": 111,
+    "inArea": true,
+    "station": {
+     "name": "Vertrijk",
+     "km": 1.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/zwijndrecht/3370/21982087",
+     "agency": "Janssen en Janssen Antwerpen"
+    }
+   ],
+   "approxLocation": true,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "heirbaan|28|3450",
+   "type": "house",
+   "street": "Heirbaan",
+   "number": "28",
+   "postcode": "3450",
+   "town": "Geetbets",
+   "lat": 50.8915942,
+   "lng": 5.0988511,
+   "price": 329000,
+   "bedrooms": 2,
+   "living": 140,
+   "plot": 1976,
+   "epc": "A",
+   "epcKwh": 87,
+   "year": 1949,
+   "renovationYear": 2024,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/c0aa0ced-0a9c-4027-a22f-db9b855157fd-1024.jpg",
+   "geo": {
+    "leuvenKm": 28,
+    "bearing": 87,
+    "inArea": true,
+    "station": {
+     "name": "Sint-Truiden",
+     "km": 9.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1SAYM",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    }
+   ],
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22"
   },
@@ -549,40 +750,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "sintjansstraat|62|3118",
-   "type": "apartment",
-   "street": "Sint Jansstraat",
-   "number": "62-64-66",
-   "postcode": "3118",
-   "town": "Werchter",
-   "lat": 50.9721465,
-   "lng": 4.6987182,
-   "price": 385000,
-   "bedrooms": 2,
-   "living": 107,
-   "plot": 126,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/096e4a41-d0f0-441e-b95a-293c17ed20f2-1024.jpg",
-   "geo": {
-    "leuvenKm": 10.3,
-    "bearing": -1,
-    "inArea": true,
-    "station": {
-     "name": "Wezemaal",
-     "km": 3.9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3118-werchter/135AZ",
-     "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "franzschollaertsstraat|28|3010",
    "type": "apartment",
    "street": "Franz Schollaertsstraat",
@@ -660,6 +827,43 @@
    "lastSeen": "2026-12-22"
   },
   {
+   "key": "kwadestraat|80|3450",
+   "type": "house",
+   "street": "Kwadestraat",
+   "number": "80",
+   "postcode": "3450",
+   "town": "Geetbets",
+   "lat": 50.90517,
+   "lng": 5.11529,
+   "price": 430000,
+   "bedrooms": 3,
+   "living": 203,
+   "plot": 882,
+   "garden": 652,
+   "epc": "A",
+   "epcKwh": 0,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/f4b0b5e3-0264-41b4-9cf0-400116e1943c-1024.jpg",
+   "geo": {
+    "leuvenKm": 29.2,
+    "bearing": 84,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 8.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1G04J",
+     "agency": "Swevers Vastgoed - Beringen"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
    "key": "oudebevelsesteenweg|67|2560",
    "type": "house",
    "street": "Oude Bevelsesteenweg",
@@ -730,6 +934,11 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/21961215",
+     "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/17TPO",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -1135,6 +1344,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/21578601",
      "agency": "IMMO SP"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1ROQI",
+     "agency": "Immo SP - GeelPas 174, 2440 Geel"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -1726,6 +1940,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/21715486",
      "agency": "Immo Diest"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3545-halen/1ANKM",
+     "agency": "Immo Diest - Diest"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2444,6 +2663,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22014717",
      "agency": "Soold"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3545-halen/1069S",
+     "agency": "SooldHalensebaan 155, 3290 Diest"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -3832,6 +4056,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4496,43 +4725,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "leuvensebaan|13|2223",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Leuvensebaan",
-   "number": "13",
-   "postcode": "2223",
-   "town": "Schriek",
-   "lat": 51.0265056,
-   "lng": 4.693531300000001,
-   "price": 369000,
-   "bedrooms": 2,
-   "living": 90,
-   "epc": "A",
-   "epcKwh": 30,
-   "year": 2021,
-   "renovated": true,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/9bef0af6-9311-4b79-bfbf-edb0a3f0cb33/300x300/917c369fbbb832ffcbf5abc11c8c913e.jpg",
-   "geo": {
-    "leuvenKm": 16.3,
-    "bearing": -2,
-    "inArea": true,
-    "station": {
-     "name": "Heist-op-den-Berg",
-     "km": 5.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/schriek/2223/22029848",
-     "agency": "Boonstra Vastgoed"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "vilvoordsebaan|40|3020",
    "type": "apartment",
    "subtype": "apartment",
@@ -4814,11 +5006,13 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
+   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
+   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -4836,6 +5030,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4920,6 +5119,11 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
+     "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -5145,7 +5349,7 @@
    "living": 97,
    "epc": "B",
    "facades": 4,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/5609984a-d5ec-449e-bada-36df836c4dd7/300x300/536bb314d698cba1875cabe77c7ea241.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/5609984a-d5ec-449e-bada-36df836c4dd7/300x300/7d0ad87bb3f536f6a0fc9628f9a0a28d.jpg",
    "geo": {
     "leuvenKm": 27.3,
     "bearing": 64,
@@ -5998,7 +6202,6 @@
    "epc": "A",
    "epcKwh": 78,
    "year": 2017,
-   "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/f7e699c6-5d7c-4701-a191-fb2a31bf1514/300x300/0d9c72b6eb99e632f01749212d3ca895.jpg",
    "geo": {
     "leuvenKm": 8.3,
@@ -6014,11 +6217,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/wezemaal/3111/22044885",
      "agency": "Immo Jan Stas"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3111-wezemaal/1S5KK",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     },
     {
      "site": "janstas",
@@ -8817,6 +9015,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/22061931",
      "agency": "Immo Point Vleugels"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SANW",
+     "agency": "Immo Point VleugelsPastoor"
     }
    ],
    "firstSeen": "2026-12-21",
