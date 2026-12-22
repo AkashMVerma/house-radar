@@ -6,7 +6,7 @@ const BASE = 'https://www.marnixvastgoed.be';
 const LISTS = [['house', '/te-koop/woningen'], ['apartment', '/te-koop/appartementen']];
 
 export function splitStreet(s) {
-  const m = clean(s).match(/^(.*?)\s+(\d+\s?[A-Za-z]?(?:\s?(?:bus|bte|\/)\s?\S+)?)$/);
+  const m = clean(s).match(/^(.*?)\s+(\d+\s?[A-Za-z]?(?:\s?(?:bus|bte|\/|[A-Za-z])\s?[\w.]+)?)$/);
   return m ? [m[1], m[2]] : [clean(s), null];
 }
 
