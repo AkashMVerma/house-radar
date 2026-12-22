@@ -13,6 +13,7 @@ const state = {
   marks: {},
   sha: null,
   tab: 'best',
+  coll: store.get('hr.coll', 'mol'), // 'mol' (Direction Mol) or 'leuven' (Near Leuven)
   type: store.get('hr.type', 'all'),
   sort: store.get('hr.sort', 'match'),
   maxPrice: +store.get('hr.maxPrice', 480000),
@@ -126,7 +127,7 @@ function snapshot(l) {
   return { type: l.type, price: l.price, plot: l.plot ?? null, living: l.living ?? null, bedrooms: l.bedrooms ?? null,
     year: l.year ?? null, epc: l.epc ?? null, lat: l.lat, lng: l.lng, station: l.geo?.station?.km ?? null,
     facades: l.facades ?? null, label: `${l.street || ''} ${l.number || ''}, ${l.town || ''}`.trim(),
-    url: l.sources?.[0]?.url ?? null, photo: l.photo ?? null };
+    url: l.sources?.[0]?.url ?? null, photo: l.photo ?? null, collections: l.collections ?? null };
 }
 function kmBetween(a, b, c, d) {
   const r = (x) => (x * Math.PI) / 180;
@@ -182,6 +183,7 @@ function goneListings() {
       year: m.f.year, epc: m.f.epc, lat: m.f.lat, lng: m.f.lng, facades: m.f.facades, photo: m.f.photo,
       label: m.f.label, firstSeen: (m.at || m.applied?.at || '').slice(0, 10), lastSeen: '',
       sources: m.f.url ? [{ site: 'link', url: m.f.url }] : [],
+      collections: m.f.collections || null,
     }));
 }
 
@@ -195,8 +197,16 @@ const TAB_RULES = {
   hidden: (l, m) => !l.gone && m?.status === 'no',
 };
 
+// Collections: listings from before collections existed were all "Direction Mol".
+const COLL_TEXT = {
+  mol: 'Area: north to east of Leuven, up to Diest (32 km max), plus Geetbets and Boutersem.',
+  leuven: 'Area: anywhere within ~40 min by bike from the Grote Markt (~8.5 km straight line, any direction).',
+};
+const collsOf = (l) => l.collections || ['mol'];
+const inColl = (l, c = state.coll) => collsOf(l).includes(c);
+
 function pool() {
-  return [...state.data.listings, ...goneListings()];
+  return [...state.data.listings, ...goneListings()].filter((l) => inColl(l));
 }
 
 function filtered() {
@@ -222,7 +232,7 @@ function filtered() {
     year: desc((l) => l.year),
     epc: (a, b) => (EPC_SCORE[b.epc] ?? -1) - (EPC_SCORE[a.epc] ?? -1) || (a.epcKwh ?? 999) - (b.epcKwh ?? 999),
     station: asc((l) => l.geo?.station?.km),
-    leuven: asc((l) => l.geo?.leuvenKm),
+    leuven: asc((l) => (state.coll === 'leuven' ? l.geo?.centreKm : l.geo?.leuvenKm)),
     priceDrop: desc((l) => (l.previousPrice && l.previousPrice > l.price ? l.previousPrice - l.price : null)),
   }[state.sort] || ((a, b) => 0);
   return out.sort(by);
@@ -266,7 +276,7 @@ function card(l) {
       <div class="price">${l.price ? eur(l.price) : '—'}${l.previousPrice ? `<s>${eur(l.previousPrice)}</s>` : ''}${l.living ? `<span class="ppm">${eur(l.price / l.living)}/m²</span>` : ''}</div>
       <div class="addr">${addr}</div>
       <div class="facts">${facts}</div>
-      <div class="muted">${st ? `${l.approxLocation ? '~' : ''}${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.approxLocation ? '~' : ''}${l.geo.leuvenKm} km from Leuven` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>
+      <div class="muted">${st ? `${l.approxLocation ? '~' : ''}${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.approxLocation ? '~' : ''}${l.geo.leuvenKm} km from Leuven` : ''}${state.coll === 'leuven' && l.geo?.bikeMin != null ? ` · ~${l.geo.bikeMin} min by bike to the Grote Markt` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>
       <div class="links">${links}</div>
       <div class="actions">
         <button class="like ${m?.status === 'liked' ? 'on' : ''}" data-key="${esc(l.key)}" data-act="liked">♥ Like</button>
@@ -291,6 +301,13 @@ function render() {
     b.classList.toggle('on', b.dataset.tab === state.tab);
     b.innerHTML = `${b.textContent.replace(/\s*\d+$/, '')}<span class="n">${counts[b.dataset.tab]}</span>`;
   });
+  document.querySelectorAll('#collSeg button').forEach((b) => {
+    const c = b.dataset.coll;
+    const n = state.data.listings.filter((l) => inColl(l, c) && state.marks[l.key]?.status !== 'no').length;
+    b.classList.toggle('on', c === state.coll);
+    b.innerHTML = `${b.textContent.replace(/\s*\d+$/, '')}<span class="n">${n}</span>`;
+  });
+  $('#areaText').textContent = COLL_TEXT[state.coll] || '';
   document.querySelectorAll('#typeSeg button').forEach((b) => b.classList.toggle('on', b.dataset.type === state.type));
   $('#sort').value = state.sort;
   $('#maxPrice').value = state.maxPrice;
@@ -329,6 +346,7 @@ document.addEventListener('click', (e) => {
   const t = e.target.closest('button');
   if (!t) return;
   if (t.dataset.tab) { state.tab = t.dataset.tab; render(); }
+  if (t.dataset.coll) { state.coll = t.dataset.coll; store.set('hr.coll', state.coll); render(); }
   if (t.dataset.type) { state.type = t.dataset.type; store.set('hr.type', state.type); render(); }
   if (t.dataset.act) {
     const key = t.dataset.key;

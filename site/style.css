@@ -26,6 +26,10 @@ h1 { font-size: 22px; margin: 0; letter-spacing: -.01em; }
 .banner { background: var(--warn-soft); color: var(--warn); padding: 10px 14px; border-radius: 10px; margin: 4px 0 10px; font-size: 14px; }
 .banner button { margin-left: 8px; }
 
+.colls { display: flex; width: fit-content; margin: 4px 0 6px; }
+.colls button { padding: 8px 18px; font-weight: 600; }
+.colls .n { opacity: .75; margin-left: 6px; font-size: 12px; font-weight: 400; }
+
 .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0; }
 .tabs button { white-space: nowrap; }
 .tabs .n { opacity: .7; margin-left: 4px; font-size: 12px; }

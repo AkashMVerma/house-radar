@@ -14,9 +14,13 @@ export const CRITERIA = {
   minHousePlot: 250, // if a house's garden flag is unknown, a plot this big counts as having one
 };
 
-// Area: Leuven towards Diest, not further. Kept: within maxKm of Leuven AND bearing between
+// Two collections, each with its own area. A listing goes into every collection whose area it is in;
+// all other criteria (price, EPC, bedrooms, garden, station...) are the same for both.
+//
+// "Direction Mol": Leuven towards Diest, not further. Kept: within maxKm of Leuven AND bearing between
 // minBearing and maxBearing (0 = north, 90 = east), or anything within nearKm of Leuven,
 // or anything inside one of the extraAreas circles (places outside that wedge you asked for).
+// excludePostcodes apply to this collection only.
 export const AREA = {
   center: [50.8798, 4.7005], // Leuven station
   maxKm: 32, // up to Diest: Diest centre is ~28 km from Leuven station, its outskirts (e.g. Barenbergseweg) ~31.5 km
@@ -28,6 +32,18 @@ export const AREA = {
   ],
   excludePostcodes: ['3360', '3320', '3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350', '2440', '2400', '2250', '2450', '2490', '2200', '2460', '3580', '3583', '3560'] /* Bierbeek, Hoegaarden (they touch the Boutersem circle), Sint-Truiden, Tienen, Landen, Linter, + Geel, Mol, Olen, Meerhout, Balen, Herentals, Kasterlee, Beringen, Paal, Lummen */,
 };
+
+// "Near Leuven": anywhere within about 40 minutes by bike from the Grote Markt, in any direction.
+// 40 min at 16 km/h is ~10.7 km of road; roads wind ~25% more than a straight line, so ~8.5 km as the crow flies.
+export const NEAR_LEUVEN = {
+  center: [50.8789, 4.7010], // Grote Markt
+  bikeKmh: 16,
+  detour: 1.25,
+  maxMinutes: 40,
+};
+NEAR_LEUVEN.maxKm = (NEAR_LEUVEN.bikeKmh * NEAR_LEUVEN.maxMinutes) / 60 / NEAR_LEUVEN.detour;
+
+export const COLLECTIONS = { mol: 'Direction Mol', leuven: 'Near Leuven' };
 
 // Postcodes in the search area, with a town name (used for Immoweb, Century 21 and Realo).
 export const POSTCODES = {
@@ -42,6 +58,10 @@ export const POSTCODES = {
   '2221': 'booischot', '2222': 'itegem', '2223': 'schriek', '2230': 'herselt', '2235': 'hulshout',
   '2260': 'westerlo', '2270': 'herenthout', '2430': 'laakdal', '2431': 'veerle', '3545': 'halen',
   '3450': 'geetbets', '3370': 'boutersem',
+  // Near Leuven (other directions)
+  '3040': 'huldenberg', '3050': 'oud-heverlee', '3051': 'sint-joris-weert', '3052': 'blanden', '3053': 'haasrode',
+  '3054': 'vaalbeek', '3060': 'bertem', '3061': 'leefdaal', '3070': 'kortenberg', '3071': 'erps-kwerps',
+  '3078': 'everberg', '3150': 'haacht', '3360': 'bierbeek',
 };
 
 export const IMMOSCOOP_MUNICIPALITIES = [
@@ -49,6 +69,7 @@ export const IMMOSCOOP_MUNICIPALITIES = [
   'SCHERPENHEUVEL_ZICHEM', 'DIEST', 'GLABBEEK', 'TIELT_WINGE', 'BEKKEVOORT', 'KORTENAKEN',
   'HEIST_OP_DEN_BERG', 'HERSELT', 'HULSHOUT', 'WESTERLO', 'HERENTHOUT', 'LAAKDAL', 'HALEN',
   'GEETBETS', 'BOUTERSEM',
+  'BIERBEEK', 'OUD_HEVERLEE', 'BERTEM', 'KORTENBERG', 'HULDENBERG', 'HAACHT',
 ];
 
 export const ZIMMO_PROVINCES = ['vlaams-brabant', 'antwerpen', 'limburg'];

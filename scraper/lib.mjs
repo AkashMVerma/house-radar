@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { AREA, CRITERIA } from './config.mjs';
+import { AREA, CRITERIA, NEAR_LEUVEN } from './config.mjs';
 
 // ---------- HTTP ----------
 const UA =
@@ -148,9 +148,25 @@ export function geoInfo(lat, lng) {
   const [cl, cg] = AREA.center;
   const d = km(cl, cg, lat, lng);
   const br = bearing(cl, cg, lat, lng);
-  const inArea = d <= AREA.nearKm || (d <= AREA.maxKm && br >= AREA.minBearing && br <= AREA.maxBearing)
+  const inMol = d <= AREA.nearKm || (d <= AREA.maxKm && br >= AREA.minBearing && br <= AREA.maxBearing)
     || (AREA.extraAreas || []).some((a) => km(a.center[0], a.center[1], lat, lng) <= a.km);
-  return { leuvenKm: Math.round(d * 10) / 10, bearing: Math.round(br), inArea, station: nearestStation(lat, lng) };
+  const centreKm = km(NEAR_LEUVEN.center[0], NEAR_LEUVEN.center[1], lat, lng);
+  const nearLeuven = centreKm <= NEAR_LEUVEN.maxKm;
+  return {
+    leuvenKm: Math.round(d * 10) / 10, bearing: Math.round(br),
+    centreKm: Math.round(centreKm * 10) / 10,
+    bikeMin: Math.round((centreKm * NEAR_LEUVEN.detour / NEAR_LEUVEN.bikeKmh) * 60), // rough, to the Grote Markt
+    inMol, nearLeuven, inArea: inMol || nearLeuven, station: nearestStation(lat, lng),
+  };
+}
+
+// Which collections a listing belongs to (see config.mjs). Empty = outside both areas.
+export function collectionsOf(l) {
+  if (!l.geo) return [];
+  const out = [];
+  if (l.geo.inMol && !(l.postcode && AREA.excludePostcodes.includes(l.postcode))) out.push('mol');
+  if (l.geo.nearLeuven) out.push('leuven');
+  return out;
 }
 
 // ---------- criteria ----------
@@ -161,9 +177,8 @@ export function rejectReason(l) {
   if (!['house', 'apartment'].includes(l.type)) return 'type';
   if (l.bedrooms != null && l.bedrooms < CRITERIA.minBedrooms) return 'bedrooms';
   if (l.bedrooms == null && l.living && l.living < 50) return 'bedrooms'; // studio or 1-bed with no bedroom count
-  if (l.postcode && AREA.excludePostcodes.includes(l.postcode)) return 'area';
   if (l.lat == null || l.lng == null) return 'no location';
-  if (!l.geo.inArea) return 'area';
+  if (!collectionsOf(l).length) return 'area';
   if (l.geo.station.km > CRITERIA.maxStationKm) return 'station';
   const epcOk = l.epc ? CRITERIA.epcLabels.includes(l.epc) : l.epcKwh != null && l.epcKwh <= CRITERIA.maxEpcKwh;
   if (!epcOk) return 'epc';
@@ -186,6 +201,7 @@ export function finalize(l) {
     if (g) Object.assign(l, g, { approxLocation: true }); // town centre: distances are approximate
   }
   if (l.lat != null && l.lng != null) l.geo = geoInfo(l.lat, l.lng);
+  l.collections = collectionsOf(l);
   l.key = addressKey(l.street, l.number, l.postcode) || `${l.source}:${l.sourceId}`;
   return l;
 }

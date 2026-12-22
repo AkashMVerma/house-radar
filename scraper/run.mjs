@@ -1,7 +1,7 @@
 // House Radar daily run: fetch every source, filter, merge duplicates, write site/data/listings.json.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { parseHTML } from 'linkedom';
-import { SOURCES, CRITERIA, AREA } from './config.mjs';
+import { SOURCES, CRITERIA, AREA, NEAR_LEUVEN, COLLECTIONS } from './config.mjs';
 import { makeHttp, finalize, rejectReason, slug } from './lib.mjs';
 
 const ROOT = new URL('../', import.meta.url);
@@ -113,7 +113,7 @@ for (const p of prev.listings) {
 }
 
 const fields = ['key', 'type', 'subtype', 'street', 'number', 'postcode', 'town', 'lat', 'lng', 'price', 'bedrooms',
-  'living', 'plot', 'garden', 'hasGarden', 'epc', 'epcKwh', 'year', 'renovationYear', 'renovated', 'facades', 'photo', 'geo', 'sources', 'carriedOver', 'approxLocation'];
+  'living', 'plot', 'garden', 'hasGarden', 'epc', 'epcKwh', 'year', 'renovationYear', 'renovated', 'facades', 'photo', 'geo', 'sources', 'carriedOver', 'approxLocation', 'collections'];
 const listings = [...merged.values()].map((l) => {
   const o = Object.fromEntries(fields.filter((f) => l[f] !== undefined && l[f] !== null).map((f) => [f, l[f]]));
   const p = prevByKey.get(l.key);
@@ -127,7 +127,7 @@ listings.sort((a, b) => (b.firstSeen || '').localeCompare(a.firstSeen || '') || 
 
 const out = {
   generatedAt: new Date().toISOString(),
-  criteria: { ...CRITERIA, area: AREA },
+  criteria: { ...CRITERIA, area: AREA, nearLeuven: NEAR_LEUVEN, collections: COLLECTIONS },
   sources: results.map(({ items, ...r }) => ({ ...r, found: items.length })),
   rejected,
   listings,

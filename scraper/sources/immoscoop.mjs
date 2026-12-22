@@ -15,7 +15,8 @@ export default async function immoscoop({ http, parse, cache, log }) {
         html = await http.text(`${BASE}/zoeken/query?${q}${page > 1 ? `&page=${page}` : ''}`, { tries: page > 1 ? 1 : 3 });
       } catch (e) {
         if (page > 1 && /HTTP 404/.test(e.message)) break; // past the last page
-        throw e;
+        log(`immoscoop: ${muni} ${type} failed (${e.message}), skipping it`); // one bad town shouldn't sink the rest
+        break;
       }
       const doc = parse(html);
       const as = [...doc.querySelectorAll('a[data-selector^="property-card:card"]')];

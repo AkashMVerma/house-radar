@@ -22,6 +22,11 @@
 
   <div id="banner" class="banner" hidden></div>
 
+  <nav class="colls seg" id="collSeg" aria-label="Collection">
+    <button data-coll="mol" class="on">Direction Mol</button>
+    <button data-coll="leuven">Near Leuven</button>
+  </nav>
+
   <nav class="tabs" role="tablist">
     <button data-tab="best" class="on">Best matches</button>
     <button data-tab="new">New</button>
@@ -63,7 +68,7 @@
 
   <footer class="foot">
     <div id="sources"></div>
-    <p class="muted">Area: north to east of Leuven, up to Diest (~30 km, 32 km max). Price ≤ €480k, EPC A–C, 2+ bedrooms, built 2024 or earlier, houses with a garden, station ≤ 10 km in a straight line. "Match" compares each listing with the ones you two liked.</p>
+    <p class="muted"><span id="areaText"></span> Price ≤ €480k, EPC A–C, 2+ bedrooms, built 2024 or earlier, houses with a garden, station ≤ 10 km in a straight line. "Match" compares each listing with the ones you two liked.</p>
   </footer>
 
   <dialog id="settings">
