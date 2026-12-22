@@ -22,7 +22,7 @@ export const AREA = {
   nearKm: 6,
   minBearing: -15,
   maxBearing: 100,
-  excludePostcodes: ['3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350'],
+  excludePostcodes: ['3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350', '2440', '2400', '2250', '2450', '2490', '2200', '2460', '3580', '3583', '3560'] /* + Geel, Mol, Olen, Meerhout, Balen, Herentals, Kasterlee, Beringen, Paal, Lummen */,
 };
 
 // Postcodes in the search area, with a town name (used for Immoweb, Century 21 and Realo).

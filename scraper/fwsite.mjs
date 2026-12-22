@@ -45,10 +45,14 @@ export async function readFwSite({ name, base, lists, agency, http, parse, cache
     const h = await http.text(c.url);
     const d = parse(h);
     for (const s of d.querySelectorAll('script,style,nav,footer,form')) s.remove();
-    const t = clean(d.body.textContent);
+    const lines = d.body.textContent.split('\n').map(clean).filter(Boolean);
+    const t = lines.join(' ');
     const g = (re) => (t.match(re) || [])[1];
-    const am = t.match(/([A-Z][A-Za-zÀ-ÿ' .-]{2,60}\s\d+\s?[A-Za-z]?(?:\s?(?:bus|bte)\s?\S+)?),\s?(\d{4})\s([A-Za-zÀ-ÿ' -]{2,40}?)\s(?:€|Slaapkamers|\d)/);
-    const [street, number] = am ? splitStreet(am[1]) : [null, null];
+    // The address is its own line: "Street 12 (bus 3), 3020 Town", or just "3020 Town" when the street is private.
+    const al = lines.map((x) => x.match(/^(.{3,70}?\d+\s?[A-Za-z]?(?:\s?(?:bus|bte)\s?\S+)?)\s?,\s?(\d{4})\s+([A-Za-zÀ-ÿ' -]{2,40})$/)).find(Boolean);
+    const pl = al ? null : lines.map((x) => x.match(/^(\d{4})\s+([A-Za-zÀ-ÿ' -]{2,40})$/)).find(Boolean);
+    const am = al ? [null, al[1], al[2], al[3]] : pl ? [null, '', pl[1], pl[2]] : null;
+    const [street, number] = am && am[1] ? splitStreet(am[1]) : [null, null];
     const ll = h.match(/ll=(5\d\.\d+),(\d\.\d+)/) || h.match(/lat'?"?\s*[:=]\s*'?"?(5\d\.\d+)[\s\S]{0,80}?(?:lng|lon)'?"?\s*[:=]\s*'?"?(\d\.\d+)/);
     const staat = g(/(?:Algemene staat|Staat)\s([A-Za-z ]{3,25}?)\s(?:[A-Z]|$)/) || '';
     cache[c.id] = {

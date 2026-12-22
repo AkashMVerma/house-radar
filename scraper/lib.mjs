@@ -159,6 +159,7 @@ export function rejectReason(l) {
   if (l.price > CRITERIA.maxPrice || l.price < CRITERIA.minPrice) return 'price';
   if (!['house', 'apartment'].includes(l.type)) return 'type';
   if (l.bedrooms != null && l.bedrooms < CRITERIA.minBedrooms) return 'bedrooms';
+  if (l.bedrooms == null && l.living && l.living < 50) return 'bedrooms'; // studio or 1-bed with no bedroom count
   if (l.postcode && AREA.excludePostcodes.includes(l.postcode)) return 'area';
   if (l.lat == null || l.lng == null) return 'no location';
   if (!l.geo.inArea) return 'area';
