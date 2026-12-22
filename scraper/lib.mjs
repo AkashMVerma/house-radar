@@ -197,6 +197,14 @@ export function rejectReason(l) {
 export function finalize(l) {
   l.epc = normEpc(l.epc);
   if ((l.lat == null || l.lng == null) && l.postcode) {
+    // A town name that belongs to another postcode (e.g. "Zwijndrecht" filed under 3370) means the postcode is wrong.
+    // Only when no town of that name has this postcode (Kapellen is both 2950 and 3381).
+    const want = slug(l.town);
+    const pc = townPostcode(l.town);
+    if (pc && pc !== l.postcode && !TOWNS.some((t) => t[0] === l.postcode && slug(t[1]) === want)) {
+      const a = townGeo(l.postcode, ''), b = townGeo(pc, l.town); // a sub-municipality named after its municipality is fine
+      if (a && b && km(a.lat, a.lng, b.lat, b.lng) > 15) l.postcode = pc;
+    }
     const g = townGeo(l.postcode, l.town);
     if (g) Object.assign(l, g, { approxLocation: true }); // town centre: distances are approximate
   }
