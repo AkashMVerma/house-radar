@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:13:41.464Z",
+ "generatedAt": "2026-12-22T22:16:39.236Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -79,45 +79,45 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 53,
-   "seconds": 53,
+   "requests": 27,
+   "seconds": 28,
    "dropped": {
     "epc": 618,
     "new build": 161,
-    "area": 128,
+    "area": 129,
     "no garden": 25,
     "too old": 62,
     "under option": 176,
     "station": 10,
     "price": 1
    },
-   "kept": 215,
+   "kept": 214,
    "found": 1396
   },
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 92,
-   "seconds": 108,
+   "requests": 71,
+   "seconds": 97,
    "dropped": {
-    "no garden": 7,
-    "too old": 26,
+    "no garden": 6,
+    "no price": 227,
     "price": 1,
-    "new build": 19,
-    "no price": 223,
-    "area": 12,
-    "epc": 3,
+    "too old": 17,
+    "new build": 22,
+    "area": 13,
     "under option": 7,
-    "bedrooms": 10
+    "bedrooms": 10,
+    "epc": 2
    },
-   "kept": 60,
+   "kept": 63,
    "found": 368
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 10,
+   "seconds": 6,
    "dropped": {
     "epc": 23,
     "bedrooms": 185,
@@ -130,7 +130,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 15,
+   "seconds": 13,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -143,8 +143,8 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 3,
-   "seconds": 3,
+   "requests": 1,
+   "seconds": 2,
    "dropped": {
     "type": 121,
     "bedrooms": 18,
@@ -179,7 +179,7 @@
    "name": "marnix",
    "ok": true,
    "requests": 7,
-   "seconds": 8,
+   "seconds": 9,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -201,23 +201,23 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 39,
-   "seconds": 20,
+   "requests": 29,
+   "seconds": 18,
    "dropped": {
-    "bedrooms": 16,
+    "bedrooms": 18,
     "epc": 4,
     "under option": 2,
     "station": 1,
-    "new build": 5
+    "new build": 6
    },
-   "kept": 2,
-   "found": 30
+   "kept": 3,
+   "found": 34
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 5,
-   "seconds": 6,
+   "seconds": 8,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -261,23 +261,23 @@
    "name": "ardes",
    "ok": true,
    "requests": 2,
-   "seconds": 5,
+   "seconds": 4,
    "dropped": {},
    "kept": 0,
    "found": 0
   }
  ],
  "rejected": {
-  "epc": 757,
-  "new build": 226,
-  "area": 157,
-  "no garden": 37,
-  "too old": 100,
+  "epc": 756,
+  "new build": 235,
+  "area": 159,
+  "no garden": 36,
+  "too old": 91,
   "under option": 232,
   "station": 11,
   "price": 13,
-  "no price": 223,
-  "bedrooms": 304,
+  "no price": 227,
+  "bedrooms": 306,
   "type": 121
  },
  "listings": [
@@ -593,52 +593,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "immoweb:21982087",
-   "type": "apartment",
-   "subtype": "apartment",
-   "postcode": "3370",
-   "town": "Zwijndrecht",
-   "lat": 50.84735,
-   "lng": 4.83362,
-   "price": 325000,
-   "bedrooms": 3,
-   "living": 95,
-   "garden": 72,
-   "hasGarden": true,
-   "epc": "B",
-   "epcKwh": 192,
-   "year": 1970,
-   "renovated": true,
-   "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/9db25473-e095-4af7-b036-f96b3152326f/300x300/d2f9ca65b97dda3518eb7bf91f449b4b.jpg",
-   "geo": {
-    "leuvenKm": 10,
-    "bearing": 111,
-    "centreKm": 9.9,
-    "bikeMin": 47,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Vertrijk",
-     "km": 1.2
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/zwijndrecht/3370/21982087",
-     "agency": "Janssen en Janssen Antwerpen"
-    }
-   ],
-   "approxLocation": true,
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "heirbaan|28|3450",
    "type": "house",
    "street": "Heirbaan",
@@ -812,48 +766,6 @@
    "collections": [
     "mol",
     "leuven"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "diestsesteenweg|549|3200",
-   "type": "house",
-   "street": "Diestsesteenweg",
-   "number": "549",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 50.9755582,
-   "lng": 4.9156797,
-   "price": 360516,
-   "bedrooms": 4,
-   "living": 183,
-   "plot": 5154,
-   "epc": "A+",
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/c977f7d2-d2bf-40a4-ac2d-aa583711e868-1024.jpg",
-   "geo": {
-    "leuvenKm": 18.5,
-    "bearing": 55,
-    "centreKm": 18.5,
-    "bikeMin": 87,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Testelt",
-     "km": 4.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1DCLT",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "collections": [
-    "mol"
    ],
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22"
@@ -1065,6 +977,49 @@
    "lastSeen": "2026-12-22"
   },
   {
+   "key": "geelsestraat|4|2260",
+   "type": "apartment",
+   "street": "Geelse straat",
+   "number": "4",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.1076161,
+   "lng": 4.9188999,
+   "price": 395000,
+   "bedrooms": 3,
+   "living": 133,
+   "plot": 1180,
+   "epc": "A",
+   "epcKwh": 28,
+   "year": 2021,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dcb79d38-18af-41c3-956d-28b309b591b1-1024.jpg",
+   "geo": {
+    "leuvenKm": 29.6,
+    "bearing": 31,
+    "centreKm": 29.7,
+    "bikeMin": 139,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 7.5
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1LD1E",
+     "agency": "Immo Point VleugelsPastoor"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
    "key": "overstraat|76|3020",
    "type": "apartment",
    "subtype": "apartment",
@@ -1115,47 +1070,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "immoscoop:15R8D",
-   "type": "house",
-   "street": "Meertselstraat",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 51.01050143,
-   "lng": 4.82913846,
-   "price": 413093,
-   "bedrooms": 4,
-   "living": 217,
-   "plot": 1463,
-   "epc": "A+",
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/ab9df2e1-8239-49fc-b794-96afab3c703d-1024.jpg",
-   "geo": {
-    "leuvenKm": 17.1,
-    "bearing": 32,
-    "centreKm": 17.2,
-    "bikeMin": 80,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Begijnendijk",
-     "km": 2.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/15R8D",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "dorpsstraat|200|3078",
    "type": "apartment",
    "subtype": "duplex",
@@ -1201,50 +1115,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "venneheideweg|20|3201",
-   "type": "house",
-   "street": "Venneheideweg",
-   "number": "20",
-   "postcode": "3201",
-   "town": "Langdorp",
-   "lat": 51.01115,
-   "lng": 4.867534,
-   "price": 429000,
-   "bedrooms": 3,
-   "living": 321,
-   "plot": 913,
-   "epc": "C",
-   "epcKwh": 299,
-   "year": 1982,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5a0f1ad2-8ced-4a2e-8567-8fadb37fb6fa-1024.jpg",
-   "geo": {
-    "leuvenKm": 18.7,
-    "bearing": 39,
-    "centreKm": 18.8,
-    "bikeMin": 88,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3201-langdorp/1PR5O",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "kwadestraat|80|3450",
    "type": "house",
    "street": "Kwadestraat",
@@ -1280,51 +1150,6 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1G04J",
      "agency": "Swevers Vastgoed - Beringen"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "diestsesteenweg|281|3202",
-   "type": "house",
-   "street": "Diestsesteenweg",
-   "number": "281",
-   "postcode": "3202",
-   "town": "Rillaar",
-   "lat": 50.9748157,
-   "lng": 4.8907078,
-   "price": 449000,
-   "bedrooms": 4,
-   "living": 271,
-   "plot": 835,
-   "epc": "B",
-   "epcKwh": 165,
-   "year": 1954,
-   "renovationYear": 2018,
-   "facades": 2,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/4177a666-5ebd-4278-9778-e186dd1a50b0-1024.jpg",
-   "geo": {
-    "leuvenKm": 17,
-    "bearing": 52,
-    "centreKm": 17,
-    "bikeMin": 80,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 3.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3202-rillaar/1M64N",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -3320,11 +3145,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "collections": [
@@ -5293,6 +5113,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -6421,11 +6246,13 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
+   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
+   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -6447,6 +6274,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "collections": [
@@ -6540,6 +6372,11 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
+     "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -6685,6 +6522,11 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3001-heverlee/1E5IU",
      "agency": "Homiés - Verkoop"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4437468/",
+     "agency": "Homies"
     },
     {
      "site": "bondimmo",
@@ -6961,11 +6803,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
