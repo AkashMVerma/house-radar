@@ -57,15 +57,13 @@ const rejected = {};
 const merged = new Map();
 for (const r of results) {
   let kept = 0;
+  r.dropped = {};
   for (const raw of r.items) {
-    if (raw.underOption) {
-      rejected['under option'] = (rejected['under option'] || 0) + 1;
-      continue;
-    }
     const l = finalize({ ...raw });
-    const why = rejectReason(l);
+    const why = raw.underOption ? 'under option' : rejectReason(l);
     if (why) {
       rejected[why] = (rejected[why] || 0) + 1;
+      r.dropped[why] = (r.dropped[why] || 0) + 1;
       continue;
     }
     kept++;
@@ -79,6 +77,7 @@ for (const r of results) {
     }
   }
   r.kept = kept;
+  if (r.items.length) log(`${r.name}: kept ${kept} of ${r.items.length}; dropped ${JSON.stringify(r.dropped)}`);
 }
 
 // Carry over listings from sources that failed this run, so a blocked site doesn't empty the page.

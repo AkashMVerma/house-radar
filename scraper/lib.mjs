@@ -34,6 +34,7 @@ export function makeHttp(stats) {
         await sleep(400 + Math.random() * 600);
         return body;
       } catch (e) {
+        if (e.cause && !e.blocked) e.message += ` (${e.cause.code || e.cause.message}) ${url}`;
         lastErr = e;
         if (e.blocked && i >= 1) break;
         await sleep(1500 * (i + 1));
