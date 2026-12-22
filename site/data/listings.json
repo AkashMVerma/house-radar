@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:42:52.352Z",
+ "generatedAt": "2026-12-22T07:45:36.298Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -43,40 +43,77 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 26,
-   "seconds": 35,
-   "kept": 209,
-   "found": 1247
+   "requests": 25,
+   "seconds": 25,
+   "dropped": {
+    "too old": 61,
+    "epc": 575,
+    "no garden": 21,
+    "area": 60,
+    "new build": 152,
+    "under option": 159,
+    "station": 9,
+    "price": 1
+   },
+   "kept": 208,
+   "found": 1246
   },
   {
    "name": "immoscoop",
    "ok": true,
    "requests": 55,
-   "seconds": 80,
-   "kept": 75,
-   "found": 334
+   "seconds": 82,
+   "dropped": {
+    "no garden": 3,
+    "no price": 202,
+    "price": 1,
+    "too old": 17,
+    "new build": 18,
+    "epc": 3,
+    "area": 3,
+    "under option": 7
+   },
+   "kept": 82,
+   "found": 336
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 6,
+   "dropped": {
+    "bedrooms": 188,
+    "epc": 29,
+    "area": 2
+   },
    "kept": 6,
    "found": 225
   },
   {
    "name": "era",
-   "ok": true,
-   "requests": 14,
-   "seconds": 16,
-   "kept": 6,
-   "found": 49
+   "ok": false,
+   "blocked": true,
+   "error": "HTTP 403 (blocked?) https://www.era.be/nl/jsonapi/index/property_index?sort=broker--field_start_date&pager%5Boffset%5D=0&filter%5Bsale_or_rent%5D=sale&filter%5Bprice%5D=%28min%3A%3Bmax%3A480000%29&fil",
+   "requests": 2,
+   "dropped": {},
+   "kept": 0,
+   "found": 0
   },
   {
    "name": "heylen",
    "ok": true,
    "requests": 1,
-   "seconds": 2,
+   "seconds": 1,
+   "dropped": {
+    "type": 121,
+    "bedrooms": 18,
+    "new build": 41,
+    "epc": 61,
+    "too old": 4,
+    "under option": 31,
+    "price": 9,
+    "no garden": 3
+   },
    "kept": 15,
    "found": 303
   },
@@ -85,71 +122,111 @@
    "ok": true,
    "requests": 1,
    "seconds": 2,
+   "dropped": {
+    "bedrooms": 17,
+    "area": 5,
+    "too old": 1,
+    "epc": 7,
+    "under option": 14,
+    "no garden": 2
+   },
    "kept": 6,
    "found": 52
   },
   {
    "name": "marnix",
    "ok": true,
-   "requests": 19,
-   "seconds": 12,
+   "requests": 7,
+   "seconds": 7,
+   "dropped": {
+    "epc": 4,
+    "bedrooms": 4
+   },
    "kept": 4,
    "found": 12
   },
   {
    "name": "covas",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed",
-   "requests": 0,
+   "ok": true,
+   "requests": 3,
+   "seconds": 3,
+   "dropped": {
+    "epc": 2
+   },
    "kept": 0,
-   "found": 0
+   "found": 2
   },
   {
    "name": "homies",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed",
-   "requests": 0,
-   "kept": 0,
-   "found": 0
+   "ok": true,
+   "requests": 85,
+   "seconds": 35,
+   "dropped": {
+    "epc": 2,
+    "bedrooms": 3,
+    "under option": 1,
+    "area": 1,
+    "new build": 2
+   },
+   "kept": 1,
+   "found": 10
   },
   {
    "name": "bondimmo",
    "ok": true,
-   "requests": 19,
-   "seconds": 12,
+   "requests": 5,
+   "seconds": 6,
+   "dropped": {
+    "area": 1,
+    "epc": 2,
+    "no location": 5,
+    "under option": 2,
+    "bedrooms": 4
+   },
    "kept": 0,
    "found": 14
   },
   {
    "name": "weinvest",
    "ok": true,
-   "requests": 39,
-   "seconds": 17,
+   "requests": 7,
+   "seconds": 8,
+   "dropped": {
+    "epc": 5,
+    "new build": 3,
+    "bedrooms": 19
+   },
    "kept": 5,
    "found": 32
   },
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 42,
-   "seconds": 24,
+   "requests": 11,
+   "seconds": 13,
+   "dropped": {
+    "bedrooms": 8,
+    "epc": 7,
+    "area": 3,
+    "too old": 3,
+    "no garden": 1,
+    "new build": 3
+   },
    "kept": 6,
    "found": 31
   }
  ],
  "rejected": {
-  "too old": 88,
-  "epc": 713,
+  "too old": 86,
+  "epc": 697,
   "no garden": 30,
   "area": 75,
-  "new build": 216,
-  "under option": 213,
+  "new build": 224,
+  "under option": 214,
   "station": 9,
-  "price": 12,
-  "no price": 209,
-  "bedrooms": 276,
+  "price": 11,
+  "no price": 202,
+  "bedrooms": 261,
   "type": 121,
   "no location": 5
  },
@@ -178,6 +255,41 @@
      "site": "immolivit",
      "url": "https://www.immolivit.be/nl/studio-te-koop-in-leuven/2000423",
      "agency": "Immo Liv'it"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "doelstraat|53|3545",
+   "type": "apartment",
+   "street": "Doelstraat",
+   "number": "53",
+   "postcode": "3545",
+   "town": "Halen",
+   "lat": 50.9473202,
+   "lng": 5.1129243,
+   "price": 275000,
+   "bedrooms": 2,
+   "living": 95,
+   "epc": "B",
+   "epcKwh": 191,
+   "year": 2008,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/317ee0b7-74e0-42b3-a822-cb8425aa78de-1024.jpg",
+   "geo": {
+    "leuvenKm": 29.9,
+    "bearing": 75,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 5.5
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3545-halen/1S9K1",
+     "agency": "Immo OxfordIsabellaplein 5/0, 3270 Scherpenheuvel"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -685,6 +797,7 @@
      "agency": "ERA"
     }
    ],
+   "carriedOver": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -1324,6 +1437,7 @@
      "agency": "ERA"
     }
    ],
+   "carriedOver": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -2060,6 +2174,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/21715486",
      "agency": "Immo Diest"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3545-halen/1ANKM",
+     "agency": "Immo Diest - Diest"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2506,11 +2625,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2777,6 +2891,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22014717",
      "agency": "Soold"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3545-halen/1069S",
+     "agency": "SooldHalensebaan 155, 3290 Diest"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2831,10 +2950,7 @@
    "price": 310000,
    "bedrooms": 2,
    "living": 101,
-   "plot": 0,
    "garden": 100,
-   "hasGarden": true,
-   "epc": "B",
    "epcKwh": 151,
    "year": 1996,
    "renovated": true,
@@ -5484,6 +5600,7 @@
    "bedrooms": 2,
    "living": 55,
    "plot": 55,
+   "hasGarden": false,
    "epc": "B",
    "epcKwh": 196,
    "year": 1960,
@@ -5510,8 +5627,14 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3001-heverlee/1E5IU",
      "agency": "Homiés - Verkoop"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4437468/",
+     "agency": "Homies"
     }
    ],
+   "approxLocation": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -5547,6 +5670,7 @@
      "agency": "ERA"
     }
    ],
+   "carriedOver": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -5737,11 +5861,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -7144,7 +7263,6 @@
    "price": 410000,
    "bedrooms": 2,
    "living": 84,
-   "plot": 352,
    "epc": "B",
    "epcKwh": 165,
    "year": 1975,
@@ -9425,6 +9543,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/lubbeek-pellenberg/3212/21918447",
      "agency": "Century 21 Connect"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3212-pellenberg/1RS29",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
