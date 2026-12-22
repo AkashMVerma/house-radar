@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:48:55.631Z",
+ "generatedAt": "2026-12-22T07:51:22.088Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -54,7 +54,7 @@
    "name": "immoweb",
    "ok": true,
    "requests": 25,
-   "seconds": 25,
+   "seconds": 28,
    "dropped": {
     "too old": 61,
     "epc": 575,
@@ -72,26 +72,26 @@
    "name": "immoscoop",
    "ok": true,
    "requests": 55,
-   "seconds": 77,
+   "seconds": 79,
    "dropped": {
     "no garden": 3,
-    "no price": 196,
+    "no price": 229,
     "price": 1,
     "too old": 15,
-    "new build": 19,
-    "epc": 2,
-    "area": 4,
+    "new build": 10,
+    "epc": 4,
+    "area": 2,
     "under option": 7,
     "bedrooms": 10
    },
-   "kept": 73,
-   "found": 330
+   "kept": 61,
+   "found": 342
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 10,
    "dropped": {
     "bedrooms": 192,
     "epc": 27,
@@ -104,7 +104,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 10,
+   "seconds": 18,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -137,7 +137,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 1,
-   "seconds": 2,
+   "seconds": 4,
    "dropped": {
     "bedrooms": 17,
     "area": 5,
@@ -153,7 +153,7 @@
    "name": "marnix",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 10,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -175,24 +175,24 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 66,
-   "seconds": 29,
+   "requests": 49,
+   "seconds": 27,
    "dropped": {
-    "epc": 4,
-    "bedrooms": 4,
+    "epc": 5,
+    "bedrooms": 8,
     "under option": 2,
     "area": 1,
     "station": 1,
-    "new build": 4
+    "new build": 5
    },
-   "kept": 2,
-   "found": 18
+   "kept": 3,
+   "found": 25
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 19,
-   "seconds": 20,
+   "seconds": 14,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -207,7 +207,7 @@
    "name": "weinvest",
    "ok": true,
    "requests": 7,
-   "seconds": 8,
+   "seconds": 9,
    "dropped": {
     "epc": 5,
     "new build": 3,
@@ -219,8 +219,8 @@
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 42,
-   "seconds": 24,
+   "requests": 11,
+   "seconds": 15,
    "dropped": {
     "bedrooms": 9,
     "epc": 7,
@@ -235,15 +235,15 @@
  ],
  "rejected": {
   "too old": 88,
-  "epc": 711,
+  "epc": 714,
   "no garden": 29,
-  "area": 87,
-  "new build": 221,
+  "area": 85,
+  "new build": 208,
   "under option": 215,
   "station": 10,
   "price": 12,
-  "no price": 196,
-  "bedrooms": 302,
+  "no price": 229,
+  "bedrooms": 306,
   "type": 121
  },
  "listings": [
@@ -431,112 +431,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "wolfsdonksesteenweg|1|2230",
-   "type": "apartment",
-   "street": "Wolfsdonksesteenweg",
-   "number": "1",
-   "postcode": "2230",
-   "town": "Herselt",
-   "lat": 51.05198704,
-   "lng": 4.8807621,
-   "price": 357270,
-   "bedrooms": 2,
-   "living": 97,
-   "epc": "A",
-   "epcKwh": 35,
-   "year": 2021,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/590973cc-0010-4cdc-ba57-db49491e71ef-1024.jpg",
-   "geo": {
-    "leuvenKm": 22.9,
-    "bearing": 33,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 5.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1B6B4",
-     "agency": "Debaco Immobiliën"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "bondimmo:7925184",
-   "type": "apartment",
-   "street": "Kardinaal Mercierlaan 38 B0201",
-   "postcode": "3001",
-   "town": "Heverlee",
-   "lat": 50.85173,
-   "lng": 4.69313,
-   "price": 380000,
-   "bedrooms": 2,
-   "living": 55,
-   "hasGarden": false,
-   "epcKwh": 196,
-   "year": 1960,
-   "renovationYear": 2026,
-   "facades": 2,
-   "geo": {
-    "leuvenKm": 3.2,
-    "bearing": -171,
-    "inArea": true,
-    "station": {
-     "name": "Heverlee",
-     "km": 1.2
-    }
-   },
-   "sources": [
-    {
-     "site": "bondimmo",
-     "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
-     "agency": "BOND immo"
-    }
-   ],
-   "approxLocation": true,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "sintjansstraat|62|3118",
-   "type": "apartment",
-   "street": "Sint Jansstraat",
-   "number": "62-64-66",
-   "postcode": "3118",
-   "town": "Werchter",
-   "lat": 50.9721465,
-   "lng": 4.6987182,
-   "price": 385000,
-   "bedrooms": 2,
-   "living": 107,
-   "plot": 126,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/096e4a41-d0f0-441e-b95a-293c17ed20f2-1024.jpg",
-   "geo": {
-    "leuvenKm": 10.3,
-    "bearing": -1,
-    "inArea": true,
-    "station": {
-     "name": "Wezemaal",
-     "km": 3.9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3118-werchter/135AZ",
-     "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "franzschollaertsstraat|28|3010",
    "type": "apartment",
    "street": "Franz Schollaertsstraat",
@@ -567,40 +461,6 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3010-kessel-lo/1SF76",
      "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "stationsstraat|21|2230",
-   "type": "apartment",
-   "street": "Stationsstraat",
-   "number": "21",
-   "postcode": "2230",
-   "town": "Herselt",
-   "lat": 51.0323405,
-   "lng": 4.8308149,
-   "price": 395000,
-   "bedrooms": 2,
-   "living": 124,
-   "epc": "A",
-   "year": 2019,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/448f0b38-4325-40db-bba9-cf492d0d861a-1024.jpg",
-   "geo": {
-    "leuvenKm": 19.3,
-    "bearing": 28,
-    "inArea": true,
-    "station": {
-     "name": "Begijnendijk",
-     "km": 2.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
-     "agency": "Vastgoedpartners Mol"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -2200,11 +2060,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5217,6 +5072,11 @@
      "site": "homies",
      "url": "https://homies.be/panden/4437468/",
      "agency": "Homies"
+    },
+    {
+     "site": "bondimmo",
+     "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
+     "agency": "BOND immo"
     }
    ],
    "approxLocation": true,
@@ -5445,11 +5305,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -6208,7 +6063,6 @@
    "epc": "A",
    "epcKwh": 78,
    "year": 2017,
-   "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/f7e699c6-5d7c-4701-a191-fb2a31bf1514/300x300/0d9c72b6eb99e632f01749212d3ca895.jpg",
    "geo": {
     "leuvenKm": 8.3,
@@ -6224,11 +6078,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/wezemaal/3111/22044885",
      "agency": "Immo Jan Stas"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3111-wezemaal/1S5KK",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     },
     {
      "site": "janstas",
@@ -7991,6 +7840,7 @@
    "bedrooms": 3,
    "living": 100,
    "plot": 110,
+   "hasGarden": false,
    "epc": "A",
    "epcKwh": 88,
    "year": 1971,
@@ -8017,8 +7867,14 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3000-leuven/1S3XB",
      "agency": "Homiés - Verkoop"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4527101/",
+     "agency": "Homies"
     }
    ],
+   "approxLocation": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -9140,6 +8996,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/lubbeek-pellenberg/3212/21918447",
      "agency": "Century 21 Connect"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3212-pellenberg/1RS29",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
