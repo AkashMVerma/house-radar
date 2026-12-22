@@ -148,7 +148,8 @@ export function geoInfo(lat, lng) {
   const [cl, cg] = AREA.center;
   const d = km(cl, cg, lat, lng);
   const br = bearing(cl, cg, lat, lng);
-  const inArea = d <= AREA.nearKm || (d <= AREA.maxKm && br >= AREA.minBearing && br <= AREA.maxBearing);
+  const inArea = d <= AREA.nearKm || (d <= AREA.maxKm && br >= AREA.minBearing && br <= AREA.maxBearing)
+    || (AREA.extraAreas || []).some((a) => km(a.center[0], a.center[1], lat, lng) <= a.km);
   return { leuvenKm: Math.round(d * 10) / 10, bearing: Math.round(br), inArea, station: nearestStation(lat, lng) };
 }
 

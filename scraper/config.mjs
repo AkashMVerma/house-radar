@@ -15,14 +15,18 @@ export const CRITERIA = {
 };
 
 // Area: Leuven towards Diest, not further. Kept: within maxKm of Leuven AND bearing between
-// minBearing and maxBearing (0 = north, 90 = east), or anything within nearKm of Leuven.
+// minBearing and maxBearing (0 = north, 90 = east), or anything within nearKm of Leuven,
+// or anything inside one of the extraAreas circles (places outside that wedge you asked for).
 export const AREA = {
   center: [50.8798, 4.7005], // Leuven station
   maxKm: 32, // up to Diest: Diest centre is ~28 km from Leuven station, its outskirts (e.g. Barenbergseweg) ~31.5 km
   nearKm: 6,
   minBearing: -15,
   maxBearing: 100,
-  excludePostcodes: ['3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350', '2440', '2400', '2250', '2450', '2490', '2200', '2460', '3580', '3583', '3560'] /* + Geel, Mol, Olen, Meerhout, Balen, Herentals, Kasterlee, Beringen, Paal, Lummen */,
+  extraAreas: [
+    { name: 'Boutersem', center: [50.836, 4.836], km: 4 }, // Vertrijk station; covers Boutersem's villages
+  ],
+  excludePostcodes: ['3360', '3320', '3800', '3803', '3806', '3300', '3400', '3401', '3404', '3350', '2440', '2400', '2250', '2450', '2490', '2200', '2460', '3580', '3583', '3560'] /* Bierbeek, Hoegaarden (they touch the Boutersem circle), Sint-Truiden, Tienen, Landen, Linter, + Geel, Mol, Olen, Meerhout, Balen, Herentals, Kasterlee, Beringen, Paal, Lummen */,
 };
 
 // Postcodes in the search area, with a town name (used for Immoweb, Century 21 and Realo).
@@ -37,12 +41,14 @@ export const POSTCODES = {
   '3471': 'hoeleden', '3472': 'kersbeek-miskom', '3473': 'waanrode', '2220': 'heist-op-den-berg',
   '2221': 'booischot', '2222': 'itegem', '2223': 'schriek', '2230': 'herselt', '2235': 'hulshout',
   '2260': 'westerlo', '2270': 'herenthout', '2430': 'laakdal', '2431': 'veerle', '3545': 'halen',
+  '3450': 'geetbets', '3370': 'boutersem',
 };
 
 export const IMMOSCOOP_MUNICIPALITIES = [
   'LEUVEN', 'HERENT', 'ROTSELAAR', 'TREMELO', 'BEGIJNENDIJK', 'AARSCHOT', 'LUBBEEK', 'HOLSBEEK',
   'SCHERPENHEUVEL_ZICHEM', 'DIEST', 'GLABBEEK', 'TIELT_WINGE', 'BEKKEVOORT', 'KORTENAKEN',
   'HEIST_OP_DEN_BERG', 'HERSELT', 'HULSHOUT', 'WESTERLO', 'HERENTHOUT', 'LAAKDAL', 'HALEN',
+  'GEETBETS', 'BOUTERSEM',
 ];
 
 export const ZIMMO_PROVINCES = ['vlaams-brabant', 'antwerpen', 'limburg'];
