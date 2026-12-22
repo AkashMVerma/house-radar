@@ -59,4 +59,12 @@ export const SOURCES = {
   century21: true,
   heylen: true,
   era: true,
+  janstas: true,
+  marnix: true,
+  covas: true,
+  homies: true,
+  bondimmo: true, // formerly Verimass
+  weinvest: true,
+  immolivit: true,
+  // Immo 3000 is left out: its listings only load through an API that needs the site's private key.
 };

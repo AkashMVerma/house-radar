@@ -8,7 +8,7 @@ const ROOT = new URL('../', import.meta.url);
 const CACHE_FILE = new URL('data/cache.json', ROOT);
 const OUT_FILE = new URL('site/data/listings.json', ROOT);
 const CACHE_DAYS = 10; // detail pages are re-read after this many days (price changes, sold)
-const ORDER = ['immoweb', 'zimmo', 'immoscoop', 'century21', 'era', 'heylen', 'realo'];
+const ORDER = ['immoweb', 'zimmo', 'immoscoop', 'century21', 'era', 'heylen', 'realo', 'janstas', 'marnix', 'covas', 'homies', 'bondimmo', 'weinvest', 'immolivit'];
 const only = process.argv.slice(2).filter((a) => !a.startsWith('-'));
 
 const readJson = (u, d) => (existsSync(u) ? JSON.parse(readFileSync(u, 'utf8')) : d);
@@ -114,7 +114,7 @@ for (const p of prev.listings) {
 }
 
 const fields = ['key', 'type', 'subtype', 'street', 'number', 'postcode', 'town', 'lat', 'lng', 'price', 'bedrooms',
-  'living', 'plot', 'garden', 'hasGarden', 'epc', 'epcKwh', 'year', 'renovationYear', 'renovated', 'facades', 'photo', 'geo', 'sources', 'carriedOver'];
+  'living', 'plot', 'garden', 'hasGarden', 'epc', 'epcKwh', 'year', 'renovationYear', 'renovated', 'facades', 'photo', 'geo', 'sources', 'carriedOver', 'approxLocation'];
 const listings = [...merged.values()].map((l) => {
   const o = Object.fromEntries(fields.filter((f) => l[f] !== undefined && l[f] !== null).map((f) => [f, l[f]]));
   const p = prevByKey.get(l.key);

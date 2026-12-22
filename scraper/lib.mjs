@@ -7,13 +7,15 @@ const UA =
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export function makeHttp(stats) {
-  async function get(url, { json = false, headers = {}, tries = 3 } = {}) {
+  async function get(url, { json = false, headers = {}, tries = 3, method = 'GET', body } = {}) {
     let lastErr;
     for (let i = 0; i < tries; i++) {
       try {
         const ctl = new AbortController();
         const t = setTimeout(() => ctl.abort(), 30000);
         const r = await fetch(url, {
+          method,
+          body: body === undefined ? undefined : typeof body === 'string' ? body : JSON.stringify(body),
           signal: ctl.signal,
           headers: {
             'User-Agent': UA,
@@ -42,6 +44,8 @@ export function makeHttp(stats) {
   return {
     text: (u, o) => get(u, o),
     json: (u, o) => get(u, { ...o, json: true }),
+    postJson: (u, body, o = {}) =>
+      get(u, { ...o, json: true, method: 'POST', body, headers: { 'Content-Type': 'application/json', ...(o.headers || {}) } }),
   };
 }
 
@@ -85,7 +89,7 @@ export const slug = (s) =>
 
 export function normEpc(label) {
   if (!label) return null;
-  const m = String(label).toUpperCase().replace('PLUS', '+').match(/A\+\+|A\+|[A-G]/);
+  const m = String(label).toUpperCase().replace(/^EPC[_\s-]*/, '').replace(/_?PLUS/g, '+').match(/A\+\+|A\+|[A-G]/);
   return m ? m[0] : null;
 }
 
@@ -121,6 +125,24 @@ export function nearestStation(lat, lng) {
   }
   return { name: best.name, km: Math.round(best.km * 10) / 10 };
 }
+// Town centres by postcode (for agency sites that give an address but no coordinates).
+const TOWNS = JSON.parse(readFileSync(new URL('./towns.json', import.meta.url)));
+export function townGeo(postcode, town) {
+  const pc = String(postcode || '');
+  const all = TOWNS.filter((t) => t[0] === pc);
+  if (!all.length) return null;
+  const want = slug(town);
+  const t = all.find((x) => slug(x[1]) === want) || all.find((x) => want && slug(x[1]).includes(want)) || all[0];
+  return { lat: t[2], lng: t[3] };
+}
+// Postcode for a town name (for sites that only give the town).
+export function townPostcode(town) {
+  const want = slug(town);
+  if (!want) return null;
+  const t = TOWNS.find((x) => slug(x[1]) === want);
+  return t ? t[0] : null;
+}
+
 export function geoInfo(lat, lng) {
   const [cl, cg] = AREA.center;
   const d = km(cl, cg, lat, lng);
@@ -156,6 +178,10 @@ export function rejectReason(l) {
 
 export function finalize(l) {
   l.epc = normEpc(l.epc);
+  if ((l.lat == null || l.lng == null) && l.postcode) {
+    const g = townGeo(l.postcode, l.town);
+    if (g) Object.assign(l, g, { approxLocation: true }); // town centre: distances are approximate
+  }
   if (l.lat != null && l.lng != null) l.geo = geoInfo(l.lat, l.lng);
   l.key = addressKey(l.street, l.number, l.postcode) || `${l.source}:${l.sourceId}`;
   return l;
