@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:09:14.206Z",
+ "generatedAt": "2026-12-22T17:14:06.051Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -53,45 +53,45 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 24,
-   "seconds": 30,
+   "requests": 30,
+   "seconds": 37,
    "dropped": {
-    "too old": 61,
-    "epc": 575,
+    "too old": 59,
+    "area": 59,
+    "epc": 572,
     "no garden": 21,
-    "area": 60,
-    "new build": 152,
-    "under option": 158,
+    "new build": 153,
+    "under option": 155,
     "station": 9,
     "price": 1
    },
-   "kept": 209,
-   "found": 1246
+   "kept": 207,
+   "found": 1236
   },
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 55,
-   "seconds": 85,
+   "requests": 58,
+   "seconds": 83,
    "dropped": {
-    "no garden": 5,
-    "no price": 174,
+    "no garden": 4,
+    "no price": 216,
     "price": 1,
-    "too old": 24,
-    "new build": 23,
-    "area": 5,
-    "epc": 2,
+    "too old": 14,
+    "new build": 16,
+    "area": 2,
+    "epc": 1,
     "under option": 7,
     "bedrooms": 10
    },
-   "kept": 82,
-   "found": 333
+   "kept": 63,
+   "found": 334
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 9,
    "dropped": {
     "bedrooms": 192,
     "epc": 27,
@@ -104,7 +104,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 17,
+   "seconds": 16,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -135,58 +135,53 @@
   },
   {
    "name": "janstas",
-   "ok": true,
-   "requests": 1,
-   "seconds": 3,
-   "dropped": {
-    "bedrooms": 17,
-    "area": 5,
-    "too old": 1,
-    "epc": 7,
-    "under option": 14,
-    "no garden": 2
-   },
-   "kept": 6,
-   "found": 52
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) https://immojanstas.be/nl/kopen",
+   "requests": 0,
+   "dropped": {},
+   "kept": 0,
+   "found": 0
   },
   {
    "name": "marnix",
-   "ok": true,
-   "requests": 19,
-   "seconds": 14,
-   "dropped": {
-    "area": 1,
-    "epc": 4,
-    "bedrooms": 4
-   },
-   "kept": 3,
-   "found": 12
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) https://www.marnixvastgoed.be/te-koop/woningen?pageindex=1",
+   "requests": 0,
+   "dropped": {},
+   "kept": 0,
+   "found": 0
   },
   {
    "name": "covas",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop",
-   "requests": 0,
-   "dropped": {},
+   "ok": true,
+   "requests": 1,
+   "seconds": 2,
+   "dropped": {
+    "epc": 2
+   },
    "kept": 0,
-   "found": 0
+   "found": 2
   },
   {
    "name": "homies",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000",
-   "requests": 0,
-   "dropped": {},
-   "kept": 0,
-   "found": 0
+   "ok": true,
+   "requests": 87,
+   "seconds": 37,
+   "dropped": {
+    "bedrooms": 6,
+    "epc": 1,
+    "new build": 2
+   },
+   "kept": 1,
+   "found": 10
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 5,
-   "seconds": 6,
+   "seconds": 8,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -214,7 +209,7 @@
    "name": "immolivit",
    "ok": true,
    "requests": 11,
-   "seconds": 22,
+   "seconds": 16,
    "dropped": {
     "bedrooms": 9,
     "epc": 7,
@@ -223,24 +218,71 @@
     "no garden": 1,
     "new build": 3
    },
-   "kept": 4,
-   "found": 31
+   "kept": 3,
+   "found": 30
+  },
+  {
+   "name": "ardes",
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) https://ardes.be/nl/te-koop",
+   "requests": 0,
+   "dropped": {},
+   "kept": 0,
+   "found": 0
   }
  ],
  "rejected": {
-  "too old": 97,
-  "epc": 705,
-  "no garden": 31,
-  "area": 88,
-  "new build": 216,
-  "under option": 212,
+  "too old": 84,
+  "area": 78,
+  "epc": 693,
+  "no garden": 28,
+  "new build": 217,
+  "under option": 195,
   "station": 9,
   "price": 12,
-  "no price": 174,
-  "bedrooms": 298,
+  "no price": 216,
+  "bedrooms": 283,
   "type": 121
  },
  "listings": [
+  {
+   "key": "fonteinstraat|17|3545",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Fonteinstraat",
+   "number": "17",
+   "postcode": "3545",
+   "town": "Halen",
+   "lat": 50.9480448,
+   "lng": 5.1100274,
+   "price": 259000,
+   "bedrooms": 2,
+   "living": 89,
+   "epc": "B",
+   "epcKwh": 126,
+   "year": 2004,
+   "facades": 2,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/afa8f368-7dff-4f2c-a6a5-bee95c463e23/300x300/1692da8517c37c983bd57be48b3fe87e.jpg",
+   "geo": {
+    "leuvenKm": 29.7,
+    "bearing": 75,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 5.7
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22078914",
+     "agency": "ERA Nobis - Herk-de-Stad"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
   {
    "key": "bevrijdingsstraat|31|3290",
    "type": "apartment",
@@ -311,42 +353,6 @@
      "site": "immolivit",
      "url": "https://www.immolivit.be/nl/eengezinswoning-te-koop-in-langdorp/2001005",
      "agency": "Immo Liv'it"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "leuvensesteenweg|178|3390",
-   "type": "apartment",
-   "street": "Leuvensesteenweg",
-   "number": "178",
-   "postcode": "3390",
-   "town": "Sint-Joris-Winge",
-   "lat": 50.91052532,
-   "lng": 4.8868407,
-   "price": 310320,
-   "bedrooms": 2,
-   "living": 82,
-   "plot": 7718,
-   "epc": "A",
-   "epcKwh": 50,
-   "year": 2024,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bb1fc2b6-2d98-4aab-bb31-1b83162114d0-1024.jpg",
-   "geo": {
-    "leuvenKm": 13.5,
-    "bearing": 75,
-    "inArea": true,
-    "station": {
-     "name": "Vertrijk",
-     "km": 9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3390-sint-joris-winge/1P675",
-     "agency": "Immo 3000"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -425,6 +431,43 @@
    "lastSeen": "2026-12-22"
   },
   {
+   "key": "kaaskorf|237|3390",
+   "type": "house",
+   "subtype": "house",
+   "street": "Kaaskorf",
+   "number": "237",
+   "postcode": "3390",
+   "town": "Tielt-Winge",
+   "lat": 50.9538707,
+   "lng": 4.8846248,
+   "price": 349000,
+   "bedrooms": 3,
+   "living": 177,
+   "plot": 828,
+   "epc": "C",
+   "epcKwh": 227,
+   "year": 2000,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/8b14d9a4-c3a2-4cb5-b4de-9dc733903bb8/300x300/a59119d44cbb47a724b9af9f42fc0a4c.jpg",
+   "geo": {
+    "leuvenKm": 15.3,
+    "bearing": 57,
+    "inArea": true,
+    "station": {
+     "name": "Aarschot",
+     "km": 5.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/tielt-winge/3390/22079547",
+     "agency": "De woonmakers"
+    }
+   ],
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22"
+  },
+  {
    "key": "immoweb:21833099",
    "type": "apartment",
    "subtype": "apartment",
@@ -497,35 +540,34 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "diestsesteenweg|549|3200",
-   "type": "house",
-   "street": "Diestsesteenweg",
-   "number": "549",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 50.9755582,
-   "lng": 4.9156797,
-   "price": 360516,
-   "bedrooms": 4,
-   "living": 183,
-   "plot": 5154,
-   "epc": "A+",
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/c977f7d2-d2bf-40a4-ac2d-aa583711e868-1024.jpg",
+   "key": "sintjansstraat|62|3118",
+   "type": "apartment",
+   "street": "Sint Jansstraat",
+   "number": "62-64-66",
+   "postcode": "3118",
+   "town": "Werchter",
+   "lat": 50.9721465,
+   "lng": 4.6987182,
+   "price": 385000,
+   "bedrooms": 2,
+   "living": 107,
+   "plot": 126,
+   "epc": "A",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/096e4a41-d0f0-441e-b95a-293c17ed20f2-1024.jpg",
    "geo": {
-    "leuvenKm": 18.5,
-    "bearing": 55,
+    "leuvenKm": 10.3,
+    "bearing": -1,
     "inArea": true,
     "station": {
-     "name": "Testelt",
-     "km": 4.4
+     "name": "Wezemaal",
+     "km": 3.9
     }
    },
    "sources": [
     {
      "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1DCLT",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
+     "url": "https://www.immoscoop.be/te-koop/3118-werchter/135AZ",
+     "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -543,8 +585,6 @@
    "price": 389000,
    "bedrooms": 4,
    "living": 145,
-   "plot": 224,
-   "hasGarden": false,
    "epc": "C",
    "epcKwh": 214,
    "year": 1995,
@@ -569,41 +609,6 @@
      "site": "marnix",
      "url": "https://www.marnixvastgoed.be/detail/kopen-duplex-appartement-kessel-lo/7735138",
      "agency": "Marnix Vastgoed"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "wilselsesteenweg|20|3020",
-   "type": "apartment",
-   "street": "Wilselsesteenweg",
-   "number": "20",
-   "postcode": "3020",
-   "town": "Herent",
-   "lat": 50.90622,
-   "lng": 4.675808,
-   "price": 395000,
-   "bedrooms": 2,
-   "living": 90,
-   "epc": "B",
-   "epcKwh": 157,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/69116d38-a705-4128-96a1-8449c2a2a13c-1024.jpg",
-   "geo": {
-    "leuvenKm": 3.4,
-    "bearing": -31,
-    "inArea": true,
-    "station": {
-     "name": "Herent",
-     "km": 0.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/1PNS1",
-     "agency": "Particuliere eigenaar"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -644,40 +649,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "immoscoop:15R8D",
-   "type": "house",
-   "street": "Meertselstraat",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 51.01050143,
-   "lng": 4.82913846,
-   "price": 413093,
-   "bedrooms": 4,
-   "living": 217,
-   "plot": 1463,
-   "epc": "A+",
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/ab9df2e1-8239-49fc-b794-96afab3c703d-1024.jpg",
-   "geo": {
-    "leuvenKm": 17.1,
-    "bearing": 32,
-    "inArea": true,
-    "station": {
-     "name": "Begijnendijk",
-     "km": 2.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/15R8D",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "dorpsstraat|47|3470",
    "type": "house",
    "street": "Dorpsstraat",
@@ -707,119 +678,6 @@
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
      "agency": "SIBOMATOude"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "venneheideweg|20|3201",
-   "type": "house",
-   "street": "Venneheideweg",
-   "number": "20",
-   "postcode": "3201",
-   "town": "Langdorp",
-   "lat": 51.01115,
-   "lng": 4.867534,
-   "price": 429000,
-   "bedrooms": 3,
-   "living": 321,
-   "plot": 913,
-   "epc": "C",
-   "epcKwh": 299,
-   "year": 1982,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5a0f1ad2-8ced-4a2e-8567-8fadb37fb6fa-1024.jpg",
-   "geo": {
-    "leuvenKm": 18.7,
-    "bearing": 39,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3201-langdorp/1PR5O",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "diestsesteenweg|281|3202",
-   "type": "house",
-   "street": "Diestsesteenweg",
-   "number": "281",
-   "postcode": "3202",
-   "town": "Rillaar",
-   "lat": 50.9748157,
-   "lng": 4.8907078,
-   "price": 449000,
-   "bedrooms": 4,
-   "living": 271,
-   "plot": 835,
-   "epc": "B",
-   "epcKwh": 165,
-   "year": 1954,
-   "renovationYear": 2018,
-   "facades": 2,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/4177a666-5ebd-4278-9778-e186dd1a50b0-1024.jpg",
-   "geo": {
-    "leuvenKm": 17,
-    "bearing": 52,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 3.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3202-rillaar/1M64N",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "wijgmaalsesteenweg|256|3020",
-   "type": "house",
-   "street": "Wijgmaalsesteenweg",
-   "number": "256",
-   "postcode": "3020",
-   "town": "HERENT",
-   "lat": 50.92231,
-   "lng": 4.691328,
-   "price": 465000,
-   "bedrooms": 4,
-   "living": 143,
-   "plot": 170,
-   "hasGarden": true,
-   "epcKwh": 191,
-   "year": 1899,
-   "renovationYear": 2006,
-   "renovated": true,
-   "photo": "https://www.immolivit.be/images/property/photo/default/huis-te-koop-in-herent-116495.jpg",
-   "geo": {
-    "leuvenKm": 4.8,
-    "bearing": -8,
-    "inArea": true,
-    "station": {
-     "name": "Wijgmaal",
-     "km": 0.7
-    }
-   },
-   "sources": [
-    {
-     "site": "immolivit",
-     "url": "https://www.immolivit.be/nl/huis-te-koop-in-herent/2001010",
-     "agency": "Immo Liv'it"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -1669,11 +1527,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
      "agency": "Immo Persyn"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3270-scherpenheuvel/1SDHJ",
-     "agency": "Immo PersynNoordervest 18, 3270 Scherpenheuvel"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2118,11 +1971,6 @@
      "agency": "Immo Liv'it"
     },
     {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/135G0",
-     "agency": "Immo Liv'ItMechelsesteenweg 382, 3020 Herent"
-    },
-    {
      "site": "immolivit",
      "url": "https://www.immolivit.be/nl/appartement-te-koop-in-aarschot/2000978",
      "agency": "Immo Liv'it"
@@ -2349,11 +2197,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2815,11 +2658,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/21994387",
      "agency": "Buro 14"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1GSFJ",
-     "agency": "Buro 14Korenmarkt 14, 2800 Mechelen"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -2909,7 +2747,6 @@
    "price": 320000,
    "bedrooms": 2,
    "living": 90,
-   "plot": 743,
    "epc": "C",
    "epcKwh": 225,
    "photo": "https://media-resize.immowebstatic.be/classifieds/c523f456-2451-415a-9d01-22b622ded47e/300x300/d667636c762232194aab8c167505fac7.jpg",
@@ -2927,11 +2764,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/21759553",
      "agency": "Immo-M"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/1OFM4",
-     "agency": "Immo-MTermereboslaan 21, 3020 Herent"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -3042,11 +2874,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/21937198",
      "agency": "Immo Liv'it"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/18PM0",
-     "agency": "Immo Liv'ItMechelsesteenweg 382, 3020 Herent"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -3238,11 +3065,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/22045957",
      "agency": "CENTURY 21 Sophimo"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1S6JT",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -3455,7 +3277,6 @@
    "price": 338000,
    "bedrooms": 2,
    "living": 80,
-   "epc": "A",
    "epcKwh": 86,
    "year": 2017,
    "facades": 2,
@@ -3579,7 +3400,6 @@
    "epcKwh": 36,
    "year": 2021,
    "renovated": true,
-   "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/a3299c8b-c211-4582-95be-d88e9cb50326/300x300/67ac4be8b4697d056ceac45352b95ac6.jpg",
    "geo": {
     "leuvenKm": 16.4,
@@ -3595,11 +3415,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/22069081",
      "agency": "Marnix Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1SB6U",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     },
     {
      "site": "marnix",
@@ -3691,13 +3506,12 @@
   {
    "key": "naamsesteenweg|539|3001",
    "type": "apartment",
-   "subtype": "apartment",
    "street": "Naamsesteenweg",
    "number": "539",
    "postcode": "3001",
-   "town": "Leuven",
-   "lat": 50.8496878,
-   "lng": 4.696312199999999,
+   "town": "Heverlee",
+   "lat": 50.84965,
+   "lng": 4.696282,
    "price": 340000,
    "bedrooms": 2,
    "living": 85,
@@ -3705,7 +3519,7 @@
    "epcKwh": 147,
    "year": 1993,
    "facades": 4,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/ba5d1632-a8bd-4a18-a7a9-297a70c36f93/300x300/3332f522d1b82e920e67c15ec0eb0076.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/f8439f67-93d9-4698-b4ee-63220c3eec8e-1024.jpg",
    "geo": {
     "leuvenKm": 3.4,
     "bearing": -175,
@@ -3717,52 +3531,9 @@
    },
    "sources": [
     {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/leuven/3001/22012352",
-     "agency": "Century 21 Connect"
-    },
-    {
      "site": "immoscoop",
      "url": "https://www.immoscoop.be/te-koop/3001-heverlee/1054V",
      "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "kasteeldreef|3|2220",
-   "type": "house",
-   "subtype": "house",
-   "street": "Kasteeldreef",
-   "number": "3",
-   "postcode": "2220",
-   "town": "Heist-op-den-Berg",
-   "lat": 51.0665859,
-   "lng": 4.712969699999999,
-   "price": 345000,
-   "bedrooms": 3,
-   "living": 116,
-   "plot": 563,
-   "epc": "C",
-   "epcKwh": 282,
-   "year": 1972,
-   "facades": 4,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/28402733-b156-4718-8a97-5fdf76d22f3c/300x300/ed43d26644ce08d04230b30642814f80.jpg",
-   "geo": {
-    "leuvenKm": 20.8,
-    "bearing": 2,
-    "inArea": true,
-    "station": {
-     "name": "Heist-op-den-Berg",
-     "km": 0.9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/heist-op-den-berg/2220/22065912",
-     "agency": "Heylen Vastgoed Heist-op-den-Berg"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4080,6 +3851,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4240,39 +4016,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "diestsesteenweg|269|3200",
-   "type": "apartment",
-   "street": "Diestsesteenweg",
-   "number": "269",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 50.9755352,
-   "lng": 4.8850741,
-   "price": 355000,
-   "bedrooms": 2,
-   "living": 105,
-   "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/eddc09c2-6a90-4c8b-ad8f-5e57c3e4a29f-1024.jpg",
-   "geo": {
-    "leuvenKm": 16.8,
-    "bearing": 50,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 3.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1Q9N0",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "sintlambertusstraat|4|3221",
    "type": "house",
    "subtype": "house",
@@ -4383,11 +4126,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/22002929",
      "agency": "GVE Immobilien"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/103CV",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4424,11 +4162,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/21970247",
      "agency": "Immo Jan Stas"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/122Q6",
-     "agency": "Immo Jan Stas - LeuvenJan"
     },
     {
      "site": "janstas",
@@ -4547,11 +4280,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/22027044",
      "agency": "Immo Liv'it"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/1052F",
-     "agency": "Immo Liv'ItMechelsesteenweg 382, 3020 Herent"
     },
     {
      "site": "immolivit",
@@ -4759,42 +4487,6 @@
    "lastSeen": "2026-12-22"
   },
   {
-   "key": "diestsestraat|29|3200",
-   "type": "apartment",
-   "street": "Diestsestraat",
-   "number": "29",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 50.98219839,
-   "lng": 4.8368597,
-   "price": 365000,
-   "bedrooms": 2,
-   "living": 105,
-   "epc": "A",
-   "epcKwh": 30,
-   "year": 2022,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/4de86670-bed5-457b-a704-6fc213103178-1024.jpg",
-   "geo": {
-    "leuvenKm": 14.9,
-    "bearing": 40,
-    "inArea": true,
-    "station": {
-     "name": "Aarschot",
-     "km": 0.9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1R0RO",
-     "agency": "V&V Real Estate"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-22"
-  },
-  {
    "key": "postweg|17|2220",
    "type": "apartment",
    "subtype": "apartment",
@@ -4877,7 +4569,6 @@
    "price": 369000,
    "bedrooms": 2,
    "living": 81,
-   "plot": 5529,
    "epc": "A",
    "epcKwh": 72,
    "year": 2014,
@@ -4898,11 +4589,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent-winksele/3020/21982986",
      "agency": "Century 21 Connect"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-winksele/1QT9G",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -4938,11 +4624,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/21834855",
      "agency": "IMMO-TIME"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/1KPAE",
-     "agency": "Immo-TimeVismarkt 10 C, 3000 Leuven"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5157,11 +4838,13 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
+   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
+   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -5179,6 +4862,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5263,6 +4951,11 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
+     "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -5392,11 +5085,6 @@
      "site": "bondimmo",
      "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
      "agency": "BOND immo"
-    },
-    {
-     "site": "homies",
-     "url": "https://homies.be/panden/4437468/",
-     "agency": "Homies"
     }
    ],
    "approxLocation": true,
@@ -5625,53 +5313,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "betekomsesteenweg|6|3200",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Betekomsesteenweg",
-   "number": "6",
-   "postcode": "3200",
-   "town": "Aarschot",
-   "lat": 50.987103,
-   "lng": 4.8247444,
-   "price": 387000,
-   "bedrooms": 2,
-   "plot": 586,
-   "epc": "A",
-   "epcKwh": 76,
-   "year": 2018,
-   "renovated": true,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/195a76ef-a30b-4250-8432-ab4cb59cf0e4/300x300/025ec0aa239a1bf953775aa33440294d.jpg",
-   "geo": {
-    "leuvenKm": 14.8,
-    "bearing": 36,
-    "inArea": true,
-    "station": {
-     "name": "Aarschot",
-     "km": 0.3
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/22069447",
-     "agency": "CENTURY 21 Sophimo"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/1SCCS",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -6013,11 +5654,6 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
-     "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3272-messelbroek/1S9B6",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -6393,6 +6029,7 @@
    "epc": "A",
    "epcKwh": 78,
    "year": 2017,
+   "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/f7e699c6-5d7c-4701-a191-fb2a31bf1514/300x300/0d9c72b6eb99e632f01749212d3ca895.jpg",
    "geo": {
     "leuvenKm": 8.3,
@@ -6408,6 +6045,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/wezemaal/3111/22044885",
      "agency": "Immo Jan Stas"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3111-wezemaal/1S5KK",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     },
     {
      "site": "janstas",
@@ -6703,11 +6345,6 @@
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
      "agency": "We Invest"
-    },
-    {
-     "site": "homies",
-     "url": "https://homies.be/panden/4525572/",
-     "agency": "Homies"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -7287,11 +6924,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herent/3020/21922952",
      "agency": "POLARES"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3020-herent/1GRRI",
-     "agency": "PolaresOnze-Lieve-"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -7506,7 +7138,6 @@
    "living": 125,
    "epc": "A",
    "epcKwh": 34,
-   "renovationYear": 2026,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d0189bfa-5513-4af7-a890-d6881ba89e02/300x300/1588b6ae8672962f570e8b77316fc7ff.jpg",
@@ -7524,11 +7155,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/22005572",
      "agency": "CENTURY 21 Sophimo"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3200-aarschot/102O5",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -8173,6 +7799,7 @@
    "bedrooms": 3,
    "living": 100,
    "plot": 110,
+   "hasGarden": false,
    "epc": "A",
    "epcKwh": 88,
    "year": 1971,
@@ -8206,6 +7833,7 @@
      "agency": "Homies"
     }
    ],
+   "approxLocation": true,
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-22"
   },
@@ -8671,9 +8299,7 @@
    "garden": 200,
    "hasGarden": true,
    "epc": "C",
-   "epcKwh": 219,
    "year": 1960,
-   "renovationYear": 2023,
    "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/801919f2-85bf-464e-b71c-f6be6e927dec/300x300/d6a9e17c796992b9d4a6c360eb1f99a3.jpg",
@@ -8691,11 +8317,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3271/21951270",
      "agency": "PRIVATE"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3271-zichem/105R1",
-     "agency": "Particuliere eigenaar"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -8957,7 +8578,6 @@
    "price": 464000,
    "bedrooms": 2,
    "living": 96,
-   "hasGarden": true,
    "epc": "B",
    "epcKwh": 175,
    "year": 2015,
@@ -9166,7 +8786,7 @@
    "year": 2012,
    "renovated": true,
    "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/742bb8c8-9588-46ab-b8ad-2c4bff3194ec/300x300/2976714b28f54812517dc8dd3e1b190c.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/742bb8c8-9588-46ab-b8ad-2c4bff3194ec/300x300/349a58f61fd79f9c2f525cb41fba0b40.jpg",
    "geo": {
     "leuvenKm": 17.4,
     "bearing": 14,
@@ -9220,6 +8840,50 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/22061931",
      "agency": "Immo Point Vleugels"
+    }
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "key": "langelostraat|111|3212",
+   "type": "house",
+   "subtype": "bungalow",
+   "street": "Lange Lostraat",
+   "number": "111",
+   "postcode": "3212",
+   "town": "Lubbeek Pellenberg",
+   "lat": 50.8774276,
+   "lng": 4.7640338,
+   "price": 475000,
+   "bedrooms": 3,
+   "living": 139,
+   "plot": 392,
+   "epc": "B",
+   "epcKwh": 199,
+   "year": 1978,
+   "renovated": true,
+   "facades": 3,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/808a1c6b-4321-43ab-8a43-df4c6414bc0d/300x300/356b47d845f1b4d6fe9f1270dd1a7f4a.jpg",
+   "geo": {
+    "leuvenKm": 4.5,
+    "bearing": 93,
+    "inArea": true,
+    "station": {
+     "name": "Leuven",
+     "km": 3.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/lubbeek-pellenberg/3212/22080548",
+     "agency": "Century 21 Connect"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3212-pellenberg/1RS29",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -9301,50 +8965,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3293/22061562",
      "agency": "Immo Diest"
-    }
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "langelostraat|111|3212",
-   "type": "house",
-   "subtype": "bungalow",
-   "street": "Lange Lostraat",
-   "number": "111",
-   "postcode": "3212",
-   "town": "Lubbeek Pellenberg",
-   "lat": 50.8774276,
-   "lng": 4.7640338,
-   "price": 475000,
-   "bedrooms": 3,
-   "living": 139,
-   "plot": 392,
-   "epc": "B",
-   "epcKwh": 199,
-   "year": 1978,
-   "renovated": true,
-   "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/0425397a-4e26-4e77-9577-7e7f45fdf645/300x300/356b47d845f1b4d6fe9f1270dd1a7f4a.jpg",
-   "geo": {
-    "leuvenKm": 4.5,
-    "bearing": 93,
-    "inArea": true,
-    "station": {
-     "name": "Leuven",
-     "km": 3.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/lubbeek-pellenberg/3212/21918447",
-     "agency": "Century 21 Connect"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3212-pellenberg/1RS29",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "firstSeen": "2026-12-21",
