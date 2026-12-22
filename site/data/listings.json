@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:51:22.088Z",
+ "generatedAt": "2026-12-22T07:55:57.410Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -53,45 +53,45 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 25,
-   "seconds": 28,
+   "requests": 24,
+   "seconds": 29,
    "dropped": {
     "too old": 61,
     "epc": 575,
     "no garden": 21,
     "area": 60,
     "new build": 152,
-    "under option": 159,
+    "under option": 158,
     "station": 9,
     "price": 1
    },
    "kept": 208,
-   "found": 1246
+   "found": 1245
   },
   {
    "name": "immoscoop",
    "ok": true,
    "requests": 55,
-   "seconds": 79,
+   "seconds": 75,
    "dropped": {
-    "no garden": 3,
-    "no price": 229,
+    "no garden": 5,
+    "no price": 213,
     "price": 1,
-    "too old": 15,
-    "new build": 10,
-    "epc": 4,
+    "too old": 18,
+    "new build": 19,
     "area": 2,
+    "epc": 3,
     "under option": 7,
     "bedrooms": 10
    },
-   "kept": 61,
+   "kept": 64,
    "found": 342
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 7,
-   "seconds": 10,
+   "seconds": 7,
    "dropped": {
     "bedrooms": 192,
     "epc": 27,
@@ -104,7 +104,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 18,
+   "seconds": 12,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -137,7 +137,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 1,
-   "seconds": 4,
+   "seconds": 3,
    "dropped": {
     "bedrooms": 17,
     "area": 5,
@@ -152,13 +152,13 @@
   {
    "name": "marnix",
    "ok": true,
-   "requests": 7,
-   "seconds": 10,
+   "requests": 19,
+   "seconds": 12,
    "dropped": {
-    "epc": 4,
+    "no location": 8,
     "bedrooms": 4
    },
-   "kept": 4,
+   "kept": 0,
    "found": 12
   },
   {
@@ -175,24 +175,24 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 49,
-   "seconds": 27,
+   "requests": 36,
+   "seconds": 20,
    "dropped": {
     "epc": 5,
-    "bedrooms": 8,
+    "bedrooms": 11,
     "under option": 2,
-    "area": 1,
+    "area": 2,
     "station": 1,
-    "new build": 5
+    "new build": 6
    },
    "kept": 3,
-   "found": 25
+   "found": 30
   },
   {
    "name": "bondimmo",
    "ok": true,
-   "requests": 19,
-   "seconds": 14,
+   "requests": 5,
+   "seconds": 7,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -207,7 +207,7 @@
    "name": "weinvest",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 8,
    "dropped": {
     "epc": 5,
     "new build": 3,
@@ -220,7 +220,7 @@
    "name": "immolivit",
    "ok": true,
    "requests": 11,
-   "seconds": 15,
+   "seconds": 14,
    "dropped": {
     "bedrooms": 9,
     "epc": 7,
@@ -234,17 +234,18 @@
   }
  ],
  "rejected": {
-  "too old": 88,
-  "epc": 714,
-  "no garden": 29,
-  "area": 85,
-  "new build": 208,
-  "under option": 215,
+  "too old": 91,
+  "epc": 709,
+  "no garden": 31,
+  "area": 86,
+  "new build": 218,
+  "under option": 214,
   "station": 10,
   "price": 12,
-  "no price": 229,
-  "bedrooms": 306,
-  "type": 121
+  "no price": 213,
+  "bedrooms": 309,
+  "type": 121,
+  "no location": 8
  },
  "listings": [
   {
@@ -538,43 +539,6 @@
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/nijlen/house/177427",
      "agency": "We Invest"
-    }
-   ],
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-22"
-  },
-  {
-   "key": "diestsesteenweg|427|3010",
-   "type": "house",
-   "street": "Diestsesteenweg",
-   "number": "427C",
-   "postcode": "3010",
-   "town": "KESSEL-LO",
-   "lat": 50.8853,
-   "lng": 4.73509,
-   "price": 480000,
-   "bedrooms": 3,
-   "living": 241,
-   "plot": 500,
-   "hasGarden": true,
-   "epc": "B",
-   "epcKwh": 214,
-   "year": 1988,
-   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/229243235106158058094096210231133102255136099009",
-   "geo": {
-    "leuvenKm": 2.5,
-    "bearing": 76,
-    "inArea": true,
-    "station": {
-     "name": "Leuven",
-     "km": 1.4
-    }
-   },
-   "sources": [
-    {
-     "site": "marnix",
-     "url": "https://www.marnixvastgoed.be/detail/kopen-woning-bierbeek/7727447",
-     "agency": "Marnix Vastgoed"
     }
    ],
    "firstSeen": "2026-12-22",
@@ -1385,6 +1349,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
      "agency": "Immo Persyn"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3270-scherpenheuvel/1SDHJ",
+     "agency": "Immo PersynNoordervest 18, 3270 Scherpenheuvel"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -5689,6 +5658,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
      "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3272-messelbroek/1S9B6",
+     "agency": "Dupont Vastgoed"
     }
    ],
    "firstSeen": "2026-12-21",
@@ -8340,7 +8314,9 @@
    "garden": 200,
    "hasGarden": true,
    "epc": "C",
+   "epcKwh": 219,
    "year": 1960,
+   "renovationYear": 2023,
    "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/801919f2-85bf-464e-b71c-f6be6e927dec/300x300/d6a9e17c796992b9d4a6c360eb1f99a3.jpg",
@@ -8358,6 +8334,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3271/21951270",
      "agency": "PRIVATE"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3271-zichem/105R1",
+     "agency": "Particuliere eigenaar"
     }
    ],
    "firstSeen": "2026-12-21",
