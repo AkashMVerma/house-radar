@@ -19,7 +19,7 @@ export function jsonLd(html) {
         if (!o || typeof o !== 'object') return;
         if (Array.isArray(o)) return o.forEach(walk);
         out.push(o);
-        if (o['@graph']) walk(o['@graph']);
+        for (const v of Object.values(o)) if (v && typeof v === 'object') walk(v); // nested blocks too
       };
       walk(j);
     } catch {}
