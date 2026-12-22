@@ -29,7 +29,7 @@ Set in `scraper/config.mjs`:
 
 Two daily runs share the work, because Zimmo and Realo refuse requests from GitHub's servers:
 
-- **GitHub** (`.github/workflows/daily.yml`, 06:23 Brussels time) reads Immoweb, Immoscoop, Century 21, ERA and
+- **GitHub** (`.github/workflows/daily.yml`, around 05:47 Brussels time, with a backup run at 07:17) reads Immoweb, Immoscoop, Century 21, ERA and
   Heylen, commits `site/data/listings.json`, and deploys `site/` to Pages.
 - **The Mac** (`mac/run-daily.sh`, 07:15) reads Zimmo and Realo and pushes; the push redeploys the page.
 

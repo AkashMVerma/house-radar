@@ -2,7 +2,8 @@ name: Daily search and deploy
 
 on:
   schedule:
-    - cron: "23 5 * * *" # 06:23 Brussels time in winter
+    - cron: "47 4 * * *" # 05:47 Brussels time in winter (GitHub often starts scheduled runs late)
+    - cron: "17 6 * * *" # 07:17 backup, because GitHub sometimes skips a scheduled run
   workflow_dispatch:
     inputs:
       scrape:

@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { parseHTML } from 'linkedom';
 import { SOURCES, CRITERIA, AREA } from './config.mjs';
-import { makeHttp, finalize, rejectReason } from './lib.mjs';
+import { makeHttp, finalize, rejectReason, slug } from './lib.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const CACHE_FILE = new URL('data/cache.json', ROOT);
@@ -95,6 +95,21 @@ for (const p of prev.listings) {
     const again = finalize({ ...p, source: keep[0].site, sourceId: p.key });
     again.key = p.key;
     if (!rejectReason(again)) merged.set(p.key, { ...again, sources: keep, carriedOver: true }); // re-check against today's criteria
+  }
+}
+
+// A row of 3+ houses on one street with no build year is almost always a new-build project
+// whose listings don't say "nieuwbouw" (e.g. Mgr. Raeymaekersstraat 115-123, Westmeerbeek).
+{
+  const groups = new Map();
+  for (const l of merged.values()) {
+    if (l.type !== 'house' || l.year || !l.street) continue;
+    const g = `${slug(l.street)}|${l.postcode}`;
+    groups.set(g, [...(groups.get(g) || []), l.key]);
+  }
+  for (const keys of groups.values()) if (keys.length >= 3) {
+    for (const k of keys) merged.delete(k);
+    rejected['new build'] = (rejected['new build'] || 0) + keys.length;
   }
 }
 
