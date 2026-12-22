@@ -1,13 +1,19 @@
-06:54:07 heylen: 3948 pins, 303 in area under the price cap
-06:54:07 heylen: fetching 0 detail pages
-06:54:07 zimmo FAILED: HTTP 403 (blocked?) https://www.zimmo.be/nl/provincie/vlaams-brabant/te-koop/huis/filter?price=480000&constructionYear=2024&bedrooms=2-&energyLabel=A_PLUS_PLUS,A_PLUS,A,A_MINUS,B_PLUS,B,B_MINUS,C_PLUS,C,C_MINUS!&spaces=garden&page=1
-06:54:13 century21: 225 results under the price cap
-06:54:14 realo FAILED: no results on 12 search pages (blocked?)
-06:54:17 era: 85 results, 49 houses/apartments
-06:54:17 era: fetching 0 detail pages
-06:54:31 immoweb: 1248 search results
-06:54:31 immoweb: fetching 0 detail pages
-06:55:23 immoscoop: 505 results
-06:55:23 immoscoop: fetching 0 detail pages
-06:55:23 done: 233 listings [["immoweb",205],["zimmo","FAILED"],["immoscoop",77],["century21",6],["era",6],["heylen",15],["realo","FAILED"]]
-06:55:23 dropped: {"epc":660,"no garden":28,"area":63,"new build":197,"too old":82,"under option":198,"no location":50,"station":9,"price":12,"no price":205,"bedrooms":224,"type":121}
+07:41:34 heylen: 3948 pins, 303 in area under the price cap
+07:41:34 heylen: fetching 0 detail pages
+07:41:34 janstas: 148 for sale
+07:41:38 bondimmo: 42 listings, 14 houses/apartments under the price cap
+07:41:39 marnix: 26 listings, 12 under the price cap
+07:41:39 marnix: fetching 12 detail pages
+07:41:39 century21: 225 results under the price cap
+07:41:40 weinvest: 685 listings in Belgium, 32 in the area under the price cap
+07:41:42 covas FAILED: fetch failed
+07:41:42 homies FAILED: fetch failed
+07:41:45 immolivit: 79 listings, 31 houses/apartments under the price cap
+07:41:48 era: 85 results, 49 houses/apartments
+07:41:48 era: fetching 0 detail pages
+07:42:05 immoweb: 1247 search results
+07:42:05 immoweb: fetching 1 detail pages
+07:42:52 immoscoop: 505 results
+07:42:52 immoscoop: fetching 0 detail pages
+07:42:52 done: 242 listings [["immoweb",209],["immoscoop",75],["century21",6],["era",6],["heylen",15],["janstas",6],["marnix",4],["covas","FAILED"],["homies","FAILED"],["bondimmo",0],["weinvest",5],["immolivit",6]]
+07:42:52 dropped: {"too old":88,"epc":713,"no garden":30,"area":75,"new build":216,"under option":213,"station":9,"price":12,"no price":209,"bedrooms":276,"type":121,"no location":5}
