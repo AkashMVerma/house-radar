@@ -1,13 +1,13 @@
-21:06:58 zimmo FAILED: HTTP 403 (blocked?) https://www.zimmo.be/nl/provincie/vlaams-brabant/te-koop/huis/filter?price=480000&constructionYear=2024&bedrooms=2-&energyLabel=A_PLUS_PLUS,A_PLUS,A,A_MINUS,B_PLUS,B,B_MINUS,C_PLUS,C,C_MINUS!&spaces=garden&page=1
-21:06:59 heylen: 3948 pins, 303 in area under the price cap
-21:06:59 heylen: fetching 44 detail pages
-21:07:05 century21: 228 results under the price cap
-21:07:07 realo FAILED: no results on 12 search pages (blocked?)
-21:07:09 era: 85 results, 49 houses/apartments
-21:07:09 era: fetching 0 detail pages
-21:07:28 immoweb: 1248 search results
-21:07:28 immoweb: fetching 9 detail pages
-21:08:21 immoscoop: 512 results
-21:08:21 immoscoop: fetching 0 detail pages
-21:08:21 done: 234 listings [["immoweb",206],["zimmo","FAILED"],["immoscoop",73],["century21",6],["era",6],["heylen",15],["realo","FAILED"]]
-21:08:21 dropped: {"epc":663,"no garden":26,"area":65,"new build":189,"too old":80,"under option":198,"no location":50,"station":9,"price":12,"no price":220,"bedrooms":227,"type":121}
+06:51:11 zimmo FAILED: HTTP 403 (blocked?) https://www.zimmo.be/nl/provincie/vlaams-brabant/te-koop/huis/filter?price=480000&constructionYear=2024&bedrooms=2-&energyLabel=A_PLUS_PLUS,A_PLUS,A,A_MINUS,B_PLUS,B,B_MINUS,C_PLUS,C,C_MINUS!&spaces=garden&page=1
+06:51:11 heylen: 3948 pins, 303 in area under the price cap
+06:51:11 heylen: fetching 0 detail pages
+06:51:18 century21: 225 results under the price cap
+06:51:21 realo FAILED: no results on 12 search pages (blocked?)
+06:51:27 era: 85 results, 49 houses/apartments
+06:51:27 era: fetching 0 detail pages
+06:51:41 immoweb: 1248 search results
+06:51:41 immoweb: fetching 1 detail pages
+06:52:39 immoscoop: 505 results
+06:52:39 immoscoop: fetching 9 detail pages
+06:52:43 done: 237 listings [["immoweb",205],["zimmo","FAILED"],["immoscoop",74],["century21",6],["era",6],["heylen",15],["realo","FAILED"]]
+06:52:43 dropped: {"epc":662,"no garden":26,"area":65,"new build":189,"too old":83,"under option":198,"no location":51,"station":9,"price":12,"no price":217,"bedrooms":224,"type":121}
