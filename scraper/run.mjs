@@ -8,7 +8,7 @@ const ROOT = new URL('../', import.meta.url);
 const CACHE_FILE = new URL('data/cache.json', ROOT);
 const OUT_FILE = new URL('site/data/listings.json', ROOT);
 const CACHE_DAYS = 10; // detail pages are re-read after this many days (price changes, sold)
-const ORDER = ['immoweb', 'zimmo', 'immoscoop', 'century21', 'era', 'heylen', 'realo', 'janstas', 'marnix', 'covas', 'homies', 'bondimmo', 'weinvest', 'immolivit'];
+const ORDER = ['immoweb', 'zimmo', 'immoscoop', 'century21', 'era', 'heylen', 'realo', 'janstas', 'marnix', 'covas', 'homies', 'bondimmo', 'weinvest', 'immolivit', 'ardes'];
 const only = process.argv.slice(2).filter((a) => !a.startsWith('-'));
 
 const readJson = (u, d) => (existsSync(u) ? JSON.parse(readFileSync(u, 'utf8')) : d);

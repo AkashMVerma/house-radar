@@ -25,7 +25,7 @@ const state = {
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const eur = (n) => '€' + Math.round(n).toLocaleString('nl-BE');
-const SITE_NAMES = { immoweb: 'Immoweb', zimmo: 'Zimmo', immoscoop: 'Immoscoop', century21: 'Century 21', era: 'ERA', heylen: 'Heylen', realo: 'Realo', janstas: 'Jan Stas', marnix: 'Marnix', covas: 'Covas', homies: 'Homies', bondimmo: 'BOND immo', weinvest: 'We Invest', immolivit: "Immo Liv'it", link: 'Listing' };
+const SITE_NAMES = { immoweb: 'Immoweb', zimmo: 'Zimmo', immoscoop: 'Immoscoop', century21: 'Century 21', era: 'ERA', heylen: 'Heylen', realo: 'Realo', janstas: 'Jan Stas', marnix: 'Marnix', covas: 'Covas', homies: 'Homies', bondimmo: 'BOND immo', weinvest: 'We Invest', immolivit: "Immo Liv'it", ardes: 'Ardes', link: 'Listing' };
 
 // ---------- marks (GitHub contents API) ----------
 const gh = (path, opts = {}) =>

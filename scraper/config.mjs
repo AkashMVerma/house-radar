@@ -66,5 +66,6 @@ export const SOURCES = {
   bondimmo: true, // formerly Verimass
   weinvest: true,
   immolivit: true,
+  ardes: true,
   // Immo 3000 is left out: its listings only load through an API that needs the site's private key.
 };

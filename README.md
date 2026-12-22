@@ -2,7 +2,7 @@
 
 A daily search for houses and apartments between Leuven and Diest, published as one page on GitHub Pages.
 Every morning it reads Immoweb, Immoscoop, Century 21, ERA, Heylen and the agency sites of Jan Stas, Marnix,
-Covas, Homies, BOND immo (formerly Verimass), We Invest and Immo Liv'it, keeps what matches the
+Covas, Homies, BOND immo (formerly Verimass), We Invest, Immo Liv'it and Ardes, keeps what matches the
 criteria, merges the same house found on several sites, and ranks everything by how close it is to the
 houses you liked.
 
