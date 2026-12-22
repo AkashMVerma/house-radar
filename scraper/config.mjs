@@ -53,9 +53,9 @@ export const ERA_MUNICIPALITIES = [163, 464, 378, 394, 596, 373, 488, 285, 649, 
 // Each source can be switched off here.
 export const SOURCES = {
   immoweb: true,
-  zimmo: true,
+  zimmo: false, // refuses automated requests (403), from GitHub and from the Mac
   immoscoop: true,
-  realo: true,
+  realo: false, // same: returns no results to automated requests
   century21: true,
   heylen: true,
   era: true,

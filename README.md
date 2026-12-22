@@ -1,7 +1,7 @@
 # House Radar
 
 A daily search for houses and apartments between Leuven and Diest, published as one page on GitHub Pages.
-Every morning it reads Immoweb, Zimmo, Immoscoop, Realo, Century 21, ERA and Heylen, keeps what matches the
+Every morning it reads Immoweb, Immoscoop, Century 21, ERA and Heylen, keeps what matches the
 criteria, merges the same house found on several sites, and ranks everything by how close it is to the
 houses you liked.
 
@@ -27,28 +27,14 @@ Set in `scraper/config.mjs`:
 
 ## Where it runs
 
-Two daily runs share the work, because Zimmo and Realo refuse requests from GitHub's servers:
+GitHub runs it every morning (`.github/workflows/daily.yml`, around 05:47 Brussels time, with a backup run at
+07:17): it reads the sites, commits `site/data/listings.json`, and deploys `site/` to Pages. A commit whose
+message contains `[scrape]` also triggers a run. The page footer shows per site whether the last fetch worked;
+`site/data/runlog.txt` has the details.
 
-- **GitHub** (`.github/workflows/daily.yml`, around 05:47 Brussels time, with a backup run at 07:17) reads Immoweb, Immoscoop, Century 21, ERA and
-  Heylen, commits `site/data/listings.json`, and deploys `site/` to Pages.
-- **The Mac** (`mac/run-daily.sh`, 07:15) reads Zimmo and Realo and pushes; the push redeploys the page.
-
-Each run keeps the other run's listings, so a missed Mac run only means Zimmo/Realo listings aren't re-checked
-that day (the card then says when it was last checked). The page footer shows per site whether the last
-fetch worked; `site/data/runlog.txt` has the details.
-
-Set up the Mac once (needs Node 20+: `brew install node` if `node -v` fails):
-
-```sh
-git clone https://github.com/AkashMVerma/house-radar.git ~/house-radar
-cd ~/house-radar && npm ci
-bash mac/run-daily.sh && tail -20 logs/*.log   # first run, ~5-10 min
-bash mac/install.sh                            # then daily at 07:15 via launchd
-```
-
-To have the Mac read every site instead: `HOUSE_RADAR_SOURCES="" bash mac/run-daily.sh`, and turn the GitHub
-search off with the repository variable `SCRAPE_ON_GITHUB` = `false` (Settings › Secrets and variables ›
-Actions › Variables).
+Zimmo and Realo are switched off (`SOURCES` in `scraper/config.mjs`): both refuse these automated requests,
+from GitHub and from a home Mac alike. Most of their listings also appear on Immoweb or Immoscoop.
+`mac/run-daily.sh` and `mac/install.sh` are kept in case you ever want the Mac to do the run instead.
 
 ## Run it by hand
 
