@@ -19,12 +19,13 @@ const state = {
   token: store.get('hr.token', ''),
   who: store.get('hr.who', ''),
   marksError: null,
+  showOption: !!store.get('hr.showOption', ''),
 };
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const eur = (n) => '€' + Math.round(n).toLocaleString('nl-BE');
-const SITE_NAMES = { immoweb: 'Immoweb', zimmo: 'Zimmo', immoscoop: 'Immoscoop', century21: 'Century 21', era: 'ERA', heylen: 'Heylen', realo: 'Realo', janstas: 'Jan Stas', marnix: 'Marnix', covas: 'Covas', homies: 'Homies', bondimmo: 'BOND immo', weinvest: 'We Invest', immolivit: "Immo Liv'it" };
+const SITE_NAMES = { immoweb: 'Immoweb', zimmo: 'Zimmo', immoscoop: 'Immoscoop', century21: 'Century 21', era: 'ERA', heylen: 'Heylen', realo: 'Realo', janstas: 'Jan Stas', marnix: 'Marnix', covas: 'Covas', homies: 'Homies', bondimmo: 'BOND immo', weinvest: 'We Invest', immolivit: "Immo Liv'it", link: 'Listing' };
 
 // ---------- marks (GitHub contents API) ----------
 const gh = (path, opts = {}) =>
@@ -55,24 +56,35 @@ async function loadMarks() {
   }
 }
 
-async function saveMark(key, status, listing) {
+// A mark holds: status ('liked' | 'no' | none), applied {by, at, note}, option {by, at}, and a snapshot f of
+// the listing (so Liked/Applied still show it after it disappears from the sites).
+const emptyMark = (m) => !m || (!m.status && !m.applied && !m.option);
+
+// change(mark) gets a copy of the current mark (or {}) and returns the new one; it is re-run on fresh data
+// if someone else saved in between.
+async function updateMark(key, change, listing, what) {
   const prevMarks = JSON.parse(JSON.stringify(state.marks));
-  if (status) state.marks[key] = { status, by: state.who || 'someone', at: new Date().toISOString(), f: snapshot(listing) };
-  else delete state.marks[key];
+  const apply = () => {
+    const cur = JSON.parse(JSON.stringify(state.marks[key] || {}));
+    const next = change(cur);
+    if (listing) next.f = snapshot(listing);
+    else if (cur.f) next.f = cur.f;
+    if (emptyMark(next)) delete state.marks[key];
+    else state.marks[key] = next;
+  };
+  apply();
   render();
   if (!state.token) { banner('Add your GitHub access key in Settings so marks are saved and shared.'); return; }
   for (let attempt = 0; attempt < 3; attempt++) {
     const body = JSON.stringify({ updated: new Date().toISOString(), marks: state.marks }, null, 1);
     const r = await gh(MARKS_PATH, {
       method: 'PUT',
-      body: JSON.stringify({ message: `${status || 'clear'} ${key} (${state.who || 'web'})`, content: b64encode(body), sha: state.sha || undefined }),
+      body: JSON.stringify({ message: `${what} ${key} (${state.who || 'web'})`, content: b64encode(body), sha: state.sha || undefined }),
     });
     if (r.ok) { state.sha = (await r.json()).content.sha; return; }
     if (r.status === 409 || r.status === 422) {
-      // Someone else saved in between: reload theirs, re-apply ours.
-      const mine = state.marks[key];
-      await loadMarks();
-      if (mine) state.marks[key] = mine; else delete state.marks[key];
+      await loadMarks(); // someone else saved in between: take theirs, re-apply ours
+      apply();
       continue;
     }
     state.marks = prevMarks;
@@ -82,11 +94,39 @@ async function saveMark(key, status, listing) {
   }
 }
 
+const stamp = () => ({ by: state.who || 'someone', at: new Date().toISOString() });
+
+function setStatus(key, status, listing) {
+  updateMark(key, (m) => {
+    if (m.status === status) { delete m.status; delete m.by; delete m.at; }
+    else Object.assign(m, { status }, stamp());
+    return m;
+  }, listing, status);
+}
+function toggleApplied(key, listing) {
+  const cur = state.marks[key]?.applied;
+  if (cur) {
+    if (!confirm(`Remove "applied" (marked by ${cur.by})?`)) return;
+    updateMark(key, (m) => { delete m.applied; return m; }, listing, 'unapply');
+    return;
+  }
+  const note = prompt('Applied. Add a note? (e.g. "visit Sat 10:00", "offer €450k") — optional', '');
+  if (note === null) return;
+  updateMark(key, (m) => { m.applied = { ...stamp(), note: note.trim() || undefined }; return m; }, listing, 'applied');
+}
+function toggleOption(key, listing) {
+  updateMark(key, (m) => {
+    if (m.option) delete m.option; else m.option = stamp();
+    return m;
+  }, listing, state.marks[key]?.option ? 'available' : 'under-option');
+}
+
 // ---------- ranking ----------
 function snapshot(l) {
   return { type: l.type, price: l.price, plot: l.plot ?? null, living: l.living ?? null, bedrooms: l.bedrooms ?? null,
     year: l.year ?? null, epc: l.epc ?? null, lat: l.lat, lng: l.lng, station: l.geo?.station?.km ?? null,
-    facades: l.facades ?? null, label: `${l.street || ''} ${l.number || ''}, ${l.town || ''}`.trim() };
+    facades: l.facades ?? null, label: `${l.street || ''} ${l.number || ''}, ${l.town || ''}`.trim(),
+    url: l.sources?.[0]?.url ?? null, photo: l.photo ?? null };
 }
 function kmBetween(a, b, c, d) {
   const r = (x) => (x * Math.PI) / 180;
@@ -131,21 +171,48 @@ const isNew = (l) => {
   return days < 3 && l.firstSeen > state.firstRun;
 };
 
+// Marked listings that are no longer on any site (sold, withdrawn, or filtered out today), rebuilt from
+// the snapshot saved with the mark, so Liked / Applied / Under option keep showing them.
+function goneListings() {
+  const live = new Set(state.data.listings.map((l) => l.key));
+  return Object.entries(state.marks)
+    .filter(([k, m]) => !live.has(k) && m.f && (m.status === 'liked' || m.applied || m.option))
+    .map(([key, m]) => ({
+      key, gone: true, type: m.f.type, price: m.f.price, plot: m.f.plot, living: m.f.living, bedrooms: m.f.bedrooms,
+      year: m.f.year, epc: m.f.epc, lat: m.f.lat, lng: m.f.lng, facades: m.f.facades, photo: m.f.photo,
+      label: m.f.label, firstSeen: (m.at || m.applied?.at || '').slice(0, 10), lastSeen: '',
+      sources: m.f.url ? [{ site: 'link', url: m.f.url }] : [],
+    }));
+}
+
+// Tabs: which listings each one shows.
+const TAB_RULES = {
+  best: (l, m) => !l.gone && m?.status !== 'no' && (state.showOption || !m?.option),
+  new: (l, m) => !l.gone && isNew(l) && m?.status !== 'no' && (state.showOption || !m?.option),
+  liked: (l, m) => m?.status === 'liked',
+  applied: (l, m) => !!m?.applied,
+  option: (l, m) => !!m?.option,
+  hidden: (l, m) => !l.gone && m?.status === 'no',
+};
+
+function pool() {
+  return [...state.data.listings, ...goneListings()];
+}
+
 function filtered() {
-  const ls = state.data.listings.filter((l) => (state.type === 'all' || l.type === state.type) && l.price <= state.maxPrice);
-  const mark = (l) => state.marks[l.key]?.status;
-  let out;
-  if (state.tab === 'liked') out = ls.filter((l) => mark(l) === 'liked');
-  else if (state.tab === 'hidden') out = ls.filter((l) => mark(l) === 'no');
-  else if (state.tab === 'new') out = ls.filter((l) => isNew(l) && mark(l) !== 'no');
-  else out = ls.filter((l) => mark(l) !== 'no');
+  const rule = TAB_RULES[state.tab] || TAB_RULES.best;
+  const ls = pool().filter((l) => (state.type === 'all' || l.type === state.type) && (l.price ?? 0) <= state.maxPrice);
+  let out = ls.filter((l) => rule(l, state.marks[l.key]));
+  if (state.tab === 'applied') {
+    return out.sort((a, b) => (state.marks[b.key].applied.at || '').localeCompare(state.marks[a.key].applied.at || ''));
+  }
   // Listings missing the sorted-on value go last.
   const desc = (f) => (a, b) => (f(b) ?? -Infinity) - (f(a) ?? -Infinity);
   const asc = (f) => (a, b) => (f(a) ?? Infinity) - (f(b) ?? Infinity);
   const plotOrGarden = (l) => (l.type === 'apartment' ? l.garden ?? null : l.garden ?? l.plot ?? null);
   const by = {
-    match: (a, b) => (b._score ?? -1) - (a._score ?? -1) || b.firstSeen.localeCompare(a.firstSeen),
-    new: (a, b) => b.firstSeen.localeCompare(a.firstSeen) || (b._score ?? 0) - (a._score ?? 0),
+    match: (a, b) => (b._score ?? -1) - (a._score ?? -1) || (b.firstSeen || '').localeCompare(a.firstSeen || ''),
+    new: (a, b) => (b.firstSeen || '').localeCompare(a.firstSeen || '') || (b._score ?? 0) - (a._score ?? 0),
     price: asc((l) => l.price),
     priceDesc: desc((l) => l.price),
     ppm: asc((l) => (l.living ? l.price / l.living : null)),
@@ -160,6 +227,8 @@ function filtered() {
   }[state.sort] || ((a, b) => 0);
   return out.sort(by);
 }
+
+const fmtDate = (s) => (s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) : '');
 
 function card(l) {
   const m = state.marks[l.key];
@@ -180,20 +249,34 @@ function card(l) {
   const agency = (l.sources || []).map((s) => s.agency).find(Boolean);
   const score = l._score != null ? `<span class="match" title="How close this is to the houses you liked">${Math.round(l._score * 100)}% match</span>` : '';
   const photo = l.photo ? `<img src="${esc(l.photo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
-  return `<article class="card ${m?.status === 'liked' ? 'liked' : m?.status === 'no' ? 'no' : ''}">
+  const optBadge = m?.option ? `<span class="badge opt">Under option</span>` : '';
+  const appliedBadge = m?.applied ? `<span class="badge applied">Applied</span>` : '';
+  const goneBadge = l.gone ? `<span class="badge">No longer listed</span>` : '';
+  const addr = l.gone ? esc(l.label || 'Address unknown')
+    : `${esc([l.street, l.number].filter(Boolean).join(' ') || 'Address on request')} <span class="town">· ${esc(l.postcode || '')} ${esc(l.town || '')}</span>`;
+  const notes = [
+    m?.status ? `${m.status === 'liked' ? 'Liked' : 'Not interested'} by ${esc(m.by)} · ${fmtDate(m.at)}` : '',
+    m?.applied ? `<b>Applied</b> by ${esc(m.applied.by)} · ${fmtDate(m.applied.at)}${m.applied.note ? ` — ${esc(m.applied.note)}` : ''}` : '',
+    m?.option ? `<b>Under option</b> — flagged by ${esc(m.option.by)} · ${fmtDate(m.option.at)}` : '',
+  ].filter(Boolean).map((x) => `<div class="who">${x}</div>`).join('');
+  return `<article class="card ${m?.status === 'liked' ? 'liked' : m?.status === 'no' ? 'no' : ''} ${m?.option ? 'opt' : ''} ${m?.applied ? 'applied' : ''}">
     <a class="photo" href="${esc(l.sources?.[0]?.url)}" target="_blank" rel="noopener"><span class="ph">${esc(l.town || '')}</span>${photo}
-      <span class="badges">${isNew(l) ? '<span class="badge new">New</span>' : ''}${l.previousPrice ? '<span class="badge">Price changed</span>' : ''}${(Date.parse(state.data.generatedAt) - Date.parse(l.lastSeen)) / 864e5 > 2 ? `<span class="badge">Last checked ${esc(l.lastSeen)}</span>` : ''}</span>${score}</a>
+      <span class="badges">${optBadge}${appliedBadge}${goneBadge}${!l.gone && isNew(l) ? '<span class="badge new">New</span>' : ''}${l.previousPrice ? '<span class="badge">Price changed</span>' : ''}${!l.gone && (Date.parse(state.data.generatedAt) - Date.parse(l.lastSeen)) / 864e5 > 2 ? `<span class="badge">Last checked ${esc(l.lastSeen)}</span>` : ''}</span>${score}</a>
     <div class="body">
-      <div class="price">${eur(l.price)}${l.previousPrice ? `<s>${eur(l.previousPrice)}</s>` : ''}${l.living ? `<span class="ppm">${eur(l.price / l.living)}/m²</span>` : ''}</div>
-      <div class="addr">${esc([l.street, l.number].filter(Boolean).join(' ') || 'Address on request')} <span class="town">· ${esc(l.postcode || '')} ${esc(l.town || '')}</span></div>
+      <div class="price">${l.price ? eur(l.price) : '—'}${l.previousPrice ? `<s>${eur(l.previousPrice)}</s>` : ''}${l.living ? `<span class="ppm">${eur(l.price / l.living)}/m²</span>` : ''}</div>
+      <div class="addr">${addr}</div>
       <div class="facts">${facts}</div>
-      <div class="muted">${st ? `${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.geo.leuvenKm} km from Leuven` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>
+      <div class="muted">${st ? `${l.approxLocation ? '~' : ''}${st.km} km to ${esc(st.name)} station` : ''}${l.geo ? ` · ${l.approxLocation ? '~' : ''}${l.geo.leuvenKm} km from Leuven` : ''}${agency ? ` · ${esc(agency)}` : ''}</div>
       <div class="links">${links}</div>
       <div class="actions">
         <button class="like ${m?.status === 'liked' ? 'on' : ''}" data-key="${esc(l.key)}" data-act="liked">♥ Like</button>
         <button class="nope ${m?.status === 'no' ? 'on' : ''}" data-key="${esc(l.key)}" data-act="no">Not interested</button>
       </div>
-      ${m ? `<div class="who">${m.status === 'liked' ? 'Liked' : 'Hidden'} by ${esc(m.by)} · ${new Date(m.at).toLocaleDateString('en-GB')}</div>` : ''}
+      <div class="actions small">
+        <button class="apply ${m?.applied ? 'on' : ''}" data-key="${esc(l.key)}" data-act="applied">${m?.applied ? '✓ Applied' : 'Applied'}</button>
+        <button class="optbtn ${m?.option ? 'on' : ''}" data-key="${esc(l.key)}" data-act="option">${m?.option ? '✓ Under option' : 'Under option'}</button>
+      </div>
+      ${notes}
     </div>
   </article>`;
 }
@@ -202,13 +285,8 @@ function render() {
   if (!state.data) return;
   scoreAll(state.data.listings);
   const items = filtered();
-  const all = state.data.listings;
-  const counts = {
-    best: all.filter((l) => state.marks[l.key]?.status !== 'no').length,
-    new: all.filter((l) => isNew(l) && state.marks[l.key]?.status !== 'no').length,
-    liked: all.filter((l) => state.marks[l.key]?.status === 'liked').length,
-    hidden: all.filter((l) => state.marks[l.key]?.status === 'no').length,
-  };
+  const all = pool();
+  const counts = Object.fromEntries(Object.entries(TAB_RULES).map(([t, rule]) => [t, all.filter((l) => rule(l, state.marks[l.key])).length]));
   document.querySelectorAll('.tabs button').forEach((b) => {
     b.classList.toggle('on', b.dataset.tab === state.tab);
     b.innerHTML = `${b.textContent.replace(/\s*\d+$/, '')}<span class="n">${counts[b.dataset.tab]}</span>`;
@@ -217,6 +295,8 @@ function render() {
   $('#sort').value = state.sort;
   $('#maxPrice').value = state.maxPrice;
   $('#count').textContent = `${items.length} shown`;
+  $('#showOption').checked = state.showOption;
+  $('#showOptionWrap').hidden = !['best', 'new'].includes(state.tab);
   $('#list').innerHTML = items.length ? items.map(card).join('') : `<div class="empty">Nothing here yet.</div>`;
   if (state.marksError) banner(state.marksError);
 }
@@ -251,11 +331,14 @@ document.addEventListener('click', (e) => {
   if (t.dataset.tab) { state.tab = t.dataset.tab; render(); }
   if (t.dataset.type) { state.type = t.dataset.type; store.set('hr.type', state.type); render(); }
   if (t.dataset.act) {
-    const l = state.data.listings.find((x) => x.key === t.dataset.key);
-    const cur = state.marks[t.dataset.key]?.status;
-    saveMark(t.dataset.key, cur === t.dataset.act ? null : t.dataset.act, l);
+    const key = t.dataset.key;
+    const l = state.data.listings.find((x) => x.key === key); // undefined for listings no longer listed
+    if (t.dataset.act === 'applied') toggleApplied(key, l);
+    else if (t.dataset.act === 'option') toggleOption(key, l);
+    else setStatus(key, t.dataset.act, l);
   }
 });
+$('#showOption').onchange = (e) => { state.showOption = e.target.checked; store.set('hr.showOption', state.showOption ? '1' : ''); render(); };
 $('#sort').onchange = (e) => { state.sort = e.target.value; store.set('hr.sort', state.sort); render(); };
 $('#maxPrice').onchange = (e) => { state.maxPrice = +e.target.value || 480000; store.set('hr.maxPrice', state.maxPrice); render(); };
 $('#settingsBtn').onclick = openSettings;

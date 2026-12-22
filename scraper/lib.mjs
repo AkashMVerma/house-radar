@@ -7,7 +7,7 @@ const UA =
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export function makeHttp(stats) {
-  async function get(url, { json = false, headers = {}, tries = 3, method = 'GET', body } = {}) {
+  async function get(url, { json = false, headers = {}, tries = 3, method = 'GET', body: reqBody } = {}) {
     let lastErr;
     for (let i = 0; i < tries; i++) {
       try {
@@ -15,7 +15,7 @@ export function makeHttp(stats) {
         const t = setTimeout(() => ctl.abort(), 30000);
         const r = await fetch(url, {
           method,
-          body: body === undefined ? undefined : typeof body === 'string' ? body : JSON.stringify(body),
+          body: reqBody === undefined ? undefined : typeof reqBody === 'string' ? reqBody : JSON.stringify(reqBody),
           signal: ctl.signal,
           headers: {
             'User-Agent': UA,

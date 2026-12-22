@@ -77,3 +77,13 @@ dialog label { display: flex; flex-direction: column; gap: 4px; font-size: 14px;
 dialog input { border: 1px solid var(--line); border-radius: 8px; padding: 8px; background: var(--bg); }
 dialog menu { display: flex; justify-content: flex-end; gap: 8px; padding: 0; margin: 16px 0 0; }
 dialog details { font-size: 13px; color: var(--muted); }
+.actions.small { padding-top: 0; }
+.actions.small button { font-size: 13px; padding: 4px 10px; }
+.actions .apply.on { background: #2f5fb3; border-color: #2f5fb3; color: #fff; }
+.actions .optbtn.on { background: var(--warn); border-color: var(--warn); color: #fff; }
+.badge.opt { background: var(--warn); }
+.badge.applied { background: #2f5fb3; }
+.card.opt .photo img { filter: grayscale(.85); opacity: .7; }
+.card.applied { border-color: #2f5fb3; }
+.who b { color: var(--ink); }
+.controls label.check input { width: auto; }
