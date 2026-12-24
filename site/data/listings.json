@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:50:39.331Z",
+ "generatedAt": "2026-12-24T11:59:26.943Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -79,45 +79,45 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 29,
-   "seconds": 37,
+   "requests": 37,
+   "seconds": 43,
    "dropped": {
-    "epc": 641,
-    "no garden": 26,
-    "new build": 161,
+    "new build": 163,
+    "epc": 640,
     "area": 167,
-    "too old": 64,
+    "no garden": 25,
+    "too old": 63,
     "under option": 207,
     "station": 10,
     "price": 1
    },
    "kept": 215,
-   "found": 1492
+   "found": 1491
   },
   {
    "name": "immoscoop",
    "ok": true,
    "requests": 75,
-   "seconds": 109,
+   "seconds": 111,
    "dropped": {
     "no garden": 7,
-    "no price": 221,
+    "no price": 232,
     "price": 1,
-    "too old": 20,
-    "new build": 21,
-    "epc": 4,
+    "too old": 19,
+    "new build": 19,
+    "epc": 5,
     "under option": 3,
-    "area": 14,
+    "area": 13,
     "bedrooms": 10
    },
-   "kept": 66,
+   "kept": 58,
    "found": 367
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 9,
+   "seconds": 10,
    "dropped": {
     "epc": 20,
     "bedrooms": 183,
@@ -130,7 +130,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 15,
+   "seconds": 18,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -143,10 +143,10 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 1,
-   "seconds": 1,
+   "requests": 2,
+   "seconds": 3,
    "dropped": {
-    "type": 123,
+    "type": 124,
     "bedrooms": 18,
     "new build": 34,
     "epc": 62,
@@ -157,13 +157,13 @@
     "no garden": 2
    },
    "kept": 15,
-   "found": 307
+   "found": 308
   },
   {
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 4,
+   "seconds": 5,
    "dropped": {
     "bedrooms": 17,
     "area": 3,
@@ -179,7 +179,7 @@
    "name": "marnix",
    "ok": true,
    "requests": 7,
-   "seconds": 7,
+   "seconds": 8,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -189,29 +189,35 @@
   },
   {
    "name": "covas",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop",
-   "requests": 0,
-   "dropped": {},
+   "ok": true,
+   "requests": 1,
+   "seconds": 4,
+   "dropped": {
+    "epc": 2
+   },
    "kept": 0,
-   "found": 0
+   "found": 2
   },
   {
    "name": "homies",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000",
-   "requests": 0,
-   "dropped": {},
-   "kept": 0,
-   "found": 0
+   "ok": true,
+   "requests": 13,
+   "seconds": 15,
+   "dropped": {
+    "bedrooms": 14,
+    "epc": 7,
+    "under option": 2,
+    "station": 1,
+    "new build": 8
+   },
+   "kept": 4,
+   "found": 36
   },
   {
    "name": "bondimmo",
    "ok": true,
    "requests": 5,
-   "seconds": 6,
+   "seconds": 10,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -226,20 +232,20 @@
    "name": "weinvest",
    "ok": true,
    "requests": 7,
-   "seconds": 8,
+   "seconds": 10,
    "dropped": {
     "epc": 7,
     "new build": 3,
     "bedrooms": 19
    },
-   "kept": 5,
-   "found": 34
+   "kept": 4,
+   "found": 33
   },
   {
    "name": "immolivit",
    "ok": true,
    "requests": 11,
-   "seconds": 16,
+   "seconds": 14,
    "dropped": {
     "bedrooms": 9,
     "epc": 8,
@@ -255,68 +261,240 @@
    "name": "ardes",
    "ok": true,
    "requests": 2,
-   "seconds": 4,
+   "seconds": 5,
    "dropped": {},
    "kept": 0,
    "found": 0
   }
  ],
  "rejected": {
-  "epc": 773,
-  "no garden": 38,
-  "new build": 228,
-  "area": 198,
-  "too old": 96,
-  "under option": 257,
-  "station": 10,
+  "new build": 231,
+  "epc": 782,
+  "area": 197,
+  "no garden": 37,
+  "too old": 94,
+  "under option": 259,
+  "station": 11,
   "price": 12,
-  "no price": 221,
-  "bedrooms": 286,
-  "type": 123
+  "no price": 232,
+  "bedrooms": 300,
+  "type": 124
  },
  "listings": [
   {
-   "key": "wolfsdonksesteenweg|1|2230",
+   "key": "leuvensesteenweg|178|3390",
    "type": "apartment",
-   "street": "Wolfsdonksesteenweg",
-   "number": "1",
-   "postcode": "2230",
-   "town": "Herselt",
-   "lat": 51.05198704,
-   "lng": 4.8807621,
-   "price": 357270,
+   "street": "Leuvensesteenweg",
+   "number": "178",
+   "postcode": "3390",
+   "town": "Sint-Joris-Winge",
+   "lat": 50.91052532,
+   "lng": 4.8868407,
+   "price": 310320,
    "bedrooms": 2,
-   "living": 97,
+   "living": 82,
+   "plot": 7718,
    "epc": "A",
-   "epcKwh": 35,
-   "year": 2021,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/590973cc-0010-4cdc-ba57-db49491e71ef-1024.jpg",
+   "epcKwh": 50,
+   "year": 2024,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bb1fc2b6-2d98-4aab-bb31-1b83162114d0-1024.jpg",
    "geo": {
-    "leuvenKm": 22.9,
-    "bearing": 33,
-    "centreKm": 23,
-    "bikeMin": 86,
+    "leuvenKm": 13.5,
+    "bearing": 75,
+    "centreKm": 13.5,
+    "bikeMin": 51,
     "inMol": true,
     "nearLeuven": false,
     "inArea": true,
     "station": {
-     "name": "Langdorp",
-     "km": 5.6
+     "name": "Vertrijk",
+     "km": 9
     }
    },
    "sources": [
     {
      "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1B6B4",
-     "agency": "Debaco Immobiliën"
+     "url": "https://www.immoscoop.be/te-koop/3390-sint-joris-winge/1P675",
+     "agency": "Immo 3000"
     }
    ],
    "collections": [
     "mol"
    ],
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "key": "vissegatstraat|128|3071",
+   "type": "house",
+   "subtype": "house",
+   "street": "Vissegatstraat",
+   "number": "128",
+   "postcode": "3071",
+   "town": "ERPS-KWERPS",
+   "lat": 50.90903429999999,
+   "lng": 4.579001,
+   "price": 349000,
+   "bedrooms": 2,
+   "living": 134,
+   "plot": 530,
+   "epc": "C",
+   "facades": 4,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/9c4f02e7-4b66-4457-8f38-0a04371364d4/300x300/0536110b2b67146a8ac2292f5736d18f.jpg",
+   "geo": {
+    "leuvenKm": 9.1,
+    "bearing": -69,
+    "centreKm": 9.2,
+    "bikeMin": 34,
+    "inMol": false,
+    "nearLeuven": true,
+    "inArea": true,
+    "station": {
+     "name": "Erps-Kwerps",
+     "km": 1.5
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/erps-kwerps/3071/22083067",
+     "agency": "A Property - Pelsmaekers"
+    }
+   ],
+   "collections": [
+    "leuven"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "key": "hoevenstraat|18|2230",
+   "type": "house",
+   "subtype": "house",
+   "street": "Hoevenstraat",
+   "number": "18",
+   "postcode": "2230",
+   "town": "RAMSEL",
+   "lat": 51.0280676,
+   "lng": 4.821418,
+   "price": 389000,
+   "bedrooms": 4,
+   "living": 229,
+   "plot": 2385,
+   "epc": "C",
+   "epcKwh": 299,
+   "renovated": true,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/821cb0c1-ee35-4ad3-ad89-1dddcb44045a/300x300/ebceabb51f9e7d05696a8cb8b0ee6a4d.jpg",
+   "geo": {
+    "leuvenKm": 18.5,
+    "bearing": 27,
+    "centreKm": 18.6,
+    "bikeMin": 70,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Begijnendijk",
+     "km": 1.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/ramsel/2230/21859182",
+     "agency": "A Property - Pelsmaekers"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "key": "baalsebaan|33|3120",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Baalsebaan",
+   "number": "33",
+   "postcode": "3120",
+   "town": "Tremelo",
+   "lat": 50.9948358,
+   "lng": 4.7062419,
+   "price": 394000,
+   "bedrooms": 2,
+   "epc": "A",
+   "year": 2016,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/86fe7de7-207f-486c-90fd-168da9422fa8/300x300/99f3fce9f2ce39112ab34c148a9d5add.heic",
+   "geo": {
+    "leuvenKm": 12.8,
+    "bearing": 2,
+    "centreKm": 12.9,
+    "bikeMin": 48,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Wezemaal",
+     "km": 5.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/tremelo/3120/22082759",
+     "agency": "PRIVATE"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "key": "hazendreef|15|2260",
+   "type": "house",
+   "subtype": "house",
+   "street": "Hazendreef",
+   "number": "15",
+   "postcode": "2260",
+   "town": "Tongerlo (2260)",
+   "lat": 51.1147005,
+   "lng": 4.9063672,
+   "price": 424000,
+   "bedrooms": 3,
+   "living": 172,
+   "plot": 761,
+   "epc": "C",
+   "epcKwh": 289,
+   "year": 1978,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/f3c6ff14-9d7e-4ebb-ace2-a09d70bcceb2/300x300/fc04c1045755a24987a2f909b9835891.jpg",
+   "geo": {
+    "leuvenKm": 29.8,
+    "bearing": 29,
+    "centreKm": 29.9,
+    "bikeMin": 112,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 6.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/tongerlo-2260/2260/22082680",
+     "agency": "Krian"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|549|3200",
@@ -358,48 +536,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "key": "stationsstraat|21|2230",
-   "type": "apartment",
-   "street": "Stationsstraat",
-   "number": "21",
-   "postcode": "2230",
-   "town": "Herselt",
-   "lat": 51.0323405,
-   "lng": 4.8308149,
-   "price": 395000,
-   "bedrooms": 2,
-   "living": 124,
-   "epc": "A",
-   "year": 2019,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/448f0b38-4325-40db-bba9-cf492d0d861a-1024.jpg",
-   "geo": {
-    "leuvenKm": 19.3,
-    "bearing": 28,
-    "centreKm": 19.3,
-    "bikeMin": 73,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Begijnendijk",
-     "km": 2.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
-     "agency": "Vastgoedpartners Mol"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "immoscoop:15R8D",
@@ -440,7 +577,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorpsstraat|47|3470",
@@ -482,51 +619,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "key": "venneheideweg|20|3201",
-   "type": "house",
-   "street": "Venneheideweg",
-   "number": "20",
-   "postcode": "3201",
-   "town": "Langdorp",
-   "lat": 51.01115,
-   "lng": 4.867534,
-   "price": 429000,
-   "bedrooms": 3,
-   "living": 321,
-   "plot": 913,
-   "epc": "C",
-   "epcKwh": 299,
-   "year": 1982,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5a0f1ad2-8ced-4a2e-8567-8fadb37fb6fa-1024.jpg",
-   "geo": {
-    "leuvenKm": 18.7,
-    "bearing": 39,
-    "centreKm": 18.8,
-    "bikeMin": 70,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3201-langdorp/1PR5O",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kwadestraat|80|3450",
@@ -570,7 +663,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|281|3202",
@@ -615,7 +708,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "fonteinstraat|17|3545",
@@ -659,7 +752,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "ernestclaesstraat|10|2260",
@@ -712,7 +805,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "bevrijdingsstraat|31|3290",
@@ -757,7 +850,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "testeltsesteenweg|49|3201",
@@ -801,7 +894,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heirbaan|103|3450",
@@ -847,7 +940,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "immoweb:21973999",
@@ -890,7 +983,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "immoweb:21973998",
@@ -933,7 +1026,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "mezenstraat|25|3061",
@@ -975,7 +1068,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heirbaan|28|3450",
@@ -1020,7 +1113,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kaaskorf|237|3390",
@@ -1064,7 +1157,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "immoweb:21833099",
@@ -1108,7 +1201,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "ganzendries|74|3212",
@@ -1153,7 +1246,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "ganzendries|74|3210",
@@ -1198,7 +1291,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "franzschollaertsstraat|28|3010",
@@ -1249,7 +1342,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "bierbeekstraat|15|3052",
@@ -1302,7 +1395,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kwerpsebaan|156|3071",
@@ -1351,7 +1444,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "overstraat|76|3020",
@@ -1401,7 +1494,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorpsstraat|200|3078",
@@ -1451,7 +1544,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "frdottermansstraat|1|3060",
@@ -1492,7 +1585,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "blandenstraat|236|3053",
@@ -1542,7 +1635,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "bergstraat|6|3360",
@@ -1558,6 +1651,7 @@
    "bedrooms": 2,
    "living": 105,
    "plot": 105,
+   "hasGarden": false,
    "epc": "A",
    "epcKwh": 80,
    "year": 2017,
@@ -1593,11 +1687,12 @@
      "agency": "Homies"
     }
    ],
+   "approxLocation": true,
    "collections": [
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "oudebevelsesteenweg|67|2560",
@@ -1643,7 +1738,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorpsstraat|17|3360",
@@ -1686,7 +1781,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kiekuitstraat|11|2230",
@@ -1731,7 +1826,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "populierenlaan|10|3001",
@@ -1773,7 +1868,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "hondenstraat|25|3271",
@@ -1817,7 +1912,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestersteenweg|47|3545",
@@ -1866,7 +1961,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "basilieklaan|121|3270",
@@ -1910,7 +2005,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "langdonkenstraat|16|2230",
@@ -1954,7 +2049,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "sintpietersstraat|12|3220",
@@ -1997,7 +2092,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "elisabethlaan|18|3200",
@@ -2040,7 +2135,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "micheltheysstraat|91|3290",
@@ -2082,7 +2177,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "egidealenusstraat|1|3290",
@@ -2125,7 +2220,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "leokempenaarstraat|44|2223",
@@ -2169,7 +2264,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dooiewerf|30|2230",
@@ -2214,7 +2309,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kranenburgstraat|15|3271",
@@ -2258,7 +2353,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "engelandstraat|53|3290",
@@ -2301,7 +2396,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "leeuwerikenstraat|55|3001",
@@ -2345,7 +2440,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kerkstraat|10|3290",
@@ -2389,7 +2484,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|83|3010",
@@ -2433,7 +2528,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|352|3202",
@@ -2478,7 +2573,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "parelsbergstraat|2|3290",
@@ -2521,7 +2616,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "eduardrobeynslaan|40|3290",
@@ -2566,7 +2661,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "mathildelaan|2|3200",
@@ -2610,7 +2705,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsestraat|182|3270",
@@ -2654,7 +2749,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorp|45|2230",
@@ -2703,7 +2798,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stationsstraat|18|2235",
@@ -2746,7 +2841,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorpsstraat|98|2221",
@@ -2789,7 +2884,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "edelzangerslaan|50|3010",
@@ -2834,7 +2929,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "legrellestraat|9|2590",
@@ -2876,7 +2971,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "singellaan|19|3545",
@@ -2920,7 +3015,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "delphinealenuslaan|21|3290",
@@ -2963,7 +3058,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "geelsestraat|1|2260",
@@ -3005,7 +3100,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "langstraat|14|2260",
@@ -3050,7 +3145,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "engelandstraat|55|3290",
@@ -3094,7 +3189,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "itegemseweg|4|2222",
@@ -3135,7 +3230,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "felixdaelslaan|54|3200",
@@ -3156,7 +3251,7 @@
    "year": 1976,
    "renovationYear": 2010,
    "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/7ca8c5a5-50ee-4ea1-bdb2-2815038046a7/300x300/17e8f222e54a38c4785d90b7fdde429b.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/2960b1c7-8443-4f13-982d-e5bf3987a0c7/300x300/17e8f222e54a38c4785d90b7fdde429b.jpg",
    "geo": {
     "leuvenKm": 16.7,
     "bearing": 33,
@@ -3173,7 +3268,7 @@
    "sources": [
     {
      "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/22041363",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aarschot/3200/22083041",
      "agency": "Immo Liv'it"
     },
     {
@@ -3186,7 +3281,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "vonckstraat|56|2270",
@@ -3227,7 +3322,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "tiensestraat|22|3470",
@@ -3270,7 +3365,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kesseldallaan|14|3010",
@@ -3315,7 +3410,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "halensebaan|64|3290",
@@ -3359,7 +3454,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "langstraat|72|2270",
@@ -3407,7 +3502,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "pompert|5|2431",
@@ -3452,7 +3547,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stationsstraat|68|2235",
@@ -3495,7 +3590,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "oudegodstraat|26|2220",
@@ -3538,7 +3633,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stapelhuisplein|3|3000",
@@ -3588,7 +3683,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "koningsplein|3|2500",
@@ -3630,7 +3725,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kaaskorf|11|3390",
@@ -3673,7 +3768,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "louisvanholestraat|2|3128",
@@ -3722,7 +3817,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "begijnhofplein|1|3545",
@@ -3768,7 +3863,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kerkstraat|12|3290",
@@ -3812,7 +3907,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "micheltheysstraat|15|3290",
@@ -3864,7 +3959,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "ejvangansenstraat|39|2260",
@@ -3906,7 +4001,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "herentalsesteenweg|3|2230",
@@ -3956,7 +4051,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "paolalaan|58|3200",
@@ -3998,7 +4093,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "waversebaan|173|3001",
@@ -4040,7 +4135,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kesseldallaan|2|3010",
@@ -4085,7 +4180,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "oudstrijdersstraat|61|3020",
@@ -4128,7 +4223,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsestraat|63|3270",
@@ -4171,7 +4266,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "herseltsesteenweg|32|3200",
@@ -4215,7 +4310,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "notelarenweg|43|3020",
@@ -4260,7 +4355,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|364|3202",
@@ -4306,52 +4401,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "key": "pastorijstraat|2|3110",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Pastorijstraat",
-   "number": "2 E",
-   "postcode": "3110",
-   "town": "Rotselaar",
-   "lat": 50.9522707,
-   "lng": 4.709322999999999,
-   "price": 328000,
-   "bedrooms": 2,
-   "living": 88,
-   "epc": "B",
-   "epcKwh": 102,
-   "year": 1993,
-   "renovated": true,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/b49fc896-4aeb-4a05-82fd-ed5cc48e3a95/300x300/ecb3fe31f0e9651e764210d282b992d9.jpg",
-   "geo": {
-    "leuvenKm": 8.1,
-    "bearing": 4,
-    "centreKm": 8.2,
-    "bikeMin": 31,
-    "inMol": true,
-    "nearLeuven": true,
-    "inArea": true,
-    "station": {
-     "name": "Wezemaal",
-     "km": 2.7
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/rotselaar/3110/22070015",
-     "agency": "IMMOLIGHT"
-    }
-   ],
-   "collections": [
-    "mol",
-    "leuven"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "langestraat|15|2235",
@@ -4400,7 +4450,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "binkomstraat|1|3210",
@@ -4445,7 +4495,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "astridlaan|31|3200",
@@ -4488,7 +4538,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "oudegodstraat|30|2220",
@@ -4530,7 +4580,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "staatsbaan|175|3460",
@@ -4574,7 +4624,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "plattelostraat|272|3010",
@@ -4625,7 +4675,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "schuurwaverstraat|5|3270",
@@ -4669,58 +4719,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "key": "hendrikconsciencestraat|28|3000",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Hendrik Consciencestraat",
-   "number": "28",
-   "postcode": "3000",
-   "town": "Leuven",
-   "lat": 50.8714351,
-   "lng": 4.700834599999999,
-   "price": 335000,
-   "bedrooms": 2,
-   "living": 74,
-   "epc": "B",
-   "epcKwh": 133,
-   "year": 1995,
-   "renovated": true,
-   "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/bc19a19e-ce95-43ec-b17a-988315ee88ee/300x300/4faffab8bb91d12a1bb122942520983f.jpg",
-   "geo": {
-    "leuvenKm": 0.9,
-    "bearing": 179,
-    "centreKm": 0.8,
-    "bikeMin": 3,
-    "inMol": true,
-    "nearLeuven": true,
-    "inArea": true,
-    "station": {
-     "name": "Heverlee",
-     "km": 1.1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/leuven/3000/21491726",
-     "agency": "Vastgoed Sinnaeve"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3000-leuven/15UXY",
-     "agency": "Vastgoed Sinnaeve - Koekelare"
-    }
-   ],
-   "collections": [
-    "mol",
-    "leuven"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "notelarenweg|45|3020",
@@ -4763,7 +4762,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "provinciebaan|59|2235",
@@ -4815,7 +4814,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "basilieklaan|120|3270",
@@ -4858,7 +4857,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "denijsdillestraat|84|3200",
@@ -4909,7 +4908,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "herentalsesteenweg|1|2230",
@@ -4952,7 +4951,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kerkstraat|1|2430",
@@ -5001,7 +5000,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorpsstraat|64|2221",
@@ -5044,7 +5043,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "prattenborgplein|32|3270",
@@ -5088,7 +5087,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "franzschollaertstraat|23|3010",
@@ -5136,7 +5135,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "singellaan|14|3545",
@@ -5180,7 +5179,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "staatsbaan|112|3460",
@@ -5229,7 +5228,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "brusselsestraat|214|3000",
@@ -5280,7 +5279,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsevest|33|3000",
@@ -5334,7 +5333,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "grotebaan|70|2235",
@@ -5377,7 +5376,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "boudewijnlaan|25|3200",
@@ -5420,7 +5419,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "alfonsroelandtsstraat|18|3010",
@@ -5465,7 +5464,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "pastoriestraat|34|3128",
@@ -5514,7 +5513,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "halensebaan|141|3390",
@@ -5560,7 +5559,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "sintlambertusstraat|4|3221",
@@ -5607,7 +5606,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "dorpsstraat|45|3390",
@@ -5652,7 +5651,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "tildonksesteenweg|35|3020",
@@ -5698,7 +5697,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "notelarenweg|70|3020",
@@ -5747,7 +5746,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "notelarenweg|20|3020",
@@ -5791,7 +5790,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kamieldekelverstraat|3|3460",
@@ -5835,7 +5834,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "oudstrijdersstraat|1|3020",
@@ -5888,7 +5887,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "hoekstraat|33|2221",
@@ -5932,7 +5931,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "eenmeilaan|230|3010",
@@ -5982,7 +5981,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "burgemeesterstanislasderijcklaan|54|3001",
@@ -6031,51 +6030,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "key": "leesthof|8|3290",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Leesthof",
-   "number": "8",
-   "postcode": "3290",
-   "town": "DIEST",
-   "lat": 50.989258,
-   "lng": 5.059669,
-   "price": 365000,
-   "bedrooms": 3,
-   "living": 127,
-   "epc": "B",
-   "epcKwh": 161,
-   "year": 2011,
-   "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/bd0db2de-e6b2-4d99-8897-8861dda4b578/300x300/e49a6f22d8030b53013bb4765f47a9f0.jpg",
-   "geo": {
-    "leuvenKm": 28,
-    "bearing": 64,
-    "centreKm": 28,
-    "bikeMin": 105,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Diest",
-     "km": 0.8
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/diest/3290/21901392",
-     "agency": "Immo Diest"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kamieldekelverstraat|5|3460",
@@ -6121,7 +6076,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "postweg|17|2220",
@@ -6161,7 +6116,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "vilvoordsebaan|40|3020",
@@ -6207,7 +6162,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heerstraat|24|3020",
@@ -6250,7 +6205,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "janpieterminckelersstraat|53|3000",
@@ -6299,7 +6254,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kesseldallaan|22|3010",
@@ -6344,7 +6299,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "strijdersstraat|64|3000",
@@ -6396,7 +6351,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "boudewijnlaan|23|3200",
@@ -6440,7 +6395,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "populierenhof|3|2220",
@@ -6484,7 +6439,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stationsstraat|102|2235",
@@ -6531,7 +6486,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "leeuwerikenstraat|57|3001",
@@ -6581,7 +6536,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "grotebaan|250|2235",
@@ -6625,7 +6580,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "torenstraat|14|3380",
@@ -6670,7 +6625,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heieinde|19|2431",
@@ -6716,7 +6671,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kardinaalmercierlaan|38|3001",
@@ -6765,14 +6720,14 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "bondimmo",
-     "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
-     "agency": "BOND immo"
-    },
-    {
      "site": "homies",
      "url": "https://homies.be/panden/4437468/",
      "agency": "Homies"
+    },
+    {
+     "site": "bondimmo",
+     "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
+     "agency": "BOND immo"
     }
    ],
    "approxLocation": true,
@@ -6781,7 +6736,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "debleek|4|3290",
@@ -6823,7 +6778,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "beverpoortstraat|18|3290",
@@ -6870,7 +6825,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "micheltheysstraat|6|3290",
@@ -6912,7 +6867,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "sleutelbaan|55|3130",
@@ -6962,7 +6917,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "galissenstraat|4|3270",
@@ -7006,7 +6961,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "smissestraat|70|2430",
@@ -7050,7 +7005,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "pandputweg|23|3545",
@@ -7072,7 +7027,7 @@
    "epcKwh": 214,
    "year": 1996,
    "facades": 4,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/37319a2c-cf97-411f-9195-8f34c9ac32cc/300x300/e82a0a2d4b3422704cd30e0afdc78650.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/a573d093-cc12-4592-831f-b8f8aa4f352a/300x300/e82a0a2d4b3422704cd30e0afdc78650.jpg",
    "geo": {
     "leuvenKm": 29.4,
     "bearing": 76,
@@ -7089,7 +7044,7 @@
    "sources": [
     {
      "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/halen/3545/22020632",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/halen/3545/22082916",
      "agency": "ERA Nobis - Herk-de-Stad"
     }
    ],
@@ -7097,7 +7052,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "tongerlostraat|36|2260",
@@ -7141,7 +7096,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kortestraat|1|3210",
@@ -7185,7 +7140,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "beukenplein|29|3290",
@@ -7229,7 +7184,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "baalsebaan|36|3120",
@@ -7273,7 +7228,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "vanhemelstraat|11|2260",
@@ -7317,7 +7272,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "vanhemelstraat|9|2260",
@@ -7361,7 +7316,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "halensestraat|29|3545",
@@ -7406,7 +7361,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "tieltsebaan|21|3272",
@@ -7451,7 +7406,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "molenstraat|44|3270",
@@ -7498,7 +7453,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "molenstraat|42|3270",
@@ -7546,7 +7501,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "populierenhof|28|2220",
@@ -7590,7 +7545,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "meulemanslaan|15|2260",
@@ -7635,7 +7590,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "egenhovenweg|45|3001",
@@ -7677,7 +7632,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "previousPrice": 390000
   },
   {
@@ -7727,7 +7682,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "previousPrice": 389000
   },
   {
@@ -7784,7 +7739,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heesterweg|2|3271",
@@ -7827,7 +7782,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "aarschotsesteenweg|154|3111",
@@ -7876,7 +7831,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "riddersstraat|7|3000",
@@ -7931,7 +7886,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "gebroedersvantiltstraat|44|3220",
@@ -7977,7 +7932,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kapelstraat|13|2260",
@@ -8024,7 +7979,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "schillekensberg|20|3460",
@@ -8074,7 +8029,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "netelaan|100|2235",
@@ -8119,7 +8074,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "sinthubertusplein|52|3290",
@@ -8162,7 +8117,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "naamsesteenweg|228|3001",
@@ -8178,6 +8133,7 @@
    "bedrooms": 2,
    "living": 92,
    "plot": 92,
+   "hasGarden": false,
    "epc": "B",
    "epcKwh": 118,
    "year": 2010,
@@ -8208,22 +8164,23 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "weinvest",
-     "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
-     "agency": "We Invest"
-    },
-    {
      "site": "homies",
      "url": "https://homies.be/panden/4525572/",
      "agency": "Homies"
+    },
+    {
+     "site": "weinvest",
+     "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
+     "agency": "We Invest"
     }
    ],
+   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "grotemarkt|9|2260",
@@ -8267,63 +8224,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "key": "pakenstraat|7|3001",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Pakenstraat",
-   "number": "7",
-   "postcode": "3001",
-   "town": "Leuven",
-   "lat": 50.8625483,
-   "lng": 4.711259,
-   "price": 399000,
-   "bedrooms": 2,
-   "living": 86,
-   "epc": "B",
-   "epcKwh": 139,
-   "renovationYear": 2019,
-   "renovated": true,
-   "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/62871379-e7f7-411e-9d26-575c9dfe477a/300x300/5fc33937baa9461315d7538287fd2f10.jpg",
-   "geo": {
-    "leuvenKm": 2.1,
-    "bearing": 159,
-    "centreKm": 2,
-    "bikeMin": 7,
-    "inMol": true,
-    "nearLeuven": true,
-    "inArea": true,
-    "station": {
-     "name": "Heverlee",
-     "km": 1.1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/leuven/3001/21963942",
-     "agency": "We Invest Leuven"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3001-heverlee/1EABD",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    },
-    {
-     "site": "weinvest",
-     "url": "https://weinvest.be/nl-BE/property/for-sale/leuven/apartment/174862",
-     "agency": "We Invest"
-    }
-   ],
-   "collections": [
-    "mol",
-    "leuven"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "paulvanroosbroecklaan|12|2220",
@@ -8367,7 +8268,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "schrieksesteenweg|100|2580",
@@ -8410,7 +8311,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "sintjanstraat|31|3290",
@@ -8453,7 +8354,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "martelarenlaan|1|3010",
@@ -8499,7 +8400,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stationsstraat|11|3018",
@@ -8547,7 +8448,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kapiteinmodestcuypersstraat|41|3271",
@@ -8592,7 +8493,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "arthurdegreefstraat|14|3000",
@@ -8643,7 +8544,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "demerstraat|45|3290",
@@ -8687,7 +8588,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "donkstraat|14|2230",
@@ -8732,7 +8633,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kloosterstraat|5|2220",
@@ -8776,7 +8677,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "steenbergen|95|2430",
@@ -8820,7 +8721,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "lijsterlaan|36|3270",
@@ -8866,7 +8767,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "kouterstraat|60|3020",
@@ -8912,7 +8813,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "grotemarkt|34|2260",
@@ -8959,7 +8860,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "maasstraat|52|3272",
@@ -9005,7 +8906,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heidestraat|14|3545",
@@ -9052,7 +8953,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "miskruisstraat|52|3460",
@@ -9097,7 +8998,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "populierenhof|30|2220",
@@ -9141,7 +9042,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "demerstraat|10|3200",
@@ -9185,7 +9086,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|162|3010",
@@ -9236,7 +9137,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "staatsbaan|104|3210",
@@ -9282,7 +9183,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "astridstraat|15|3120",
@@ -9332,7 +9233,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "rot|54|3221",
@@ -9376,7 +9277,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsebaan|65|3290",
@@ -9420,7 +9321,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "mariatheresiastraat|73|3000",
@@ -9469,7 +9370,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "denijsdillestraat|86|3200",
@@ -9514,7 +9415,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "heidelaan|45|3001",
@@ -9558,7 +9459,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "linterseweg|84|3440",
@@ -9601,7 +9502,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stationsstraat|177|2230",
@@ -9652,7 +9553,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "zandvoortstraat|1|2220",
@@ -9699,7 +9600,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "koningalbertstraat|42|3290",
@@ -9742,7 +9643,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "camillehuysmansstraat|64|3128",
@@ -9788,7 +9689,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "tiensesteenweg|158|3000",
@@ -9833,7 +9734,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|245|3010",
@@ -9876,7 +9777,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "fonteinstraat|135|3000",
@@ -9892,6 +9793,7 @@
    "bedrooms": 3,
    "living": 100,
    "plot": 110,
+   "hasGarden": false,
    "epc": "A",
    "epcKwh": 88,
    "year": 1971,
@@ -9929,12 +9831,13 @@
      "agency": "Homies"
     }
    ],
+   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "martelarenlaan|50|3010",
@@ -9979,7 +9882,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "naamsesteenweg|41|3001",
@@ -10025,7 +9928,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "previousPrice": 380000
   },
   {
@@ -10076,7 +9979,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "justuslipsiusstraat|48|3000",
@@ -10131,7 +10034,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "advokatestraat|20|2222",
@@ -10178,7 +10081,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "makelstraat|44|2431",
@@ -10230,7 +10133,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "schoenmakersstraat|3|3290",
@@ -10277,7 +10180,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "rodekruisstraat|36|2260",
@@ -10324,7 +10227,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "trapstraat|17|2260",
@@ -10368,7 +10271,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "schoorstraat|22|2220",
@@ -10412,7 +10315,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "barenbergseweg|118|3290",
@@ -10460,7 +10363,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "vossekotstraat|124|3271",
@@ -10507,7 +10410,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "immoweb:20158602",
@@ -10552,7 +10455,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "herentalsesteenweg|23|2230",
@@ -10599,7 +10502,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "tolkamerstraat|29|3473",
@@ -10651,7 +10554,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "doornestraat|71|2270",
@@ -10700,7 +10603,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "gellenberg|2|3210",
@@ -10744,7 +10647,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "vitaldecosterstraat|83|3000",
@@ -10794,7 +10697,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "mechelsevest|38|3000",
@@ -10851,7 +10754,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "diestsesteenweg|326|3010",
@@ -10896,7 +10799,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "stationsstraat|54|2220",
@@ -10946,7 +10849,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "goudvinkstraat|11|2260",
@@ -10990,7 +10893,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "westmeerbeeksteenweg|13|2221",
@@ -11032,7 +10935,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "pastoorvaneycklei|18|2221",
@@ -11080,7 +10983,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "borchtstraat|14|2230",
@@ -11126,7 +11029,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "langelostraat|111|3212",
@@ -11178,7 +11081,7 @@
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "moerstraat|61|2221",
@@ -11228,7 +11131,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "karelalenlaan|4|3293",
@@ -11273,7 +11176,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   },
   {
    "key": "lcarrestraat|9|2220",
@@ -11314,7 +11217,7 @@
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-23"
+   "lastSeen": "2026-12-24"
   }
  ]
 }
