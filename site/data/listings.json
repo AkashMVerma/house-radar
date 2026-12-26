@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:19:53.981Z",
+ "generatedAt": "2026-12-26T13:04:11.666Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -80,14 +80,14 @@
    "name": "immoweb",
    "ok": true,
    "requests": 30,
-   "seconds": 43,
+   "seconds": 39,
    "dropped": {
+    "too old": 65,
     "area": 166,
-    "too old": 64,
     "epc": 640,
     "new build": 163,
     "no garden": 25,
-    "under option": 205,
+    "under option": 204,
     "station": 10,
     "price": 1
    },
@@ -98,26 +98,26 @@
    "name": "immoscoop",
    "ok": true,
    "requests": 75,
-   "seconds": 132,
+   "seconds": 99,
    "dropped": {
-    "no garden": 4,
-    "no price": 219,
+    "no garden": 7,
+    "no price": 214,
     "price": 1,
-    "too old": 13,
-    "new build": 15,
-    "epc": 5,
+    "too old": 11,
+    "new build": 22,
+    "epc": 4,
     "under option": 3,
-    "area": 11,
+    "area": 13,
     "bedrooms": 10
    },
-   "kept": 71,
-   "found": 352
+   "kept": 73,
+   "found": 358
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 10,
+   "seconds": 9,
    "dropped": {
     "epc": 20,
     "bedrooms": 183,
@@ -130,7 +130,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 19,
+   "seconds": 16,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -163,7 +163,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 6,
+   "seconds": 4,
    "dropped": {
     "bedrooms": 17,
     "area": 3,
@@ -179,7 +179,7 @@
    "name": "marnix",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 8,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -189,29 +189,23 @@
   },
   {
    "name": "covas",
-   "ok": true,
-   "requests": 1,
-   "seconds": 2,
-   "dropped": {
-    "epc": 2
-   },
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop",
+   "requests": 0,
+   "dropped": {},
    "kept": 0,
-   "found": 2
+   "found": 0
   },
   {
    "name": "homies",
-   "ok": true,
-   "requests": 7,
-   "seconds": 12,
-   "dropped": {
-    "bedrooms": 14,
-    "epc": 7,
-    "under option": 2,
-    "station": 1,
-    "new build": 9
-   },
-   "kept": 4,
-   "found": 37
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000",
+   "requests": 0,
+   "dropped": {},
+   "kept": 0,
+   "found": 0
   },
   {
    "name": "bondimmo",
@@ -232,7 +226,7 @@
    "name": "weinvest",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 8,
    "dropped": {
     "epc": 7,
     "new build": 3,
@@ -244,7 +238,7 @@
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 10,
+   "requests": 11,
    "seconds": 13,
    "dropped": {
     "epc": 8,
@@ -268,19 +262,154 @@
   }
  ],
  "rejected": {
-  "area": 194,
-  "too old": 89,
-  "epc": 783,
-  "new build": 233,
-  "no garden": 34,
-  "under option": 257,
-  "station": 11,
+  "too old": 88,
+  "area": 196,
+  "epc": 773,
+  "new build": 226,
+  "no garden": 37,
+  "under option": 254,
+  "station": 10,
   "price": 12,
-  "no price": 219,
-  "bedrooms": 299,
+  "no price": 214,
+  "bedrooms": 285,
   "type": 124
  },
  "listings": [
+  {
+   "key": "prelaattsgrootenlaan|8|2260",
+   "type": "house",
+   "street": "Prelaat Tsgrootenlaan",
+   "number": "8",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.1274887,
+   "lng": 4.8982369,
+   "price": 395000,
+   "bedrooms": 3,
+   "living": 135,
+   "plot": 452,
+   "epc": "C",
+   "epcKwh": 277,
+   "year": 1978,
+   "renovationYear": 2023,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5c847cc5-6385-4ac0-9976-657a13561645-1024.jpg",
+   "geo": {
+    "leuvenKm": 30.8,
+    "bearing": 27,
+    "centreKm": 30.9,
+    "bikeMin": 116,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 5.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1S31P",
+     "agency": "Immo VL - TessenderloRodeheide 2, 3980 Tessenderlo"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26"
+  },
+  {
+   "key": "trapstraat|17|2260",
+   "type": "house",
+   "street": "Trapstraat",
+   "number": "17",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.112727,
+   "lng": 4.866634,
+   "price": 449000,
+   "bedrooms": 4,
+   "living": 184,
+   "plot": 602,
+   "epc": "B",
+   "epcKwh": 153,
+   "year": 1964,
+   "renovated": true,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/52d8d46c-b8f9-4a39-88fa-0e9aba6d67f4-1024.jpg",
+   "geo": {
+    "leuvenKm": 28.4,
+    "bearing": 24,
+    "centreKm": 28.5,
+    "bikeMin": 107,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Olen",
+     "km": 7.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1SAU2",
+     "agency": "Particuliere eigenaar€ 449.000"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26"
+  },
+  {
+   "key": "zoerledorp|44|2260",
+   "type": "house",
+   "street": "Zoerledorp",
+   "number": "44",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.0892241,
+   "lng": 4.871215,
+   "price": 475000,
+   "bedrooms": 4,
+   "living": 261,
+   "plot": 655,
+   "epc": "C",
+   "epcKwh": 273,
+   "year": 1930,
+   "renovationYear": 2016,
+   "facades": 2,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/77af7d98-7644-450c-b8ef-a8a35a0db6f9-1024.jpg",
+   "geo": {
+    "leuvenKm": 26.2,
+    "bearing": 27,
+    "centreKm": 26.2,
+    "bikeMin": 98,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Booischot",
+     "km": 8.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1AKLK",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26"
+  },
   {
    "key": "sintjansstraat|62|3118",
    "type": "apartment",
@@ -319,48 +448,6 @@
    "collections": [
     "mol",
     "leuven"
-   ],
-   "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-26"
-  },
-  {
-   "key": "dorpsstraat|47|3470",
-   "type": "house",
-   "street": "Dorpsstraat",
-   "number": "47",
-   "postcode": "3470",
-   "town": "Kortenaken",
-   "lat": 50.90977,
-   "lng": 5.05792,
-   "price": 415744,
-   "bedrooms": 4,
-   "plot": 2009,
-   "epc": "A",
-   "epcKwh": 0,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dccb8676-856b-4e41-a00a-b3d68ebbdcb5-1024.jpg",
-   "geo": {
-    "leuvenKm": 25.3,
-    "bearing": 82,
-    "centreKm": 25.3,
-    "bikeMin": 95,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Diest",
-     "km": 9.3
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
-     "agency": "SIBOMATOude"
-    }
-   ],
-   "collections": [
-    "mol"
    ],
    "firstSeen": "2026-12-25",
    "lastSeen": "2026-12-26"
@@ -492,6 +579,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/ramsel/2230/21859182",
      "agency": "A Property - Pelsmaekers"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-ramsel/151XT",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -1617,7 +1709,6 @@
    "bedrooms": 2,
    "living": 105,
    "plot": 105,
-   "hasGarden": false,
    "epc": "A",
    "epcKwh": 80,
    "year": 2017,
@@ -1653,7 +1744,6 @@
      "agency": "Homies"
     }
    ],
-   "approxLocation": true,
    "collections": [
     "leuven"
    ],
@@ -1785,6 +1875,11 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/21961215",
+     "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/17TPO",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -2269,6 +2364,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/21578601",
      "agency": "IMMO SP"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1ROQI",
+     "agency": "Immo SP - GeelPas 174, 2440 Geel"
     }
    ],
    "collections": [
@@ -3512,6 +3612,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
+     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "collections": [
@@ -3966,6 +4071,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/westerlo/2260/22005774",
      "agency": "CENTURY 21 Sophimo"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/103HR",
+     "agency": "SophimoAarschotsesteenweg 210 A, 3111 Wezenmaal"
     }
    ],
    "collections": [
@@ -4459,11 +4569,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/lubbeek/3210/21959275",
      "agency": "GVE Immobilien"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3210-lubbeek/1O0CP",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -5303,11 +5408,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -6392,13 +6492,11 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
-   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
-   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -6420,11 +6518,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
-     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "collections": [
@@ -6518,11 +6611,6 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
-     "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -6670,14 +6758,14 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "homies",
-     "url": "https://homies.be/panden/4437468/",
-     "agency": "Homies"
-    },
-    {
      "site": "bondimmo",
      "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
      "agency": "BOND immo"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4437468/",
+     "agency": "Homies"
     }
    ],
    "approxLocation": true,
@@ -6949,6 +7037,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -7083,11 +7176,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/linden/3210/22030441",
      "agency": "Immo De Dijle"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3210-linden/108OQ",
-     "agency": "Immo De DijleTervuursesteenweg 353/1, 3000 Leuven"
     }
    ],
    "collections": [
@@ -7200,6 +7288,7 @@
    "living": 150,
    "plot": 533,
    "epc": "A",
+   "epcKwh": 10,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/1abd72dd-531a-4f8b-96a1-2ecabdb7aa97/300x300/a9db39705d49b79c56a9e7588b27f9b1.jpg",
@@ -7221,6 +7310,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/westerlo/2260/21847945",
      "agency": "Vast & Goed makelaars"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1MU84",
+     "agency": "Vast & Goed Makelaars"
     }
    ],
    "collections": [
@@ -7244,6 +7338,7 @@
    "living": 150,
    "plot": 563,
    "epc": "A",
+   "epcKwh": 10,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/30c357ae-286e-4188-ac47-c1d594db2d7c/300x300/0d3f2fee084028c2d282e7be9888ba14.jpg",
@@ -7265,6 +7360,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/westerlo/2260/21847948",
      "agency": "Vast & Goed makelaars"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/14VSP",
+     "agency": "Vast & Goed Makelaars"
     }
    ],
    "collections": [
@@ -8094,7 +8194,6 @@
    "bedrooms": 2,
    "living": 92,
    "plot": 92,
-   "hasGarden": false,
    "epc": "B",
    "epcKwh": 118,
    "year": 2010,
@@ -8125,17 +8224,16 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "homies",
-     "url": "https://homies.be/panden/4525572/",
-     "agency": "Homies"
-    },
-    {
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
      "agency": "We Invest"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4525572/",
+     "agency": "Homies"
     }
    ],
-   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
@@ -9089,11 +9187,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/lubbeek/3210/21956416",
      "agency": "Century 21 Connect"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3210-lubbeek/168SM",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -9711,7 +9804,6 @@
    "bedrooms": 3,
    "living": 100,
    "plot": 110,
-   "hasGarden": false,
    "epc": "A",
    "epcKwh": 88,
    "year": 1971,
@@ -9749,7 +9841,6 @@
      "agency": "Homies"
     }
    ],
-   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
@@ -10139,6 +10230,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/westerlo/2260/21384029",
      "agency": "Immo De Groot & Celen BV"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/159RV",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "collections": [
@@ -10742,6 +10838,7 @@
    "epc": "A",
    "epcKwh": 98,
    "year": 1997,
+   "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/de211493-9ff0-49f5-81ad-fbaaba0cbf29/300x300/b793baacbbbf6c5cb6a80198807c2055.jpg",
    "geo": {
     "leuvenKm": 24.9,
@@ -10761,6 +10858,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/westerlo/2260/22048942",
      "agency": "Boonstra Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1S6TJ",
+     "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
     }
    ],
    "collections": [
@@ -10855,6 +10957,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/22061931",
      "agency": "Immo Point Vleugels"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SANW",
+     "agency": "Immo Point VleugelsPastoor"
     }
    ],
    "collections": [
