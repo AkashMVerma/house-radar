@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T11:29:20.611Z",
+ "generatedAt": "2026-12-27T13:18:30.487Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -80,38 +80,38 @@
    "name": "immoweb",
    "ok": true,
    "requests": 30,
-   "seconds": 38,
+   "seconds": 45,
    "dropped": {
-    "too old": 66,
+    "too old": 67,
     "area": 166,
     "epc": 637,
     "new build": 162,
     "no garden": 25,
-    "under option": 204,
+    "under option": 205,
     "station": 10,
     "price": 1
    },
-   "kept": 212,
-   "found": 1483
+   "kept": 211,
+   "found": 1484
   },
   {
    "name": "immoscoop",
    "ok": true,
    "requests": 75,
-   "seconds": 106,
+   "seconds": 128,
    "dropped": {
-    "no garden": 4,
-    "no price": 239,
+    "no garden": 6,
+    "no price": 217,
     "price": 1,
-    "too old": 11,
-    "new build": 10,
-    "epc": 6,
+    "too old": 18,
+    "new build": 22,
+    "area": 20,
+    "epc": 4,
     "under option": 3,
-    "area": 12,
     "bedrooms": 10
    },
-   "kept": 63,
-   "found": 359
+   "kept": 65,
+   "found": 366
   },
   {
    "name": "century21",
@@ -130,7 +130,7 @@
    "name": "era",
    "ok": true,
    "requests": 14,
-   "seconds": 17,
+   "seconds": 18,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -163,7 +163,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 5,
+   "seconds": 6,
    "dropped": {
     "bedrooms": 17,
     "area": 3,
@@ -179,7 +179,7 @@
    "name": "marnix",
    "ok": true,
    "requests": 7,
-   "seconds": 8,
+   "seconds": 10,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -191,7 +191,7 @@
    "name": "covas",
    "ok": true,
    "requests": 1,
-   "seconds": 3,
+   "seconds": 2,
    "dropped": {
     "epc": 2
    },
@@ -202,7 +202,7 @@
    "name": "homies",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 10,
    "dropped": {
     "bedrooms": 14,
     "epc": 7,
@@ -245,7 +245,7 @@
    "name": "immolivit",
    "ok": true,
    "requests": 11,
-   "seconds": 14,
+   "seconds": 16,
    "dropped": {
     "epc": 8,
     "bedrooms": 8,
@@ -268,54 +268,53 @@
   }
  ],
  "rejected": {
-  "too old": 89,
-  "area": 195,
-  "epc": 780,
-  "new build": 222,
-  "no garden": 34,
-  "under option": 256,
+  "too old": 97,
+  "area": 203,
+  "epc": 778,
+  "new build": 234,
+  "no garden": 36,
+  "under option": 257,
   "station": 11,
   "price": 12,
-  "no price": 239,
+  "no price": 217,
   "bedrooms": 299,
   "type": 123
  },
  "listings": [
   {
-   "key": "leuvensesteenweg|178|3390",
-   "type": "apartment",
-   "street": "Leuvensesteenweg",
-   "number": "178",
-   "postcode": "3390",
-   "town": "Sint-Joris-Winge",
-   "lat": 50.91052532,
-   "lng": 4.8868407,
-   "price": 310320,
+   "key": "schoonaerde|17|3290",
+   "type": "house",
+   "street": "Schoonaerde",
+   "number": "17",
+   "postcode": "3290",
+   "town": "Diest",
+   "lat": 50.9921066,
+   "lng": 5.0588628,
+   "price": 249000,
    "bedrooms": 2,
-   "living": 82,
-   "plot": 7718,
-   "epc": "A",
-   "epcKwh": 50,
-   "year": 2024,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bb1fc2b6-2d98-4aab-bb31-1b83162114d0-1024.jpg",
+   "living": 88,
+   "plot": 301,
+   "epc": "C",
+   "year": 1988,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/484f9680-cff7-486e-9f0a-94aae344b1be-1024.jpg",
    "geo": {
-    "leuvenKm": 13.5,
-    "bearing": 75,
-    "centreKm": 13.5,
-    "bikeMin": 51,
+    "leuvenKm": 28,
+    "bearing": 63,
+    "centreKm": 28.1,
+    "bikeMin": 105,
     "inMol": true,
     "nearLeuven": false,
     "inArea": true,
     "station": {
-     "name": "Vertrijk",
-     "km": 9
+     "name": "Diest",
+     "km": 0.6
     }
    },
    "sources": [
     {
      "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3390-sint-joris-winge/1P675",
-     "agency": "Immo 3000"
+     "url": "https://www.immoscoop.be/te-koop/3290-diest/1SFTN",
+     "agency": "Immo VL - TessenderloRodeheide 2, 3980 Tessenderlo"
     }
    ],
    "collections": [
@@ -325,45 +324,45 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "key": "sintjansstraat|62|3118",
-   "type": "apartment",
-   "street": "Sint Jansstraat",
-   "number": "62-64-66",
-   "postcode": "3118",
-   "town": "Werchter",
-   "lat": 50.9721465,
-   "lng": 4.6987182,
-   "price": 385000,
-   "bedrooms": 2,
-   "living": 107,
-   "plot": 126,
+   "key": "dorpsstraat|47|3470",
+   "type": "house",
+   "street": "Dorpsstraat",
+   "number": "47",
+   "postcode": "3470",
+   "town": "Kortenaken",
+   "lat": 50.90977,
+   "lng": 5.05792,
+   "price": 415744,
+   "bedrooms": 4,
+   "plot": 2009,
    "epc": "A",
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/096e4a41-d0f0-441e-b95a-293c17ed20f2-1024.jpg",
+   "epcKwh": 0,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dccb8676-856b-4e41-a00a-b3d68ebbdcb5-1024.jpg",
    "geo": {
-    "leuvenKm": 10.3,
-    "bearing": -1,
-    "centreKm": 10.4,
-    "bikeMin": 39,
+    "leuvenKm": 25.3,
+    "bearing": 82,
+    "centreKm": 25.3,
+    "bikeMin": 95,
     "inMol": true,
-    "nearLeuven": true,
+    "nearLeuven": false,
     "inArea": true,
     "station": {
-     "name": "Wezemaal",
-     "km": 3.9
+     "name": "Diest",
+     "km": 9.3
     }
    },
    "sources": [
     {
      "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3118-werchter/135AZ",
-     "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
+     "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
+     "agency": "SIBOMATOude"
     }
    ],
    "collections": [
-    "mol",
-    "leuven"
+    "mol"
    ],
-   "firstSeen": "2026-12-25",
+   "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27"
   },
   {
@@ -1421,6 +1420,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/kortenberg/3078/22000758",
      "agency": "Immo Lynn"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3078-meerbeek/102F1",
+     "agency": "Immo LynnHaachtsesteenweg 517A, 1910 Kampenhout"
     }
    ],
    "collections": [
@@ -2626,6 +2630,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
      "agency": "Immo Persyn"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3270-scherpenheuvel/1SDHJ",
+     "agency": "Immo PersynNoordervest 18, 3270 Scherpenheuvel"
     }
    ],
    "collections": [
@@ -3172,47 +3181,6 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "key": "vonckstraat|56|2270",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Vonckstraat",
-   "number": "56",
-   "postcode": "2270",
-   "town": "Herenthout",
-   "lat": 51.1384658,
-   "lng": 4.7600649,
-   "price": 293500,
-   "bedrooms": 2,
-   "living": 80,
-   "epc": "B",
-   "photo": "https://media-resize.immowebstatic.be/classifieds/127cb674-6794-42b7-9fc6-8d87ca0284d1/300x300/0b760c674d57b42af90ae3fe15f535f8.jpg",
-   "geo": {
-    "leuvenKm": 29.1,
-    "bearing": 8,
-    "centreKm": 29.2,
-    "bikeMin": 109,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Bouwel",
-     "km": 3.2
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herenthout/2270/22078568",
-     "agency": "PRIVATE"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-27"
-  },
-  {
    "key": "tiensestraat|22|3470",
    "type": "apartment",
    "subtype": "apartment",
@@ -3429,11 +3397,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
-     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
     }
    ],
    "collections": [
@@ -5220,11 +5183,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -5683,6 +5641,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21465391",
      "agency": "Immo Diest"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3460-bekkevoort/1M2RS",
+     "agency": "Immo Diest - Diest"
     }
    ],
    "collections": [
@@ -5925,6 +5888,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21998324",
      "agency": "Immo Diest"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3460-bekkevoort/1PS2D",
+     "agency": "Immo Diest - Diest"
     }
    ],
    "collections": [
@@ -6309,13 +6277,11 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
-   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
-   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -6337,11 +6303,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
-     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "collections": [
@@ -6435,11 +6396,6 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
-     "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -6686,6 +6642,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3290/22052194",
      "agency": "Living Stone Aarschot"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3290-diest/1S6MF",
+     "agency": "Living Stone AarschotTheo De"
     }
    ],
    "collections": [
@@ -6866,11 +6827,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
      "agency": "Immo Point Kempen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -7272,6 +7228,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
      "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3272-messelbroek/1S9B6",
+     "agency": "Dupont Vastgoed"
     }
    ],
    "collections": [
@@ -7672,7 +7633,6 @@
    "epc": "A",
    "epcKwh": 78,
    "year": 2017,
-   "facades": 2,
    "photo": "https://media-resize.immowebstatic.be/classifieds/f7e699c6-5d7c-4701-a191-fb2a31bf1514/300x300/0d9c72b6eb99e632f01749212d3ca895.jpg",
    "geo": {
     "leuvenKm": 8.3,
@@ -7692,11 +7652,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/wezemaal/3111/22044885",
      "agency": "Immo Jan Stas"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3111-wezemaal/1S5KK",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     },
     {
      "site": "janstas",
@@ -9145,6 +9100,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3290/21963901",
      "agency": "Het Vastgoedkantoor Beringen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3290-diest/1QFUG",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -9991,6 +9951,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3290/21955675",
      "agency": "Immowonen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3290-diest/13PNH",
+     "agency": "ImmoWonenPrinses Lydialaan 65, 3001 Heverlee"
     }
    ],
    "collections": [
@@ -10130,6 +10095,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3290/22050177",
      "agency": "Swevers Real Estate"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3290-diest/1S817",
+     "agency": "Swevers Vastgoed - Beringen"
     }
    ],
    "collections": [
@@ -10155,7 +10125,9 @@
    "garden": 200,
    "hasGarden": true,
    "epc": "C",
+   "epcKwh": 219,
    "year": 1960,
+   "renovationYear": 2023,
    "renovated": true,
    "facades": 4,
    "photo": "https://media-resize.immowebstatic.be/classifieds/801919f2-85bf-464e-b71c-f6be6e927dec/300x300/d6a9e17c796992b9d4a6c360eb1f99a3.jpg",
@@ -10177,6 +10149,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3271/21951270",
      "agency": "PRIVATE"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3271-zichem/105R1",
+     "agency": "Particuliere eigenaar"
     }
    ],
    "collections": [
@@ -10901,6 +10878,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/diest/3293/22061562",
      "agency": "Immo Diest"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3293-kaggevinne/1S5S9",
+     "agency": "Immo Diest - Diest"
     }
    ],
    "collections": [
