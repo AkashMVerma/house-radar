@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:45:24.309Z",
+ "generatedAt": "2026-12-28T16:42:59.807Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -79,15 +79,15 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 120,
-   "seconds": 83,
+   "requests": 44,
+   "seconds": 50,
    "dropped": {
-    "area": 168,
-    "epc": 638,
-    "too old": 66,
+    "epc": 639,
     "new build": 161,
+    "area": 168,
+    "too old": 66,
     "no garden": 24,
-    "under option": 205,
+    "under option": 204,
     "station": 10,
     "price": 1
    },
@@ -97,27 +97,27 @@
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 125,
-   "seconds": 143,
+   "requests": 85,
+   "seconds": 129,
    "dropped": {
     "no garden": 6,
-    "too old": 20,
+    "no price": 227,
     "price": 1,
-    "new build": 14,
-    "epc": 6,
-    "no price": 232,
+    "too old": 15,
+    "new build": 21,
+    "epc": 5,
     "under option": 3,
-    "area": 10,
+    "area": 12,
     "bedrooms": 10
    },
-   "kept": 61,
-   "found": 363
+   "kept": 64,
+   "found": 364
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 11,
+   "seconds": 10,
    "dropped": {
     "epc": 20,
     "bedrooms": 183,
@@ -129,8 +129,8 @@
   {
    "name": "era",
    "ok": true,
-   "requests": 21,
-   "seconds": 21,
+   "requests": 15,
+   "seconds": 17,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -143,8 +143,8 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 50,
-   "seconds": 20,
+   "requests": 12,
+   "seconds": 7,
    "dropped": {
     "epc": 64,
     "type": 123,
@@ -163,7 +163,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 5,
+   "seconds": 200,
    "dropped": {
     "bedrooms": 17,
     "area": 3,
@@ -178,7 +178,7 @@
   {
    "name": "marnix",
    "ok": true,
-   "requests": 8,
+   "requests": 7,
    "seconds": 9,
    "dropped": {
     "epc": 4,
@@ -189,35 +189,29 @@
   },
   {
    "name": "covas",
-   "ok": true,
-   "requests": 1,
-   "seconds": 2,
-   "dropped": {
-    "epc": 2
-   },
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop",
+   "requests": 0,
+   "dropped": {},
    "kept": 0,
-   "found": 2
+   "found": 0
   },
   {
    "name": "homies",
-   "ok": true,
-   "requests": 7,
-   "seconds": 11,
-   "dropped": {
-    "bedrooms": 14,
-    "epc": 7,
-    "under option": 2,
-    "station": 1,
-    "new build": 9
-   },
-   "kept": 3,
-   "found": 36
+   "ok": false,
+   "blocked": false,
+   "error": "fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000",
+   "requests": 0,
+   "dropped": {},
+   "kept": 0,
+   "found": 0
   },
   {
    "name": "bondimmo",
    "ok": true,
-   "requests": 7,
-   "seconds": 8,
+   "requests": 5,
+   "seconds": 10,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -231,8 +225,8 @@
   {
    "name": "weinvest",
    "ok": true,
-   "requests": 13,
-   "seconds": 12,
+   "requests": 7,
+   "seconds": 8,
    "dropped": {
     "epc": 6,
     "bedrooms": 19,
@@ -244,8 +238,8 @@
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 14,
-   "seconds": 16,
+   "requests": 11,
+   "seconds": 25,
    "dropped": {
     "epc": 8,
     "bedrooms": 8,
@@ -261,26 +255,71 @@
    "name": "ardes",
    "ok": true,
    "requests": 2,
-   "seconds": 4,
+   "seconds": 20,
    "dropped": {},
    "kept": 0,
    "found": 0
   }
  ],
  "rejected": {
-  "area": 195,
-  "epc": 782,
-  "too old": 98,
-  "new build": 229,
+  "epc": 773,
+  "new build": 227,
+  "area": 197,
+  "too old": 93,
   "no garden": 35,
-  "under option": 257,
-  "station": 11,
+  "under option": 254,
+  "station": 10,
   "price": 12,
-  "no price": 232,
-  "bedrooms": 299,
+  "no price": 227,
+  "bedrooms": 285,
   "type": 123
  },
  "listings": [
+  {
+   "key": "heirbaan|28|3450",
+   "type": "house",
+   "street": "Heirbaan",
+   "number": "28",
+   "postcode": "3450",
+   "town": "Geetbets",
+   "lat": 50.8915942,
+   "lng": 5.0988511,
+   "price": 329000,
+   "bedrooms": 2,
+   "living": 140,
+   "plot": 1976,
+   "epc": "A",
+   "epcKwh": 87,
+   "year": 1949,
+   "renovationYear": 2024,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/c0aa0ced-0a9c-4027-a22f-db9b855157fd-1024.jpg",
+   "geo": {
+    "leuvenKm": 28,
+    "bearing": 87,
+    "centreKm": 27.9,
+    "bikeMin": 105,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Sint-Truiden",
+     "km": 9.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1SAYM",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
   {
    "key": "notelarenweg|45|3020",
    "type": "apartment",
@@ -323,6 +362,50 @@
    "collections": [
     "mol",
     "leuven"
+   ],
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "key": "kwadestraat|80|3450",
+   "type": "house",
+   "street": "Kwadestraat",
+   "number": "80",
+   "postcode": "3450",
+   "town": "Geetbets",
+   "lat": 50.90517,
+   "lng": 5.11529,
+   "price": 430000,
+   "bedrooms": 3,
+   "living": 203,
+   "plot": 882,
+   "garden": 652,
+   "epc": "A",
+   "epcKwh": 0,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/f4b0b5e3-0264-41b4-9cf0-400116e1943c-1024.jpg",
+   "geo": {
+    "leuvenKm": 29.2,
+    "bearing": 84,
+    "centreKm": 29.2,
+    "bikeMin": 110,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 8.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1G04J",
+     "agency": "Swevers Vastgoed - Beringen"
+    }
+   ],
+   "collections": [
+    "mol"
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28"
@@ -1418,7 +1501,6 @@
    "bedrooms": 2,
    "living": 105,
    "plot": 105,
-   "hasGarden": false,
    "epc": "A",
    "epcKwh": 80,
    "year": 2017,
@@ -1454,7 +1536,6 @@
      "agency": "Homies"
     }
    ],
-   "approxLocation": true,
    "collections": [
     "leuven"
    ],
@@ -5113,6 +5194,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -5571,11 +5657,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21465391",
      "agency": "Immo Diest"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3460-bekkevoort/1M2RS",
-     "agency": "Immo Diest - Diest"
     }
    ],
    "collections": [
@@ -5818,11 +5899,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21998324",
      "agency": "Immo Diest"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3460-bekkevoort/1PS2D",
-     "agency": "Immo Diest - Diest"
     }
    ],
    "collections": [
@@ -6207,11 +6283,13 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
+   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
+   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -6233,6 +6311,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "collections": [
@@ -6326,6 +6409,11 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
+     "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -6427,14 +6515,14 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "homies",
-     "url": "https://homies.be/panden/4437468/",
-     "agency": "Homies"
-    },
-    {
      "site": "bondimmo",
      "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
      "agency": "BOND immo"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4437468/",
+     "agency": "Homies"
     }
    ],
    "approxLocation": true,
@@ -7795,7 +7883,6 @@
    "bedrooms": 2,
    "living": 92,
    "plot": 92,
-   "hasGarden": false,
    "epc": "B",
    "epcKwh": 118,
    "year": 2010,
@@ -7826,17 +7913,16 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "homies",
-     "url": "https://homies.be/panden/4525572/",
-     "agency": "Homies"
-    },
-    {
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
      "agency": "We Invest"
+    },
+    {
+     "site": "homies",
+     "url": "https://homies.be/panden/4525572/",
+     "agency": "Homies"
     }
    ],
-   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
