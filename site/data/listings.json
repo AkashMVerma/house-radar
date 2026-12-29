@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:09:51.959Z",
+ "generatedAt": "2026-12-29T15:02:24.927Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -79,39 +79,39 @@
   {
    "name": "immoweb",
    "ok": true,
-   "requests": 141,
-   "seconds": 208,
+   "requests": 41,
+   "seconds": 85,
    "dropped": {
     "area": 168,
-    "epc": 634,
+    "epc": 633,
     "new build": 161,
     "too old": 65,
-    "no garden": 24,
-    "under option": 199,
+    "no garden": 23,
+    "under option": 198,
     "station": 9,
     "price": 1
    },
    "kept": 213,
-   "found": 1474
+   "found": 1471
   },
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 150,
-   "seconds": 132,
+   "requests": 76,
+   "seconds": 130,
    "dropped": {
     "no garden": 7,
-    "too old": 15,
+    "no price": 189,
     "price": 1,
-    "new build": 23,
-    "no price": 205,
-    "epc": 5,
+    "too old": 16,
+    "new build": 30,
+    "epc": 4,
     "under option": 3,
     "area": 12,
     "bedrooms": 10
    },
-   "kept": 72,
-   "found": 353
+   "kept": 80,
+   "found": 352
   },
   {
    "name": "century21",
@@ -129,8 +129,8 @@
   {
    "name": "era",
    "ok": true,
-   "requests": 19,
-   "seconds": 18,
+   "requests": 16,
+   "seconds": 20,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -143,8 +143,8 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 61,
-   "seconds": 24,
+   "requests": 6,
+   "seconds": 5,
    "dropped": {
     "epc": 64,
     "type": 125,
@@ -163,7 +163,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 5,
+   "seconds": 6,
    "dropped": {
     "bedrooms": 17,
     "area": 3,
@@ -178,8 +178,8 @@
   {
    "name": "marnix",
    "ok": true,
-   "requests": 10,
-   "seconds": 11,
+   "requests": 8,
+   "seconds": 9,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -201,22 +201,22 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 17,
-   "seconds": 15,
+   "requests": 11,
+   "seconds": 13,
    "dropped": {
-    "bedrooms": 13,
+    "bedrooms": 14,
     "epc": 7,
     "under option": 2,
     "station": 1,
-    "new build": 7
+    "new build": 8
    },
    "kept": 3,
-   "found": 33
+   "found": 35
   },
   {
    "name": "bondimmo",
    "ok": true,
-   "requests": 9,
+   "requests": 5,
    "seconds": 8,
    "dropped": {
     "area": 2,
@@ -231,8 +231,8 @@
   {
    "name": "weinvest",
    "ok": true,
-   "requests": 17,
-   "seconds": 13,
+   "requests": 8,
+   "seconds": 11,
    "dropped": {
     "epc": 6,
     "bedrooms": 19,
@@ -244,8 +244,8 @@
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 14,
-   "seconds": 16,
+   "requests": 12,
+   "seconds": 19,
    "dropped": {
     "epc": 8,
     "bedrooms": 8,
@@ -261,7 +261,7 @@
    "name": "ardes",
    "ok": true,
    "requests": 2,
-   "seconds": 4,
+   "seconds": 5,
    "dropped": {},
    "kept": 0,
    "found": 0
@@ -269,61 +269,18 @@
  ],
  "rejected": {
   "area": 197,
-  "epc": 776,
-  "new build": 231,
-  "too old": 91,
-  "no garden": 36,
-  "under option": 249,
+  "epc": 774,
+  "new build": 244,
+  "too old": 92,
+  "no garden": 35,
+  "under option": 248,
   "station": 10,
   "price": 12,
-  "no price": 205,
-  "bedrooms": 298,
+  "no price": 189,
+  "bedrooms": 299,
   "type": 125
  },
  "listings": [
-  {
-   "key": "leuvensesteenweg|178|3390",
-   "type": "apartment",
-   "street": "Leuvensesteenweg",
-   "number": "178",
-   "postcode": "3390",
-   "town": "Sint-Joris-Winge",
-   "lat": 50.91052532,
-   "lng": 4.8868407,
-   "price": 310320,
-   "bedrooms": 2,
-   "living": 82,
-   "plot": 7718,
-   "epc": "A",
-   "epcKwh": 50,
-   "year": 2024,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bb1fc2b6-2d98-4aab-bb31-1b83162114d0-1024.jpg",
-   "geo": {
-    "leuvenKm": 13.5,
-    "bearing": 75,
-    "centreKm": 13.5,
-    "bikeMin": 51,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Vertrijk",
-     "km": 9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3390-sint-joris-winge/1P675",
-     "agency": "Immo 3000"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-29"
-  },
   {
    "key": "immoscoop:1M7FD",
    "type": "apartment",
@@ -534,6 +491,138 @@
    "collections": [
     "mol",
     "leuven"
+   ],
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29"
+  },
+  {
+   "key": "stationsstraat|21|2230",
+   "type": "apartment",
+   "subtype": "apartment",
+   "street": "Stationsstraat",
+   "number": "21",
+   "postcode": "2230",
+   "town": "Herselt",
+   "lat": 51.0322469,
+   "lng": 4.8308243,
+   "price": 395000,
+   "bedrooms": 2,
+   "living": 124,
+   "garden": 700,
+   "hasGarden": true,
+   "epc": "A",
+   "year": 2019,
+   "renovated": true,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/d9a455c0-1406-495f-8381-af6d33cbefeb/300x300/5189cf2bc0c60b72524f8c5698e8dee5.jpg",
+   "geo": {
+    "leuvenKm": 19.3,
+    "bearing": 28,
+    "centreKm": 19.3,
+    "bikeMin": 72,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Begijnendijk",
+     "km": 2.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herselt/2230/22086216",
+     "agency": "Vastgoedpartners Mol"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29"
+  },
+  {
+   "key": "dorpsstraat|47|3470",
+   "type": "house",
+   "street": "Dorpsstraat",
+   "number": "47",
+   "postcode": "3470",
+   "town": "Kortenaken",
+   "lat": 50.90977,
+   "lng": 5.05792,
+   "price": 415744,
+   "bedrooms": 4,
+   "plot": 2009,
+   "epc": "A",
+   "epcKwh": 0,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dccb8676-856b-4e41-a00a-b3d68ebbdcb5-1024.jpg",
+   "geo": {
+    "leuvenKm": 25.3,
+    "bearing": 82,
+    "centreKm": 25.3,
+    "bikeMin": 95,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Diest",
+     "km": 9.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
+     "agency": "SIBOMATOude"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-29",
+   "lastSeen": "2026-12-29"
+  },
+  {
+   "key": "vossekotstraat|124|3271",
+   "type": "house",
+   "street": "Vossekotstraat",
+   "number": "124",
+   "postcode": "3271",
+   "town": "Zichem",
+   "lat": 50.982904,
+   "lng": 4.959018,
+   "price": 450000,
+   "bedrooms": 3,
+   "living": 194,
+   "plot": 601,
+   "epc": "C",
+   "epcKwh": 219,
+   "year": 1960,
+   "renovationYear": 2023,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/72c80abf-16ad-413d-b884-c03f8bf29e7c-1024.jpg",
+   "geo": {
+    "leuvenKm": 21.4,
+    "bearing": 58,
+    "centreKm": 21.5,
+    "bikeMin": 80,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Testelt",
+     "km": 3.1
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3271-zichem/105R1",
+     "agency": "Particuliere eigenaar"
+    }
+   ],
+   "collections": [
+    "mol"
    ],
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29"
@@ -757,6 +846,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/ramsel/2230/21859182",
      "agency": "A Property - Pelsmaekers"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-ramsel/151XT",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -1923,6 +2017,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/21961215",
      "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/17TPO",
+     "agency": "Dupont Vastgoed"
     }
    ],
    "collections": [
@@ -2411,6 +2510,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/21578601",
      "agency": "IMMO SP"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1ROQI",
+     "agency": "Immo SP - GeelPas 174, 2440 Geel"
     }
    ],
    "collections": [
@@ -2851,6 +2955,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
      "agency": "Immo Persyn"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3270-scherpenheuvel/1SDHJ",
+     "agency": "Immo PersynNoordervest 18, 3270 Scherpenheuvel"
     }
    ],
    "collections": [
@@ -5459,11 +5568,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
      "agency": "Het Vastgoedkantoor Beringen"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
     }
    ],
    "collections": [
@@ -6548,13 +6652,11 @@
    "price": 375000,
    "bedrooms": 4,
    "living": 231,
-   "plot": 435,
    "garden": 435,
    "hasGarden": true,
    "epc": "B",
    "epcKwh": 166,
    "year": 1954,
-   "renovationYear": 2025,
    "renovated": true,
    "facades": 3,
    "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
@@ -6576,11 +6678,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
      "agency": "Immo De Groot & Celen BV"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
-     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
     }
    ],
    "collections": [
@@ -6674,11 +6771,6 @@
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
-     "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
      "agency": "Dupont Vastgoed"
     }
    ],
@@ -7465,6 +7557,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
      "agency": "Dupont Vastgoed"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3272-messelbroek/1S9B6",
+     "agency": "Dupont Vastgoed"
     }
    ],
    "collections": [
@@ -7905,52 +8002,6 @@
      "site": "janstas",
      "url": "https://immojanstas.be/nl/aanbod/4474116/x",
      "agency": "Immo Jan Stas"
-    }
-   ],
-   "collections": [
-    "mol",
-    "leuven"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
-  },
-  {
-   "key": "gebroedersvantiltstraat|44|3220",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Gebroeders Van Tiltstraat",
-   "number": "44",
-   "postcode": "3220",
-   "town": "Holsbeek",
-   "lat": 50.9201944,
-   "lng": 4.7532777,
-   "price": 398500,
-   "bedrooms": 2,
-   "living": 135,
-   "epc": "B",
-   "epcKwh": 156,
-   "year": 2008,
-   "renovated": true,
-   "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/387adbc4-fdf2-439b-aaff-4f64e38fa95a/300x300/64ae7a302834275a3cea9fecc2a3474b.jpg",
-   "geo": {
-    "leuvenKm": 5.8,
-    "bearing": 39,
-    "centreKm": 5.9,
-    "bikeMin": 22,
-    "inMol": true,
-    "nearLeuven": true,
-    "inArea": true,
-    "station": {
-     "name": "Wijgmaal",
-     "km": 3.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/holsbeek/3220/21950277",
-     "agency": "Immo surplus"
     }
    ],
    "collections": [
@@ -10779,6 +10830,11 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/herselt/2230/22061931",
      "agency": "Immo Point Vleugels"
+    },
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SANW",
+     "agency": "Immo Point VleugelsPastoor"
     }
    ],
    "collections": [
