@@ -1,30 +1,35 @@
-16:39:41 heylen: 3936 pins, 309 in area under the price cap
-16:39:41 heylen: fetching 11 detail pages
-16:39:48 weinvest: 675 listings in Belgium, 32 in the area under the price cap
-16:39:48 marnix: 26 listings, 12 under the price cap
-16:39:48 marnix: fetching 0 detail pages
-16:39:49 bondimmo: 41 listings, 14 houses/apartments under the price cap
-16:39:49 century21: 205 results under the price cap
-16:39:50 covas FAILED: fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop
-16:39:50 homies FAILED: fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000
-16:39:56 era: 82 results, 46 houses/apartments
-16:39:56 era: fetching 1 detail pages
-16:39:59 ardes: 11 for sale
-16:40:05 immolivit: 78 listings, 28 houses/apartments under the price cap
-16:40:20 immoweb: 1486 search results
-16:40:20 immoweb: fetching 15 detail pages
-16:41:44 immoscoop: 517 results
-16:41:44 immoscoop: fetching 10 detail pages
-16:42:59 janstas: 148 for sale
-16:42:59 immoweb: kept 213 of 1486; dropped {"epc":639,"new build":161,"area":168,"too old":66,"no garden":24,"under option":204,"station":10,"price":1}
-16:42:59 immoscoop: kept 64 of 364; dropped {"no garden":6,"no price":227,"price":1,"too old":15,"new build":21,"epc":5,"under option":3,"area":12,"bedrooms":10}
-16:42:59 century21: kept 1 of 205; dropped {"epc":20,"bedrooms":183,"area":1}
-16:42:59 era: kept 5 of 46; dropped {"too old":4,"epc":14,"bedrooms":22,"price":1}
-16:42:59 heylen: kept 15 of 309; dropped {"epc":64,"type":123,"bedrooms":18,"new build":34,"too old":4,"area":9,"under option":31,"price":9,"no garden":2}
-16:42:59 janstas: kept 6 of 52; dropped {"bedrooms":17,"area":3,"too old":1,"epc":9,"under option":14,"no garden":2}
-16:42:59 marnix: kept 4 of 12; dropped {"epc":4,"bedrooms":4}
-16:42:59 bondimmo: kept 1 of 14; dropped {"area":2,"epc":4,"new build":1,"under option":2,"bedrooms":4}
-16:42:59 weinvest: kept 4 of 32; dropped {"epc":6,"bedrooms":19,"new build":3}
-16:42:59 immolivit: kept 4 of 28; dropped {"epc":8,"bedrooms":8,"area":2,"too old":3,"no garden":1,"new build":2}
-16:42:59 done: 226 listings [["immoweb",213],["immoscoop",64],["century21",1],["era",5],["heylen",15],["janstas",6],["marnix",4],["covas","FAILED"],["homies","FAILED"],["bondimmo",1],["weinvest",4],["immolivit",4],["ardes",0]]
-16:42:59 dropped: {"epc":773,"new build":227,"area":197,"too old":93,"no garden":35,"under option":254,"station":10,"price":12,"no price":227,"bedrooms":285,"type":123}
+13:06:25 heylen: 3926 pins, 309 in area under the price cap
+13:06:25 heylen: fetching 60 detail pages
+13:06:25 covas: 25 listings, 1 houses/apartments under the price cap
+13:06:28 ardes: 11 for sale
+13:06:29 janstas: 148 for sale
+13:06:30 bondimmo: 41 listings, 14 houses/apartments under the price cap
+13:06:33 weinvest: 673 listings in Belgium, 33 in the area under the price cap
+13:06:33 marnix: 26 listings, 12 under the price cap
+13:06:33 marnix: fetching 3 detail pages
+13:06:34 homies: 57 listings, 36 houses/apartments under the price cap
+13:06:34 century21: 205 results under the price cap
+  detail error: HTTP 429 (blocked?) https://homies.be/panden/4501351/
+  detail error: HTTP 429 (blocked?) https://homies.be/panden/4364281/
+13:06:37 immolivit: 77 listings, 27 houses/apartments under the price cap
+  detail error: HTTP 429 (blocked?) https://homies.be/panden/4364256/
+13:06:40 era: 81 results, 46 houses/apartments
+13:06:40 era: fetching 5 detail pages
+13:07:24 immoweb: 1474 search results
+13:07:24 immoweb: fetching 112 detail pages
+13:08:02 immoscoop: 515 results
+13:08:02 immoscoop: fetching 76 detail pages
+13:09:51 immoweb: kept 213 of 1474; dropped {"area":168,"epc":634,"new build":161,"too old":65,"no garden":24,"under option":199,"station":9,"price":1}
+13:09:51 immoscoop: kept 72 of 353; dropped {"no garden":7,"too old":15,"price":1,"new build":23,"no price":205,"epc":5,"under option":3,"area":12,"bedrooms":10}
+13:09:51 century21: kept 1 of 205; dropped {"epc":20,"bedrooms":183,"area":1}
+13:09:51 era: kept 5 of 46; dropped {"too old":4,"epc":14,"bedrooms":22,"price":1}
+13:09:51 heylen: kept 15 of 309; dropped {"epc":64,"type":125,"bedrooms":18,"new build":34,"too old":4,"area":9,"under option":29,"price":9,"no garden":2}
+13:09:51 janstas: kept 6 of 52; dropped {"bedrooms":17,"area":3,"too old":1,"epc":9,"under option":14,"no garden":2}
+13:09:51 marnix: kept 4 of 12; dropped {"epc":4,"bedrooms":4}
+13:09:51 covas: kept 0 of 1; dropped {"epc":1}
+13:09:51 homies: kept 3 of 33; dropped {"bedrooms":13,"epc":7,"under option":2,"station":1,"new build":7}
+13:09:51 bondimmo: kept 1 of 14; dropped {"area":2,"epc":4,"new build":1,"under option":2,"bedrooms":4}
+13:09:51 weinvest: kept 5 of 33; dropped {"epc":6,"bedrooms":19,"new build":3}
+13:09:51 immolivit: kept 4 of 27; dropped {"epc":8,"bedrooms":8,"area":2,"no garden":1,"too old":2,"new build":2}
+13:09:51 done: 231 listings [["immoweb",213],["immoscoop",72],["century21",1],["era",5],["heylen",15],["janstas",6],["marnix",4],["covas",0],["homies",3],["bondimmo",1],["weinvest",5],["immolivit",4],["ardes",0]]
+13:09:51 dropped: {"area":197,"epc":776,"new build":231,"too old":91,"no garden":36,"under option":249,"station":10,"price":12,"no price":205,"bedrooms":298,"type":125}
