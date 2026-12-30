@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:21:37.071Z",
+ "generatedAt": "2026-12-30T14:21:29.749Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -89,21 +89,21 @@
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 136,
-   "seconds": 161,
+   "requests": 82,
+   "seconds": 116,
    "dropped": {
     "no garden": 6,
-    "no price": 201,
+    "no price": 212,
     "price": 1,
-    "too old": 13,
-    "new build": 31,
-    "epc": 5,
+    "too old": 11,
+    "new build": 23,
+    "epc": 4,
     "under option": 3,
     "area": 15,
     "bedrooms": 10
    },
-   "kept": 68,
-   "found": 353
+   "kept": 67,
+   "found": 352
   },
   {
    "name": "century21",
@@ -121,8 +121,8 @@
   {
    "name": "era",
    "ok": true,
-   "requests": 17,
-   "seconds": 21,
+   "requests": 14,
+   "seconds": 15,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -135,8 +135,8 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 59,
-   "seconds": 25,
+   "requests": 7,
+   "seconds": 4,
    "dropped": {
     "epc": 64,
     "type": 127,
@@ -170,8 +170,8 @@
   {
    "name": "marnix",
    "ok": true,
-   "requests": 10,
-   "seconds": 11,
+   "requests": 7,
+   "seconds": 8,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -181,29 +181,35 @@
   },
   {
    "name": "covas",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop",
-   "requests": 0,
-   "dropped": {},
+   "ok": true,
+   "requests": 1,
+   "seconds": 2,
+   "dropped": {
+    "epc": 1
+   },
    "kept": 0,
-   "found": 0
+   "found": 1
   },
   {
    "name": "homies",
-   "ok": false,
-   "blocked": false,
-   "error": "fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000",
-   "requests": 0,
-   "dropped": {},
-   "kept": 0,
-   "found": 0
+   "ok": true,
+   "requests": 21,
+   "seconds": 18,
+   "dropped": {
+    "bedrooms": 13,
+    "epc": 6,
+    "under option": 1,
+    "station": 1,
+    "new build": 8
+   },
+   "kept": 3,
+   "found": 32
   },
   {
    "name": "bondimmo",
    "ok": true,
-   "requests": 7,
-   "seconds": 12,
+   "requests": 6,
+   "seconds": 7,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -217,8 +223,8 @@
   {
    "name": "weinvest",
    "ok": true,
-   "requests": 12,
-   "seconds": 12,
+   "requests": 7,
+   "seconds": 8,
    "dropped": {
     "epc": 6,
     "bedrooms": 19,
@@ -230,8 +236,8 @@
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 17,
-   "seconds": 18,
+   "requests": 11,
+   "seconds": 13,
    "dropped": {
     "area": 3,
     "epc": 8,
@@ -247,7 +253,7 @@
    "name": "ardes",
    "ok": true,
    "requests": 2,
-   "seconds": 4,
+   "seconds": 5,
    "dropped": {},
    "kept": 0,
    "found": 0
@@ -255,142 +261,56 @@
  ],
  "rejected": {
   "no garden": 11,
-  "no price": 201,
+  "no price": 212,
   "price": 11,
-  "too old": 24,
+  "too old": 22,
   "new build": 70,
-  "epc": 134,
-  "under option": 47,
+  "epc": 140,
+  "under option": 48,
   "area": 33,
-  "bedrooms": 286,
-  "type": 127
+  "bedrooms": 299,
+  "type": 127,
+  "station": 1
  },
  "listings": [
   {
-   "key": "leuvensesteenweg|178|3390",
+   "key": "sintjansstraat|62|3118",
    "type": "apartment",
-   "street": "Leuvensesteenweg",
-   "number": "178",
-   "postcode": "3390",
-   "town": "Sint-Joris-Winge",
-   "lat": 50.91052532,
-   "lng": 4.8868407,
-   "price": 310320,
+   "street": "Sint Jansstraat",
+   "number": "62-64-66",
+   "postcode": "3118",
+   "town": "Werchter",
+   "lat": 50.9721465,
+   "lng": 4.6987182,
+   "price": 385000,
    "bedrooms": 2,
-   "living": 82,
-   "plot": 7718,
+   "living": 107,
+   "plot": 126,
    "epc": "A",
-   "epcKwh": 50,
-   "year": 2024,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bb1fc2b6-2d98-4aab-bb31-1b83162114d0-1024.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/096e4a41-d0f0-441e-b95a-293c17ed20f2-1024.jpg",
    "geo": {
-    "leuvenKm": 13.5,
-    "bearing": 75,
-    "centreKm": 13.5,
-    "bikeMin": 51,
+    "leuvenKm": 10.3,
+    "bearing": -1,
+    "centreKm": 10.4,
+    "bikeMin": 39,
     "inMol": true,
-    "nearLeuven": false,
+    "nearLeuven": true,
     "inArea": true,
     "station": {
-     "name": "Vertrijk",
-     "km": 9
+     "name": "Wezemaal",
+     "km": 3.9
     }
    },
    "sources": [
     {
      "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3390-sint-joris-winge/1P675",
-     "agency": "Immo 3000"
+     "url": "https://www.immoscoop.be/te-koop/3118-werchter/135AZ",
+     "agency": "Boonstra VastgoedMechelbaan 445, 2580 Putte"
     }
    ],
    "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30"
-  },
-  {
-   "key": "wolfsdonksesteenweg|1|2230",
-   "type": "apartment",
-   "street": "Wolfsdonksesteenweg",
-   "number": "1",
-   "postcode": "2230",
-   "town": "Herselt",
-   "lat": 51.05198704,
-   "lng": 4.8807621,
-   "price": 357270,
-   "bedrooms": 2,
-   "living": 97,
-   "epc": "A",
-   "epcKwh": 35,
-   "year": 2021,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/590973cc-0010-4cdc-ba57-db49491e71ef-1024.jpg",
-   "geo": {
-    "leuvenKm": 22.9,
-    "bearing": 33,
-    "centreKm": 23,
-    "bikeMin": 86,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 5.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1B6B4",
-     "agency": "Debaco Immobiliën"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30"
-  },
-  {
-   "key": "geelsestraat|4|2260",
-   "type": "apartment",
-   "street": "Geelse straat",
-   "number": "4",
-   "postcode": "2260",
-   "town": "Westerlo",
-   "lat": 51.1076161,
-   "lng": 4.9188999,
-   "price": 395000,
-   "bedrooms": 3,
-   "living": 133,
-   "plot": 1180,
-   "epc": "A",
-   "epcKwh": 28,
-   "year": 2021,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dcb79d38-18af-41c3-956d-28b309b591b1-1024.jpg",
-   "geo": {
-    "leuvenKm": 29.6,
-    "bearing": 31,
-    "centreKm": 29.7,
-    "bikeMin": 111,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Olen",
-     "km": 7.5
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1LD1E",
-     "agency": "Immo Point VleugelsPastoor"
-    }
-   ],
-   "collections": [
-    "mol"
+    "mol",
+    "leuven"
    ],
    "firstSeen": "2026-12-30",
    "lastSeen": "2026-12-30"
@@ -598,58 +518,12 @@
    },
    "sources": [
     {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
-     "agency": "Vastgoedpartners Mol"
-    },
-    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herselt/2230/22086216",
      "agency": "Vastgoedpartners Mol"
     }
    ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-29",
-   "lastSeen": "2026-12-30"
-  },
-  {
-   "key": "dorpsstraat|47|3470",
-   "type": "house",
-   "street": "Dorpsstraat",
-   "number": "47",
-   "postcode": "3470",
-   "town": "Kortenaken",
-   "lat": 50.90977,
-   "lng": 5.05792,
-   "price": 415744,
-   "bedrooms": 4,
-   "plot": 2009,
-   "epc": "A",
-   "epcKwh": 0,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dccb8676-856b-4e41-a00a-b3d68ebbdcb5-1024.jpg",
-   "geo": {
-    "leuvenKm": 25.3,
-    "bearing": 82,
-    "centreKm": 25.3,
-    "bikeMin": 95,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Diest",
-     "km": 9.3
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3470-kortenaken/18EE7",
-     "agency": "SIBOMATOude"
-    }
-   ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -1028,10 +902,8 @@
    "lat": 51.112551,
    "lng": 4.8639285,
    "price": 274000,
-   "bedrooms": 2,
    "living": 83,
    "plot": 841,
-   "epc": "A",
    "epcKwh": 83,
    "year": 1998,
    "renovationYear": 2026,
@@ -1626,7 +1498,6 @@
   {
    "key": "kwerpsebaan|156|3071",
    "type": "house",
-   "subtype": "house",
    "street": "Kwerpsebaan",
    "number": "156",
    "postcode": "3071",
@@ -1640,7 +1511,7 @@
    "epc": "C",
    "year": 1975,
    "facades": 4,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/17c2db65-c914-4e5d-8c73-d0d47a061833/300x300/e2c2361cd9f8f871908405ced6744132.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bc25dbd0-bf48-4851-bc74-1f3d6e3b47e4-1024.jpg",
    "geo": {
     "leuvenKm": 10.3,
     "bearing": -79,
@@ -1656,17 +1527,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3071-erps-kwerps/1S87C",
+     "agency": "ImmProDorp 6, 1933 Sterrebeek"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/erps-kwerps/3071/22050302",
      "agency": "Immpro Real Estate"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-29"
+   "lastSeen": "2026-12-30"
   },
   {
    "key": "overstraat|76|3020",
@@ -1724,22 +1599,20 @@
   {
    "key": "dorpsstraat|200|3078",
    "type": "apartment",
-   "subtype": "duplex",
    "street": "Dorpsstraat",
    "number": "200",
    "postcode": "3078",
-   "town": "Kortenberg",
+   "town": "Meerbeek",
    "lat": 50.8808716,
-   "lng": 4.587136999999999,
+   "lng": 4.587137,
    "price": 425000,
    "bedrooms": 3,
    "living": 157,
    "epc": "B",
    "epcKwh": 151,
    "year": 2005,
-   "renovated": true,
    "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/8a48ed27-63f1-4ced-9154-c9e3911aa9fd/300x300/3143d073d7e428e62583c3aa136a1539.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/6f04bc32-b049-49c6-a93b-354781db5265-1024.jpg",
    "geo": {
     "leuvenKm": 8,
     "bearing": -89,
@@ -1755,17 +1628,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3078-meerbeek/102F1",
+     "agency": "Immo LynnHaachtsesteenweg 517A, 1910 Kampenhout"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/kortenberg/3078/22000758",
      "agency": "Immo Lynn"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-29"
+   "lastSeen": "2026-12-30"
   },
   {
    "key": "frdottermansstraat|1|3060",
@@ -1866,8 +1743,11 @@
    "lat": 50.8285418,
    "lng": 4.7603277,
    "price": 465000,
+   "bedrooms": 2,
    "living": 105,
    "plot": 105,
+   "hasGarden": false,
+   "epc": "A",
    "epcKwh": 80,
    "year": 2017,
    "facades": 2,
@@ -1892,16 +1772,17 @@
      "agency": "Homiés - Verkoop"
     },
     {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bierbeek/3360/21851924",
-     "agency": "HOMIÉS"
-    },
-    {
      "site": "homies",
      "url": "https://homies.be/panden/4450271/",
      "agency": "Homies"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bierbeek/3360/21851924",
+     "agency": "HOMIÉS"
     }
    ],
+   "approxLocation": true,
    "collections": [
     "leuven"
    ],
@@ -3209,54 +3090,6 @@
    "lastSeen": "2026-12-29"
   },
   {
-   "key": "singellaan|19|3545",
-   "type": "apartment",
-   "street": "Singellaan",
-   "number": "19",
-   "postcode": "3545",
-   "town": "Halen",
-   "lat": 50.94782,
-   "lng": 5.108555,
-   "price": 279000,
-   "bedrooms": 3,
-   "living": 130,
-   "epc": "B",
-   "epcKwh": 107,
-   "year": 2010,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/17eb300e-2d8d-458a-be88-90990916bda7-1024.jpg",
-   "geo": {
-    "leuvenKm": 29.6,
-    "bearing": 75,
-    "centreKm": 29.6,
-    "bikeMin": 111,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Schulen",
-     "km": 5.8
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3545-halen/1ANKM",
-     "agency": "Immo Diest - Diest"
-    },
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/21715486",
-     "agency": "Immo Diest"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-30"
-  },
-  {
    "key": "geelsestraat|1|2260",
    "type": "apartment",
    "street": "Geelse Straat",
@@ -3292,6 +3125,50 @@
      "agency": "Heylen Vastgoed"
     }
    ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-30"
+  },
+  {
+   "key": "singellaan|19|3545",
+   "type": "apartment",
+   "street": "Singellaan",
+   "number": "19",
+   "postcode": "3545",
+   "town": "Halen",
+   "lat": 50.94782,
+   "lng": 5.108555,
+   "price": 279000,
+   "bedrooms": 3,
+   "living": 130,
+   "epc": "B",
+   "epcKwh": 107,
+   "year": 2010,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/17eb300e-2d8d-458a-be88-90990916bda7-1024.jpg",
+   "geo": {
+    "leuvenKm": 29.6,
+    "bearing": 75,
+    "centreKm": 29.6,
+    "bikeMin": 111,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 5.8
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/21715486",
+     "agency": "Immo Diest"
+    }
+   ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -3762,12 +3639,11 @@
   {
    "key": "pompert|5|2431",
    "type": "apartment",
-   "subtype": "apartment",
    "street": "Pompert",
    "number": "5",
    "postcode": "2431",
-   "town": "Laakdal",
-   "lat": 51.06765799999999,
+   "town": "Veerle",
+   "lat": 51.067658,
    "lng": 4.9911916,
    "price": 299000,
    "bedrooms": 2,
@@ -3775,9 +3651,8 @@
    "epc": "B",
    "epcKwh": 170,
    "year": 2012,
-   "renovated": true,
    "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/be9893da-f480-4ea1-8ca0-8cf88be4c227/300x300/ed855dec9daa265311bc3792d5de27cf.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/b0ec576b-839f-42aa-832f-5743544cf6fb-1024.jpg",
    "geo": {
     "leuvenKm": 29.2,
     "bearing": 44,
@@ -3793,17 +3668,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
+     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
+   "lastSeen": "2026-12-30"
   },
   {
    "key": "stationsstraat|68|2235",
@@ -4075,53 +3954,6 @@
    "lastSeen": "2026-12-30"
   },
   {
-   "key": "begijnhofplein|1|3545",
-   "type": "apartment",
-   "street": "Begijnhofplein",
-   "number": "1",
-   "postcode": "3545",
-   "town": "Halen",
-   "lat": 50.94917758,
-   "lng": 5.11510134,
-   "price": 310000,
-   "bedrooms": 2,
-   "living": 98,
-   "epc": "B",
-   "epcKwh": 110,
-   "year": 2012,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5f6302ab-813d-4027-b60d-a360d1f4ccd2-1024.jpg",
-   "geo": {
-    "leuvenKm": 30.1,
-    "bearing": 75,
-    "centreKm": 30.1,
-    "bikeMin": 113,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Schulen",
-     "km": 5.3
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3545-halen/1069S",
-     "agency": "SooldHalensebaan 155, 3290 Diest"
-    },
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22014717",
-     "agency": "Soold"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-30"
-  },
-  {
    "key": "micheltheysstraat|15|3290",
    "type": "apartment",
    "street": "Michel Theysstraat",
@@ -4158,6 +3990,49 @@
      "agency": "ERA"
     }
    ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-30"
+  },
+  {
+   "key": "begijnhofplein|1|3545",
+   "type": "apartment",
+   "street": "Begijnhofplein",
+   "number": "1",
+   "postcode": "3545",
+   "town": "Halen",
+   "lat": 50.94917758,
+   "lng": 5.11510134,
+   "price": 310000,
+   "bedrooms": 2,
+   "living": 98,
+   "epc": "B",
+   "epcKwh": 110,
+   "year": 2012,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5f6302ab-813d-4027-b60d-a360d1f4ccd2-1024.jpg",
+   "geo": {
+    "leuvenKm": 30.1,
+    "bearing": 75,
+    "centreKm": 30.1,
+    "bikeMin": 113,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Schulen",
+     "km": 5.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22014717",
+     "agency": "Soold"
+    }
+   ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -5037,6 +4912,7 @@
    "price": 339000,
    "bedrooms": 3,
    "living": 134,
+   "epc": "A",
    "epcKwh": 93,
    "year": 2014,
    "facades": 2,
@@ -6877,6 +6753,11 @@
      "agency": "Homiés - Verkoop"
     },
     {
+     "site": "homies",
+     "url": "https://homies.be/panden/4437468/",
+     "agency": "Homies"
+    },
+    {
      "site": "bondimmo",
      "url": "https://www.bondimmo.be/nl/appartement-te-koop-in-heverlee/7925184",
      "agency": "BOND immo"
@@ -6885,11 +6766,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/heverlee/3001/21798318",
      "agency": "HOMIÉS"
-    },
-    {
-     "site": "homies",
-     "url": "https://homies.be/panden/4437468/",
-     "agency": "Homies"
     }
    ],
    "approxLocation": true,
@@ -7034,6 +6910,53 @@
    "lastSeen": "2026-12-29"
   },
   {
+   "key": "smissestraat|70|2430",
+   "type": "apartment",
+   "street": "Smissestraat",
+   "number": "70",
+   "postcode": "2430",
+   "town": "Vorst",
+   "lat": 51.0800784,
+   "lng": 5.0268928,
+   "price": 385000,
+   "bedrooms": 3,
+   "living": 117,
+   "epc": "A",
+   "epcKwh": 61,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5f9a199a-139d-4ef1-bd18-de2cad24cdc0-1024.jpg",
+   "geo": {
+    "leuvenKm": 31.9,
+    "bearing": 46,
+    "centreKm": 32,
+    "bikeMin": 120,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 8.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
+     "agency": "Immo Point Kempen"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-30"
+  },
+  {
    "key": "sleutelbaan|55|3130",
    "type": "house",
    "street": "Sleutelbaan",
@@ -7127,51 +7050,6 @@
    "lastSeen": "2026-12-29"
   },
   {
-   "key": "smissestraat|70|2430",
-   "type": "apartment",
-   "subtype": "duplex",
-   "street": "Smissestraat",
-   "number": "70",
-   "postcode": "2430",
-   "town": "Laakdal",
-   "lat": 51.0797624,
-   "lng": 5.0278728,
-   "price": 385000,
-   "bedrooms": 3,
-   "living": 117,
-   "epc": "A",
-   "epcKwh": 61,
-   "renovated": true,
-   "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/16834a0e-dfc5-4ee6-8f05-aec5ce912e0e/300x300/c85cf173ff4ea4aa547f712979aa1501.jpg",
-   "geo": {
-    "leuvenKm": 31.9,
-    "bearing": 46,
-    "centreKm": 32,
-    "bikeMin": 120,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Zichem",
-     "km": 8.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
-     "agency": "Immo Point Kempen"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
-  },
-  {
    "key": "tongerlostraat|36|2260",
    "type": "apartment",
    "street": "Tongerlostraat",
@@ -7203,16 +7081,12 @@
    },
    "sources": [
     {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1S82T",
-     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
-    },
-    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westerlo/2260/22051720",
      "agency": "Immo De Groot & Celen BV"
     }
    ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -7985,8 +7859,10 @@
    "bedrooms": 2,
    "living": 90,
    "epc": "A",
+   "epcKwh": 78,
    "year": 2017,
-   "photo": "https://files.zabun.be/upload/3727/images/c786be5fcd0196e2d0abdf5301c8a71c6d01cc5d6e09b8b3908072c699319cb1.jpg",
+   "facades": 2,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/37a52fe5-ee93-4c0c-bf6c-d6f8ecc0b2e0-1024.jpg",
    "geo": {
     "leuvenKm": 8.3,
     "bearing": 25,
@@ -8001,6 +7877,11 @@
     }
    },
    "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3111-wezemaal/1S5KK",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    },
     {
      "site": "janstas",
      "url": "https://immojanstas.be/nl/aanbod/4523844/x",
@@ -8032,6 +7913,7 @@
    "bedrooms": 2,
    "living": 92,
    "plot": 92,
+   "hasGarden": false,
    "epc": "B",
    "epcKwh": 118,
    "year": 2010,
@@ -8057,6 +7939,11 @@
      "agency": "Homiés - Verkoop"
     },
     {
+     "site": "homies",
+     "url": "https://homies.be/panden/4525572/",
+     "agency": "Homies"
+    },
+    {
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
      "agency": "We Invest"
@@ -8065,13 +7952,9 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/heverlee/3001/22029366",
      "agency": "HOMIÉS"
-    },
-    {
-     "site": "homies",
-     "url": "https://homies.be/panden/4525572/",
-     "agency": "Homies"
     }
    ],
+   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
@@ -10428,7 +10311,6 @@
    "bedrooms": 4,
    "living": 207,
    "plot": 1300,
-   "epc": "B",
    "epcKwh": 126,
    "year": 1957,
    "renovationYear": 2026,

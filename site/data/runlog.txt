@@ -1,28 +1,33 @@
-12:18:57 heylen: 3920 pins, 309 in area under the price cap
-12:18:57 heylen: fetching 58 detail pages
-12:18:57 immoweb FAILED: HTTP 403 (blocked?) https://www.immoweb.be/nl/search-results/huis/te-koop?countries=BE&maxPrice=480000&minBedroomCount=2&postalCodes=1320,1390,1910,2220,2221,2222,2223,2230,2235,2260,2270,2430,2431,3000,3001,3010,3012,3018,3020,3040,3050,3051,3052,3053,3054,3060,3061,3070,3071,3078,3080,3110,3111,3118,3120,3128,3130,3150,3200,3201,3202,3210,3211,3212,3220,3221,3270,3271,3272,3290,3293,3294,3360,3370,3380,3381,3384,3390,3391,3450,3460,3461,3470,3471,3472,3473,3545&orderBy=newest&page=1
-12:18:59 ardes: 11 for sale
-12:19:01 janstas: 148 for sale
-12:19:05 marnix: 26 listings, 12 under the price cap
-12:19:05 marnix: fetching 3 detail pages
-12:19:05 weinvest: 672 listings in Belgium, 33 in the area under the price cap
-12:19:05 century21: 206 results under the price cap
-12:19:06 bondimmo: 41 listings, 14 houses/apartments under the price cap
-12:19:06 covas FAILED: fetch failed (UND_ERR_SOCKET) https://www.covas.be/te-koop
-12:19:07 homies FAILED: fetch failed (UND_ERR_SOCKET) https://homies.be/panden/?transaction_type=1&sort=newest&max_price=480000
-12:19:11 immolivit: 78 listings, 28 houses/apartments under the price cap
-12:19:14 era: 81 results, 46 houses/apartments
-12:19:14 era: fetching 3 detail pages
-12:21:05 immoscoop: 516 results
-12:21:05 immoscoop: fetching 61 detail pages
-12:21:37 immoscoop: kept 68 of 353; dropped {"no garden":6,"no price":201,"price":1,"too old":13,"new build":31,"epc":5,"under option":3,"area":15,"bedrooms":10}
-12:21:37 century21: kept 1 of 206; dropped {"bedrooms":184,"epc":20,"area":1}
-12:21:37 era: kept 5 of 46; dropped {"too old":4,"epc":14,"bedrooms":22,"price":1}
-12:21:37 heylen: kept 15 of 309; dropped {"epc":64,"type":127,"bedrooms":18,"new build":33,"too old":4,"area":9,"under option":28,"price":9,"no garden":2}
-12:21:37 janstas: kept 6 of 52; dropped {"bedrooms":17,"area":3,"too old":1,"epc":9,"under option":14,"no garden":2}
-12:21:37 marnix: kept 4 of 12; dropped {"epc":4,"bedrooms":4}
-12:21:37 bondimmo: kept 1 of 14; dropped {"area":2,"epc":4,"new build":1,"under option":2,"bedrooms":4}
-12:21:37 weinvest: kept 5 of 33; dropped {"epc":6,"bedrooms":19,"new build":3}
-12:21:37 immolivit: kept 4 of 28; dropped {"area":3,"epc":8,"bedrooms":8,"no garden":1,"too old":2,"new build":2}
-12:21:37 done: 233 listings [["immoweb","FAILED"],["immoscoop",68],["century21",1],["era",5],["heylen",15],["janstas",6],["marnix",4],["covas","FAILED"],["homies","FAILED"],["bondimmo",1],["weinvest",5],["immolivit",4],["ardes",0]]
-12:21:37 dropped: {"no garden":11,"no price":201,"price":11,"too old":24,"new build":70,"epc":134,"under option":47,"area":33,"bedrooms":286,"type":127}
+14:19:35 heylen: 3921 pins, 309 in area under the price cap
+14:19:35 heylen: fetching 6 detail pages
+14:19:35 immoweb FAILED: HTTP 403 (blocked?) https://www.immoweb.be/nl/search-results/huis/te-koop?countries=BE&maxPrice=480000&minBedroomCount=2&postalCodes=1320,1390,1910,2220,2221,2222,2223,2230,2235,2260,2270,2430,2431,3000,3001,3010,3012,3018,3020,3040,3050,3051,3052,3053,3054,3060,3061,3070,3071,3078,3080,3110,3111,3118,3120,3128,3130,3150,3200,3201,3202,3210,3211,3212,3220,3221,3270,3271,3272,3290,3293,3294,3360,3370,3380,3381,3384,3390,3391,3450,3460,3461,3470,3471,3472,3473,3545&orderBy=newest&page=1
+14:19:35 covas: 25 listings, 1 houses/apartments under the price cap
+14:19:38 ardes: 11 for sale
+14:19:39 janstas: 148 for sale
+14:19:40 bondimmo: 41 listings, 14 houses/apartments under the price cap
+14:19:41 marnix: 26 listings, 12 under the price cap
+14:19:41 marnix: fetching 0 detail pages
+14:19:41 weinvest: 670 listings in Belgium, 33 in the area under the price cap
+14:19:44 century21: 206 results under the price cap
+14:19:45 homies: 57 listings, 36 houses/apartments under the price cap
+14:19:46 immolivit: 78 listings, 28 houses/apartments under the price cap
+  detail error: HTTP 429 (blocked?) https://homies.be/panden/4508049/
+  detail error: HTTP 429 (blocked?) https://homies.be/panden/4506616/
+  detail error: HTTP 429 (blocked?) https://homies.be/panden/4452874/
+14:19:49 era: 81 results, 46 houses/apartments
+14:19:49 era: fetching 0 detail pages
+14:21:25 immoscoop: 516 results
+14:21:25 immoscoop: fetching 7 detail pages
+14:21:29 immoscoop: kept 67 of 352; dropped {"no garden":6,"no price":212,"price":1,"too old":11,"new build":23,"epc":4,"under option":3,"area":15,"bedrooms":10}
+14:21:29 century21: kept 1 of 206; dropped {"bedrooms":184,"epc":20,"area":1}
+14:21:29 era: kept 5 of 46; dropped {"too old":4,"epc":14,"bedrooms":22,"price":1}
+14:21:29 heylen: kept 15 of 309; dropped {"epc":64,"type":127,"bedrooms":18,"new build":33,"too old":4,"area":9,"under option":28,"price":9,"no garden":2}
+14:21:29 janstas: kept 6 of 52; dropped {"bedrooms":17,"area":3,"too old":1,"epc":9,"under option":14,"no garden":2}
+14:21:29 marnix: kept 4 of 12; dropped {"epc":4,"bedrooms":4}
+14:21:29 covas: kept 0 of 1; dropped {"epc":1}
+14:21:29 homies: kept 3 of 32; dropped {"bedrooms":13,"epc":6,"under option":1,"station":1,"new build":8}
+14:21:29 bondimmo: kept 1 of 14; dropped {"area":2,"epc":4,"new build":1,"under option":2,"bedrooms":4}
+14:21:29 weinvest: kept 5 of 33; dropped {"epc":6,"bedrooms":19,"new build":3}
+14:21:29 immolivit: kept 4 of 28; dropped {"area":3,"epc":8,"bedrooms":8,"no garden":1,"too old":2,"new build":2}
+14:21:29 done: 230 listings [["immoweb","FAILED"],["immoscoop",67],["century21",1],["era",5],["heylen",15],["janstas",6],["marnix",4],["covas",0],["homies",3],["bondimmo",1],["weinvest",5],["immolivit",4],["ardes",0]]
+14:21:29 dropped: {"no garden":11,"no price":212,"price":11,"too old":22,"new build":70,"epc":140,"under option":48,"area":33,"bedrooms":299,"type":127,"station":1}
