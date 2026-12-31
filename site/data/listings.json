@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:47:22.101Z",
+ "generatedAt": "2026-12-31T14:33:40.081Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -89,27 +89,27 @@
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 160,
-   "seconds": 136,
+   "requests": 80,
+   "seconds": 101,
    "dropped": {
-    "no garden": 6,
-    "no price": 191,
+    "no garden": 5,
+    "no price": 195,
     "price": 1,
-    "too old": 15,
+    "too old": 12,
     "new build": 23,
-    "epc": 3,
+    "epc": 4,
     "under option": 3,
-    "area": 13,
+    "area": 15,
     "bedrooms": 10
    },
-   "kept": 75,
-   "found": 340
+   "kept": 77,
+   "found": 345
   },
   {
    "name": "century21",
    "ok": true,
    "requests": 8,
-   "seconds": 8,
+   "seconds": 9,
    "dropped": {
     "bedrooms": 184,
     "epc": 20,
@@ -121,8 +121,8 @@
   {
    "name": "era",
    "ok": true,
-   "requests": 26,
-   "seconds": 20,
+   "requests": 15,
+   "seconds": 18,
    "dropped": {
     "too old": 4,
     "epc": 14,
@@ -135,8 +135,8 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 88,
-   "seconds": 32,
+   "requests": 8,
+   "seconds": 5,
    "dropped": {
     "type": 128,
     "under option": 30,
@@ -170,8 +170,8 @@
   {
    "name": "marnix",
    "ok": true,
-   "requests": 10,
-   "seconds": 9,
+   "requests": 7,
+   "seconds": 8,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -182,8 +182,8 @@
   {
    "name": "covas",
    "ok": true,
-   "requests": 2,
-   "seconds": 3,
+   "requests": 1,
+   "seconds": 2,
    "dropped": {
     "epc": 1
    },
@@ -193,21 +193,23 @@
   {
    "name": "homies",
    "ok": true,
-   "requests": 32,
+   "requests": 25,
    "seconds": 18,
    "dropped": {
     "bedrooms": 12,
     "epc": 7,
-    "new build": 6
+    "under option": 1,
+    "station": 1,
+    "new build": 7
    },
-   "kept": 1,
-   "found": 26
+   "kept": 2,
+   "found": 30
   },
   {
    "name": "bondimmo",
    "ok": true,
-   "requests": 8,
-   "seconds": 9,
+   "requests": 5,
+   "seconds": 8,
    "dropped": {
     "area": 2,
     "epc": 4,
@@ -221,8 +223,8 @@
   {
    "name": "weinvest",
    "ok": true,
-   "requests": 12,
-   "seconds": 11,
+   "requests": 7,
+   "seconds": 8,
    "dropped": {
     "epc": 6,
     "bedrooms": 19,
@@ -234,8 +236,8 @@
   {
    "name": "immolivit",
    "ok": true,
-   "requests": 19,
-   "seconds": 17,
+   "requests": 10,
+   "seconds": 15,
    "dropped": {
     "area": 3,
     "too old": 3,
@@ -258,106 +260,19 @@
   }
  ],
  "rejected": {
-  "no garden": 11,
-  "no price": 191,
+  "no garden": 10,
+  "no price": 195,
   "price": 11,
-  "too old": 26,
-  "new build": 73,
-  "epc": 140,
-  "under option": 49,
-  "area": 31,
+  "too old": 23,
+  "new build": 74,
+  "epc": 141,
+  "under option": 50,
+  "area": 33,
   "bedrooms": 297,
-  "type": 128
+  "type": 128,
+  "station": 1
  },
  "listings": [
-  {
-   "key": "wolfsdonksesteenweg|1|2230",
-   "type": "apartment",
-   "street": "Wolfsdonksesteenweg",
-   "number": "1",
-   "postcode": "2230",
-   "town": "Herselt",
-   "lat": 51.05198704,
-   "lng": 4.8807621,
-   "price": 357270,
-   "bedrooms": 2,
-   "living": 97,
-   "epc": "A",
-   "epcKwh": 35,
-   "year": 2021,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/590973cc-0010-4cdc-ba57-db49491e71ef-1024.jpg",
-   "geo": {
-    "leuvenKm": 22.9,
-    "bearing": 33,
-    "centreKm": 23,
-    "bikeMin": 86,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Langdorp",
-     "km": 5.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1B6B4",
-     "agency": "Debaco Immobiliën"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-31",
-   "lastSeen": "2026-12-31"
-  },
-  {
-   "key": "vossekotstraat|124|3271",
-   "type": "house",
-   "street": "Vossekotstraat",
-   "number": "124",
-   "postcode": "3271",
-   "town": "Zichem",
-   "lat": 50.982904,
-   "lng": 4.959018,
-   "price": 450000,
-   "bedrooms": 3,
-   "living": 194,
-   "plot": 601,
-   "epc": "C",
-   "epcKwh": 219,
-   "year": 1960,
-   "renovationYear": 2023,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/72c80abf-16ad-413d-b884-c03f8bf29e7c-1024.jpg",
-   "geo": {
-    "leuvenKm": 21.4,
-    "bearing": 58,
-    "centreKm": 21.5,
-    "bikeMin": 80,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Testelt",
-     "km": 3.1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3271-zichem/105R1",
-     "agency": "Particuliere eigenaar"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-31",
-   "lastSeen": "2026-12-31"
-  },
   {
    "key": "sintjansstraat|62|3118",
    "type": "apartment",
@@ -603,16 +518,12 @@
    },
    "sources": [
     {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2230-herselt/1SAD6",
-     "agency": "Vastgoedpartners Mol"
-    },
-    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/herselt/2230/22086216",
      "agency": "Vastgoedpartners Mol"
     }
    ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -2909,54 +2820,6 @@
    "lastSeen": "2026-12-29"
   },
   {
-   "key": "diestsestraat|182|3270",
-   "type": "house",
-   "street": "Diestsestraat",
-   "number": "182",
-   "postcode": "3270",
-   "town": "Scherpenheuvel",
-   "lat": 50.9787,
-   "lng": 4.9919,
-   "price": 275000,
-   "bedrooms": 4,
-   "living": 225,
-   "plot": 380,
-   "epc": "C",
-   "epcKwh": 272,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/e89544fd-1244-48f7-bfdb-4a5662047d86-1024.jpg",
-   "geo": {
-    "leuvenKm": 23.2,
-    "bearing": 62,
-    "centreKm": 23.2,
-    "bikeMin": 87,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Zichem",
-     "km": 3.1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3270-scherpenheuvel/1SDHJ",
-     "agency": "Immo PersynNoordervest 18, 3270 Scherpenheuvel"
-    },
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
-     "agency": "Immo Persyn"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-31"
-  },
-  {
    "key": "dorpsstraat|98|2221",
    "type": "apartment",
    "street": "Dorpsstraat",
@@ -3085,6 +2948,50 @@
      "agency": "Heylen Vastgoed Heist-op-den-Berg"
     }
    ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-31"
+  },
+  {
+   "key": "diestsestraat|182|3270",
+   "type": "house",
+   "street": "Diestsestraat",
+   "number": "182",
+   "postcode": "3270",
+   "town": "Scherpenheuvel",
+   "lat": 50.9787,
+   "lng": 4.9919,
+   "price": 275000,
+   "bedrooms": 4,
+   "living": 225,
+   "plot": 380,
+   "epc": "C",
+   "epcKwh": 272,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/e89544fd-1244-48f7-bfdb-4a5662047d86-1024.jpg",
+   "geo": {
+    "leuvenKm": 23.2,
+    "bearing": 62,
+    "centreKm": 23.2,
+    "bikeMin": 87,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 3.1
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3270/22072502",
+     "agency": "Immo Persyn"
+    }
+   ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -3719,17 +3626,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2431-veerle/1S6DY",
+     "agency": "Homixx VastgoedWerchtersesteenweg 1, 3150 Haacht"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2431/22044139",
      "agency": "Homixx Vastgoed"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "key": "stationsstraat|68|2235",
@@ -4591,6 +4502,7 @@
    "price": 329000,
    "bedrooms": 2,
    "living": 96,
+   "epc": "A",
    "epcKwh": 39,
    "year": 2018,
    "facades": 3,
@@ -4961,6 +4873,7 @@
    "price": 339000,
    "bedrooms": 3,
    "living": 134,
+   "epc": "A",
    "epcKwh": 93,
    "year": 2014,
    "facades": 2,
@@ -5382,6 +5295,7 @@
    "price": 349000,
    "bedrooms": 2,
    "living": 85,
+   "epc": "B",
    "epcKwh": 116,
    "year": 2012,
    "facades": 3,
@@ -5409,6 +5323,53 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/22061560",
      "agency": "Immo Diest"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-31"
+  },
+  {
+   "key": "grotebaan|70|2235",
+   "type": "apartment",
+   "street": "Grote Baan",
+   "number": "70",
+   "postcode": "2235",
+   "town": "Hulshout",
+   "lat": 51.07706,
+   "lng": 4.785583,
+   "price": 349000,
+   "bedrooms": 2,
+   "living": 87,
+   "epc": "A",
+   "epcKwh": 67,
+   "year": 2020,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/9c781ca5-1076-4033-8374-e59871b9d98f-1024.jpg",
+   "geo": {
+    "leuvenKm": 22.7,
+    "bearing": 15,
+    "centreKm": 22.8,
+    "bikeMin": 86,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Booischot",
+     "km": 4.5
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1JXTQ",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
+     "agency": "Het Vastgoedkantoor Beringen"
     }
    ],
    "collections": [
@@ -5453,50 +5414,6 @@
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/halen/3545/22065324",
      "agency": "ERA Nobis - Herk-de-Stad"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
-  },
-  {
-   "key": "grotebaan|70|2235",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Grote Baan",
-   "number": "70",
-   "postcode": "2235",
-   "town": "HULSHOUT",
-   "lat": 51.0770065,
-   "lng": 4.7855674,
-   "price": 349000,
-   "bedrooms": 2,
-   "living": 87,
-   "epc": "A",
-   "epcKwh": 67,
-   "year": 2020,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/d3606b97-2ea8-4d6a-bee4-e1081846c126/300x300/e584e766a71e3ed91dc07edd7c99c5d2.jpg",
-   "geo": {
-    "leuvenKm": 22.7,
-    "bearing": 15,
-    "centreKm": 22.8,
-    "bikeMin": 86,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.5
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21947033",
-     "agency": "Het Vastgoedkantoor Beringen"
     }
    ],
    "carriedOver": true,
@@ -5927,13 +5844,12 @@
   {
    "key": "kamieldekelverstraat|3|3460",
    "type": "apartment",
-   "subtype": "apartment",
    "street": "Kamiel Dekelverstraat",
    "number": "3",
    "postcode": "3460",
    "town": "Bekkevoort",
-   "lat": 50.9442838,
-   "lng": 4.97737,
+   "lat": 50.94429,
+   "lng": 4.977389,
    "price": 359001,
    "bedrooms": 2,
    "living": 93,
@@ -5941,7 +5857,7 @@
    "epcKwh": 75,
    "year": 2017,
    "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/acf51222-0086-49fc-92cf-ad039c908ccb/300x300/fe02bb0273ebbf7611e507260407a84a.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/9014ffe8-72f3-4bf8-a604-4c883e8fe678-1024.jpg",
    "geo": {
     "leuvenKm": 20.7,
     "bearing": 70,
@@ -5957,17 +5873,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3460-bekkevoort/1M2RS",
+     "agency": "Immo Diest - Diest"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21465391",
      "agency": "Immo Diest"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
+   "lastSeen": "2026-12-31"
   },
   {
    "key": "oudstrijdersstraat|1|3020",
@@ -6068,6 +5988,55 @@
    "lastSeen": "2026-12-31"
   },
   {
+   "key": "kamieldekelverstraat|5|3460",
+   "type": "apartment",
+   "street": "Kamiel Dekelverstraat",
+   "number": "5",
+   "postcode": "3460",
+   "town": "Bekkevoort",
+   "lat": 50.94499,
+   "lng": 4.977086,
+   "price": 365000,
+   "bedrooms": 2,
+   "living": 94,
+   "garden": 80,
+   "epc": "B",
+   "epcKwh": 130,
+   "year": 2018,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/4e44d963-113a-41c6-ba65-4af7a66a8be6-1024.jpg",
+   "geo": {
+    "leuvenKm": 20.7,
+    "bearing": 69,
+    "centreKm": 20.7,
+    "bikeMin": 78,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 6.9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3460-bekkevoort/1PS2D",
+     "agency": "Immo Diest - Diest"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21998324",
+     "agency": "Immo Diest"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-31"
+  },
+  {
    "key": "hoekstraat|33|2221",
    "type": "house",
    "subtype": "house",
@@ -6154,53 +6123,6 @@
    "collections": [
     "mol",
     "leuven"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
-  },
-  {
-   "key": "kamieldekelverstraat|5|3460",
-   "type": "apartment",
-   "subtype": "ground_floor",
-   "street": "Kamiel Dekelverstraat",
-   "number": "5",
-   "postcode": "3460",
-   "town": "BEKKEVOORT",
-   "lat": 50.9450475,
-   "lng": 4.9771202,
-   "price": 365000,
-   "bedrooms": 2,
-   "living": 94,
-   "garden": 80,
-   "hasGarden": true,
-   "epc": "B",
-   "epcKwh": 130,
-   "year": 2018,
-   "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/f3446f23-4bea-4cef-8b66-bb9975ba29b2/300x300/934a6ee636997774d2e8816593d62084.jpg",
-   "geo": {
-    "leuvenKm": 20.7,
-    "bearing": 69,
-    "centreKm": 20.7,
-    "bikeMin": 78,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Zichem",
-     "km": 6.9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/bekkevoort/3460/21998324",
-     "agency": "Immo Diest"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol"
    ],
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-29"
@@ -6483,6 +6405,56 @@
    "lastSeen": "2026-12-31"
   },
   {
+   "key": "stationsstraat|102|2235",
+   "type": "apartment",
+   "street": "Stationsstraat",
+   "number": "102",
+   "postcode": "2235",
+   "town": "Westmeerbeek",
+   "lat": 51.0594153,
+   "lng": 4.82578754,
+   "price": 375000,
+   "bedrooms": 4,
+   "living": 231,
+   "plot": 435,
+   "epc": "B",
+   "epcKwh": 166,
+   "year": 1954,
+   "renovationYear": 2025,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/62ff5aba-2ba9-4260-ba9a-0d1e03653127-1024.jpg",
+   "geo": {
+    "leuvenKm": 21.8,
+    "bearing": 24,
+    "centreKm": 21.9,
+    "bikeMin": 82,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Booischot",
+     "km": 4.4
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-westmeerbeek/1BEAL",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
+     "agency": "Immo De Groot & Celen BV"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-31"
+  },
+  {
    "key": "boudewijnlaan|23|3200",
    "type": "apartment",
    "subtype": "apartment",
@@ -6573,54 +6545,6 @@
    "lastSeen": "2026-12-29"
   },
   {
-   "key": "stationsstraat|102|2235",
-   "type": "apartment",
-   "subtype": "ground_floor",
-   "street": "Stationsstraat",
-   "number": "102",
-   "postcode": "2235",
-   "town": "Westmeerbeek",
-   "lat": 51.0594239,
-   "lng": 4.8257822,
-   "price": 375000,
-   "bedrooms": 4,
-   "living": 231,
-   "garden": 435,
-   "hasGarden": true,
-   "epc": "B",
-   "epcKwh": 166,
-   "year": 1954,
-   "renovated": true,
-   "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/d3837a1b-adf7-4a2a-bef0-d174b7c66ac6/300x300/4e238702d4885072976693b0242694ef.jpg",
-   "geo": {
-    "leuvenKm": 21.8,
-    "bearing": 24,
-    "centreKm": 21.9,
-    "bikeMin": 82,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 4.4
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westmeerbeek/2235/21929739",
-     "agency": "Immo De Groot & Celen BV"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
-  },
-  {
    "key": "leeuwerikenstraat|57|3001",
    "type": "apartment",
    "street": "Leeuwerikenstraat",
@@ -6672,13 +6596,12 @@
   {
    "key": "grotebaan|250|2235",
    "type": "apartment",
-   "subtype": "apartment",
    "street": "Grote Baan",
    "number": "250",
    "postcode": "2235",
-   "town": "HULSHOUT",
-   "lat": 51.0731169,
-   "lng": 4.8017465,
+   "town": "Hulshout",
+   "lat": 51.0730495,
+   "lng": 4.80134928,
    "price": 379000,
    "bedrooms": 3,
    "living": 144,
@@ -6686,7 +6609,7 @@
    "epcKwh": 61,
    "year": 2021,
    "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/36ca24c0-b479-4e78-b641-a160f7fc52ea/300x300/e9156d73d5f9f4b27b3f73b5f1afccb5.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/e17a92d4-3014-4e0f-b917-3b35a7443e9f-1024.jpg",
    "geo": {
     "leuvenKm": 22.6,
     "bearing": 18,
@@ -6702,17 +6625,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2235-hulshout/1182K",
+     "agency": "Dupont Vastgoed"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/hulshout/2235/21926592",
      "agency": "Dupont Vastgoed"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
+   "lastSeen": "2026-12-31"
   },
   {
    "key": "torenstraat|14|3380",
@@ -6953,6 +6880,53 @@
    "lastSeen": "2026-12-29"
   },
   {
+   "key": "smissestraat|70|2430",
+   "type": "apartment",
+   "street": "Smissestraat",
+   "number": "70",
+   "postcode": "2430",
+   "town": "Vorst",
+   "lat": 51.0800784,
+   "lng": 5.0268928,
+   "price": 385000,
+   "bedrooms": 3,
+   "living": 117,
+   "epc": "A",
+   "epcKwh": 61,
+   "facades": 3,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5f9a199a-139d-4ef1-bd18-de2cad24cdc0-1024.jpg",
+   "geo": {
+    "leuvenKm": 31.9,
+    "bearing": 46,
+    "centreKm": 32,
+    "bikeMin": 120,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Zichem",
+     "km": 8.6
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2430-vorst/1N07C",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
+     "agency": "Immo Point Kempen"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-31"
+  },
+  {
    "key": "sleutelbaan|55|3130",
    "type": "house",
    "street": "Sleutelbaan",
@@ -6999,49 +6973,6 @@
    ],
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-31"
-  },
-  {
-   "key": "smissestraat|70|2430",
-   "type": "apartment",
-   "street": "Smissestraat",
-   "number": "70",
-   "postcode": "2430",
-   "town": "Vorst",
-   "lat": 51.0800784,
-   "lng": 5.0268928,
-   "price": 385000,
-   "bedrooms": 3,
-   "living": 117,
-   "epc": "A",
-   "epcKwh": 61,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5f9a199a-139d-4ef1-bd18-de2cad24cdc0-1024.jpg",
-   "geo": {
-    "leuvenKm": 31.9,
-    "bearing": 46,
-    "centreKm": 32,
-    "bikeMin": 120,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Zichem",
-     "km": 8.6
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/laakdal/2430/21430504",
-     "agency": "Immo Point Kempen"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-30"
   },
   {
    "key": "galissenstraat|4|3270",
@@ -7406,55 +7337,6 @@
    "lastSeen": "2026-12-29"
   },
   {
-   "key": "tieltsebaan|21|3272",
-   "type": "house",
-   "street": "Tieltsebaan",
-   "number": "21",
-   "postcode": "3272",
-   "town": "Messelbroek",
-   "lat": 50.98607945,
-   "lng": 4.93597303,
-   "price": 395000,
-   "bedrooms": 2,
-   "living": 314,
-   "plot": 1646,
-   "epc": "C",
-   "epcKwh": 289,
-   "year": 1993,
-   "facades": 4,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/03792061-374b-451a-adcb-b88a6632b19d-1024.jpg",
-   "geo": {
-    "leuvenKm": 20.3,
-    "bearing": 54,
-    "centreKm": 20.3,
-    "bikeMin": 76,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Testelt",
-     "km": 2.7
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3272-messelbroek/1S9B6",
-     "agency": "Dupont Vastgoed"
-    },
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
-     "agency": "Dupont Vastgoed"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-31"
-  },
-  {
    "key": "tervuursevest|23|3001",
    "type": "apartment",
    "street": "Tervuursevest",
@@ -7551,6 +7433,51 @@
      "agency": "Buytaert Immo Consulting"
     }
    ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-31"
+  },
+  {
+   "key": "tieltsebaan|21|3272",
+   "type": "house",
+   "street": "Tieltsebaan",
+   "number": "21",
+   "postcode": "3272",
+   "town": "Messelbroek",
+   "lat": 50.98607945,
+   "lng": 4.93597303,
+   "price": 395000,
+   "bedrooms": 2,
+   "living": 314,
+   "plot": 1646,
+   "epc": "C",
+   "epcKwh": 289,
+   "year": 1993,
+   "facades": 4,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/03792061-374b-451a-adcb-b88a6632b19d-1024.jpg",
+   "geo": {
+    "leuvenKm": 20.3,
+    "bearing": 54,
+    "centreKm": 20.3,
+    "bikeMin": 76,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Testelt",
+     "km": 2.7
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/scherpenheuvel-zichem/3272/22070734",
+     "agency": "Dupont Vastgoed"
+    }
+   ],
+   "carriedOver": true,
    "collections": [
     "mol"
    ],
@@ -7955,6 +7882,7 @@
    "bedrooms": 2,
    "living": 92,
    "plot": 92,
+   "hasGarden": false,
    "epc": "B",
    "epcKwh": 118,
    "year": 2010,
@@ -7980,6 +7908,11 @@
      "agency": "Homiés - Verkoop"
     },
     {
+     "site": "homies",
+     "url": "https://homies.be/panden/4525572/",
+     "agency": "Homies"
+    },
+    {
      "site": "weinvest",
      "url": "https://weinvest.be/nl-BE/property/for-sale/leuven-heverlee/apartment/173865",
      "agency": "We Invest"
@@ -7990,6 +7923,7 @@
      "agency": "HOMIÉS"
     }
    ],
+   "approxLocation": true,
    "collections": [
     "mol",
     "leuven"
