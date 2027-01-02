@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T11:49:12.429Z",
+ "generatedAt": "2027-01-02T13:46:02.088Z",
  "criteria": {
   "maxPrice": 480000,
   "minPrice": 50000,
@@ -89,21 +89,21 @@
   {
    "name": "immoscoop",
    "ok": true,
-   "requests": 80,
-   "seconds": 107,
+   "requests": 73,
+   "seconds": 102,
    "dropped": {
-    "no garden": 8,
-    "no price": 202,
+    "no garden": 7,
+    "no price": 186,
     "price": 1,
-    "too old": 18,
-    "new build": 19,
-    "epc": 4,
+    "too old": 17,
+    "new build": 29,
+    "epc": 1,
     "under option": 3,
-    "area": 13,
+    "area": 14,
     "bedrooms": 8
    },
-   "kept": 68,
-   "found": 344
+   "kept": 71,
+   "found": 337
   },
   {
    "name": "century21",
@@ -135,8 +135,8 @@
   {
    "name": "heylen",
    "ok": true,
-   "requests": 1,
-   "seconds": 2,
+   "requests": 2,
+   "seconds": 3,
    "dropped": {
     "type": 127,
     "under option": 29,
@@ -155,7 +155,7 @@
    "name": "janstas",
    "ok": true,
    "requests": 2,
-   "seconds": 4,
+   "seconds": 6,
    "dropped": {
     "bedrooms": 17,
     "area": 3,
@@ -171,7 +171,7 @@
    "name": "marnix",
    "ok": true,
    "requests": 7,
-   "seconds": 9,
+   "seconds": 8,
    "dropped": {
     "epc": 4,
     "bedrooms": 4
@@ -231,7 +231,7 @@
    "name": "immolivit",
    "ok": true,
    "requests": 10,
-   "seconds": 12,
+   "seconds": 11,
    "dropped": {
     "area": 3,
     "too old": 3,
@@ -254,18 +254,61 @@
   }
  ],
  "rejected": {
-  "no garden": 13,
-  "no price": 202,
+  "no garden": 12,
+  "no price": 186,
   "price": 11,
-  "too old": 29,
-  "new build": 63,
-  "epc": 133,
+  "too old": 28,
+  "new build": 73,
+  "epc": 130,
   "under option": 48,
-  "area": 31,
+  "area": 32,
   "bedrooms": 283,
   "type": 127
  },
  "listings": [
+  {
+   "key": "leuvensesteenweg|178|3390",
+   "type": "apartment",
+   "street": "Leuvensesteenweg",
+   "number": "178",
+   "postcode": "3390",
+   "town": "Sint-Joris-Winge",
+   "lat": 50.91052532,
+   "lng": 4.8868407,
+   "price": 310320,
+   "bedrooms": 2,
+   "living": 82,
+   "plot": 7718,
+   "epc": "A",
+   "epcKwh": 50,
+   "year": 2024,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/bb1fc2b6-2d98-4aab-bb31-1b83162114d0-1024.jpg",
+   "geo": {
+    "leuvenKm": 13.5,
+    "bearing": 75,
+    "centreKm": 13.5,
+    "bikeMin": 51,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Vertrijk",
+     "km": 9
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3390-sint-joris-winge/1P675",
+     "agency": "Immo 3000"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02"
+  },
   {
    "key": "sintjansstraat|62|3118",
    "type": "apartment",
@@ -309,83 +352,40 @@
    "lastSeen": "2027-01-02"
   },
   {
-   "key": "dorpsstraat|151|2221",
-   "type": "house",
-   "street": "Dorpsstraat",
-   "number": "151",
-   "postcode": "2221",
-   "town": "Booischot",
-   "lat": 51.0517605,
-   "lng": 4.7671895,
-   "price": 429000,
-   "bedrooms": 4,
-   "plot": 945,
-   "epc": "B",
-   "epcKwh": 184,
-   "year": 1990,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/e058997e-897c-4439-913d-4d901b57006e-1024.jpg",
-   "geo": {
-    "leuvenKm": 19.7,
-    "bearing": 14,
-    "centreKm": 19.8,
-    "bikeMin": 74,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 1.7
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2221-booischot/109ED",
-     "agency": "Wijns - Berlaar"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2027-01-02",
-   "lastSeen": "2027-01-02"
-  },
-  {
-   "key": "wiekevorstsesteenweg|9|2220",
-   "type": "house",
-   "street": "Wiekevorstsesteenweg",
-   "number": "9",
-   "postcode": "2220",
-   "town": "Heist-Op-Den-Berg",
-   "lat": 51.083061,
-   "lng": 4.774572,
-   "price": 449000,
+   "key": "geelsestraat|4|2260",
+   "type": "apartment",
+   "street": "Geelse straat",
+   "number": "4",
+   "postcode": "2260",
+   "town": "Westerlo",
+   "lat": 51.1076161,
+   "lng": 4.9188999,
+   "price": 395000,
    "bedrooms": 3,
-   "living": 167,
-   "plot": 489,
+   "living": 133,
+   "plot": 1180,
    "epc": "A",
-   "epcKwh": 0,
-   "year": 2024,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/5670b8c2-da43-47c9-a0f4-2dab23907810-1024.jpg",
+   "epcKwh": 28,
+   "year": 2021,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/dcb79d38-18af-41c3-956d-28b309b591b1-1024.jpg",
    "geo": {
-    "leuvenKm": 23.2,
-    "bearing": 13,
-    "centreKm": 23.3,
-    "bikeMin": 87,
+    "leuvenKm": 29.6,
+    "bearing": 31,
+    "centreKm": 29.7,
+    "bikeMin": 111,
     "inMol": true,
     "nearLeuven": false,
     "inArea": true,
     "station": {
-     "name": "Heist-op-den-Berg",
-     "km": 4.7
+     "name": "Olen",
+     "km": 7.5
     }
    },
    "sources": [
     {
      "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2220-heist-op-den-berg/1IBC9",
-     "agency": "Hillewaere - Heist-op-den-Berg"
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1LD1E",
+     "agency": "Immo Point VleugelsPastoor"
     }
    ],
    "collections": [
@@ -616,51 +616,6 @@
    "lastSeen": "2027-01-02"
   },
   {
-   "key": "heirbaan|28|3450",
-   "type": "house",
-   "street": "Heirbaan",
-   "number": "28",
-   "postcode": "3450",
-   "town": "Geetbets",
-   "lat": 50.8915942,
-   "lng": 5.0988511,
-   "price": 329000,
-   "bedrooms": 2,
-   "living": 140,
-   "plot": 1976,
-   "epc": "A",
-   "epcKwh": 87,
-   "year": 1949,
-   "renovationYear": 2024,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/c0aa0ced-0a9c-4027-a22f-db9b855157fd-1024.jpg",
-   "geo": {
-    "leuvenKm": 28,
-    "bearing": 87,
-    "centreKm": 27.9,
-    "bikeMin": 105,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Sint-Truiden",
-     "km": 9.9
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1SAYM",
-     "agency": "Ontdek wat haalbaar lijkt voor jou"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2027-01-02"
-  },
-  {
    "key": "notelarenweg|45|3020",
    "type": "apartment",
    "subtype": "service_flat",
@@ -706,50 +661,6 @@
    ],
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-29"
-  },
-  {
-   "key": "kwadestraat|80|3450",
-   "type": "house",
-   "street": "Kwadestraat",
-   "number": "80",
-   "postcode": "3450",
-   "town": "Geetbets",
-   "lat": 50.90517,
-   "lng": 5.11529,
-   "price": 430000,
-   "bedrooms": 3,
-   "living": 203,
-   "plot": 882,
-   "garden": 652,
-   "epc": "A",
-   "epcKwh": 0,
-   "facades": 3,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/f4b0b5e3-0264-41b4-9cf0-400116e1943c-1024.jpg",
-   "geo": {
-    "leuvenKm": 29.2,
-    "bearing": 84,
-    "centreKm": 29.2,
-    "bikeMin": 110,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Schulen",
-     "km": 8.2
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/3450-geetbets/1G04J",
-     "agency": "Swevers Vastgoed - Beringen"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2027-01-02"
   },
   {
    "key": "vissegatstraat|128|3071",
@@ -987,8 +898,10 @@
    "lat": 51.112551,
    "lng": 4.8639285,
    "price": 274000,
+   "bedrooms": 2,
    "living": 83,
    "plot": 841,
+   "epc": "A",
    "epcKwh": 83,
    "year": 1998,
    "renovationYear": 2026,
@@ -1612,17 +1525,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3071-erps-kwerps/1S87C",
+     "agency": "ImmProDorp 6, 1933 Sterrebeek"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/erps-kwerps/3071/22050302",
      "agency": "Immpro Real Estate"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "leuven"
    ],
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "key": "overstraat|76|3020",
@@ -4560,6 +4477,54 @@
    "lastSeen": "2026-12-29"
   },
   {
+   "key": "binkomstraat|1|3210",
+   "type": "apartment",
+   "street": "Binkomstraat",
+   "number": "1",
+   "postcode": "3210",
+   "town": "Lubbeek",
+   "lat": 50.8811074,
+   "lng": 4.8622674,
+   "price": 329000,
+   "bedrooms": 2,
+   "living": 98,
+   "epc": "B",
+   "epcKwh": 185,
+   "year": 1992,
+   "facades": 2,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/51369098-e1a4-4181-9fa4-818b4140d545-1024.jpg",
+   "geo": {
+    "leuvenKm": 11.4,
+    "bearing": 89,
+    "centreKm": 11.3,
+    "bikeMin": 42,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Vertrijk",
+     "km": 5.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3210-lubbeek/1O0CP",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/lubbeek/3210/21959275",
+     "agency": "GVE Immobilien"
+    }
+   ],
+   "collections": [
+    "mol"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2027-01-02"
+  },
+  {
    "key": "langestraat|15|2235",
    "type": "apartment",
    "street": "Langestraat",
@@ -4605,52 +4570,6 @@
    ],
    "firstSeen": "2026-12-21",
    "lastSeen": "2027-01-02"
-  },
-  {
-   "key": "binkomstraat|1|3210",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Binkomstraat",
-   "number": "1",
-   "postcode": "3210",
-   "town": "Lubbeek",
-   "lat": 50.88186570000001,
-   "lng": 4.843156,
-   "price": 329000,
-   "bedrooms": 2,
-   "living": 98,
-   "epc": "B",
-   "epcKwh": 185,
-   "year": 1992,
-   "facades": 2,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/7e41435c-48ba-4d69-8789-612b6962e36b/300x300/7ac9770b03f8557d9955087af8c10396.jpg",
-   "geo": {
-    "leuvenKm": 10,
-    "bearing": 89,
-    "centreKm": 10,
-    "bikeMin": 37,
-    "inMol": true,
-    "nearLeuven": true,
-    "inArea": true,
-    "station": {
-     "name": "Vertrijk",
-     "km": 5.1
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/lubbeek/3210/21959275",
-     "agency": "GVE Immobilien"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol",
-    "leuven"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
   },
   {
    "key": "plattelostraat|272|3010",
@@ -5998,54 +5917,6 @@
    "lastSeen": "2027-01-02"
   },
   {
-   "key": "hoekstraat|33|2221",
-   "type": "house",
-   "street": "Hoekstraat",
-   "number": "33",
-   "postcode": "2221",
-   "town": "Booischot",
-   "lat": 51.04718,
-   "lng": 4.779865,
-   "price": 365000,
-   "bedrooms": 3,
-   "living": 158,
-   "plot": 344,
-   "epc": "C",
-   "epcKwh": 229,
-   "facades": 2,
-   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/93244316-80b1-4d91-8ad5-d0bc4917301c-1024.jpg",
-   "geo": {
-    "leuvenKm": 19.4,
-    "bearing": 17,
-    "centreKm": 19.5,
-    "bikeMin": 73,
-    "inMol": true,
-    "nearLeuven": false,
-    "inArea": true,
-    "station": {
-     "name": "Booischot",
-     "km": 1.2
-    }
-   },
-   "sources": [
-    {
-     "site": "immoscoop",
-     "url": "https://www.immoscoop.be/te-koop/2221-booischot/1MAZR",
-     "agency": "C&M Vastgoed - Heist-op-den-Berg"
-    },
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/booischot/2221/21982852",
-     "agency": "C&M Vastgoed"
-    }
-   ],
-   "collections": [
-    "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2027-01-02"
-  },
-  {
    "key": "burgemeesterstanislasderijcklaan|54|3001",
    "type": "apartment",
    "street": "Burgemeester Stanislas De Rijcklaan",
@@ -6089,6 +5960,50 @@
    "collections": [
     "mol",
     "leuven"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2027-01-02"
+  },
+  {
+   "key": "hoekstraat|33|2221",
+   "type": "house",
+   "street": "Hoekstraat",
+   "number": "33",
+   "postcode": "2221",
+   "town": "Booischot",
+   "lat": 51.04718,
+   "lng": 4.779865,
+   "price": 365000,
+   "bedrooms": 3,
+   "living": 158,
+   "plot": 344,
+   "epc": "C",
+   "epcKwh": 229,
+   "facades": 2,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/93244316-80b1-4d91-8ad5-d0bc4917301c-1024.jpg",
+   "geo": {
+    "leuvenKm": 19.4,
+    "bearing": 17,
+    "centreKm": 19.5,
+    "bikeMin": 73,
+    "inMol": true,
+    "nearLeuven": false,
+    "inArea": true,
+    "station": {
+     "name": "Booischot",
+     "km": 1.2
+    }
+   },
+   "sources": [
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/booischot/2221/21982852",
+     "agency": "C&M Vastgoed"
+    }
+   ],
+   "carriedOver": true,
+   "collections": [
+    "mol"
    ],
    "firstSeen": "2026-12-21",
    "lastSeen": "2027-01-02"
@@ -7065,6 +6980,54 @@
    "lastSeen": "2026-12-29"
   },
   {
+   "key": "kortestraat|1|3210",
+   "type": "apartment",
+   "street": "Kortestraat",
+   "number": "1",
+   "postcode": "3210",
+   "town": "Linden",
+   "lat": 50.8936836,
+   "lng": 4.7740876,
+   "price": 389000,
+   "bedrooms": 3,
+   "living": 125,
+   "epc": "B",
+   "epcKwh": 121,
+   "year": 2011,
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/79e78136-ae24-4eb6-8db6-788af96cb823-1024.jpg",
+   "geo": {
+    "leuvenKm": 5.4,
+    "bearing": 73,
+    "centreKm": 5.4,
+    "bikeMin": 20,
+    "inMol": true,
+    "nearLeuven": true,
+    "inArea": true,
+    "station": {
+     "name": "Leuven",
+     "km": 4.3
+    }
+   },
+   "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3210-linden/108OQ",
+     "agency": "Immo De DijleTervuursesteenweg 353/1, 3000 Leuven"
+    },
+    {
+     "site": "immoweb",
+     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/linden/3210/22030441",
+     "agency": "Immo De Dijle"
+    }
+   ],
+   "collections": [
+    "mol",
+    "leuven"
+   ],
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2027-01-02"
+  },
+  {
    "key": "tongerlostraat|36|2260",
    "type": "apartment",
    "street": "Tongerlostraat",
@@ -7096,17 +7059,21 @@
    },
    "sources": [
     {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/2260-westerlo/1S82T",
+     "agency": "De Groot & CelenKerkplein 1, 2260 Westerlo"
+    },
+    {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/westerlo/2260/22051720",
      "agency": "Immo De Groot & Celen BV"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "mol"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2027-01-02"
   },
   {
    "key": "pandputweg|23|3545",
@@ -7152,51 +7119,6 @@
    "carriedOver": true,
    "collections": [
     "mol"
-   ],
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
-  },
-  {
-   "key": "kortestraat|1|3210",
-   "type": "apartment",
-   "subtype": "apartment",
-   "street": "Kortestraat",
-   "number": "1",
-   "postcode": "3210",
-   "town": "Linden",
-   "lat": 50.8936836,
-   "lng": 4.774087600000001,
-   "price": 389000,
-   "bedrooms": 3,
-   "living": 125,
-   "epc": "B",
-   "epcKwh": 121,
-   "year": 2011,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/297b3c85-a1de-4388-a772-8279cc699489/300x300/b1eda92edf8d60902dfd1cb52dff4e8a.jpg",
-   "geo": {
-    "leuvenKm": 5.4,
-    "bearing": 73,
-    "centreKm": 5.4,
-    "bikeMin": 20,
-    "inMol": true,
-    "nearLeuven": true,
-    "inArea": true,
-    "station": {
-     "name": "Leuven",
-     "km": 4.3
-    }
-   },
-   "sources": [
-    {
-     "site": "immoweb",
-     "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/linden/3210/22030441",
-     "agency": "Immo De Dijle"
-    }
-   ],
-   "carriedOver": true,
-   "collections": [
-    "mol",
-    "leuven"
    ],
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-29"
@@ -9042,49 +8964,51 @@
   {
    "key": "staatsbaan|104|3210",
    "type": "apartment",
-   "subtype": "ground_floor",
    "street": "Staatsbaan",
    "number": "104",
    "postcode": "3210",
    "town": "Lubbeek",
-   "lat": 50.8950456,
-   "lng": 4.8170553,
+   "lat": 50.89229,
+   "lng": 4.800013,
    "price": 429000,
    "bedrooms": 2,
    "living": 90,
    "epc": "A",
    "epcKwh": 41,
    "year": 2021,
-   "renovated": true,
    "facades": 3,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/015753b6-d658-4ee7-a026-82ccce0ff2db/300x300/b7f33b2e9a85341e69cad3a498c033f2.jpg",
+   "photo": "https://d3bxv7ictuaqp8.cloudfront.net/adc96285-49a9-488d-9b60-7b89136ad0dd-1024.jpg",
    "geo": {
-    "leuvenKm": 8.3,
-    "bearing": 78,
-    "centreKm": 8.3,
-    "bikeMin": 31,
+    "leuvenKm": 7.1,
+    "bearing": 79,
+    "centreKm": 7.1,
+    "bikeMin": 27,
     "inMol": true,
     "nearLeuven": true,
     "inArea": true,
     "station": {
-     "name": "Vertrijk",
-     "km": 6.7
+     "name": "Leuven",
+     "km": 6
     }
    },
    "sources": [
+    {
+     "site": "immoscoop",
+     "url": "https://www.immoscoop.be/te-koop/3210-lubbeek/168SM",
+     "agency": "Ontdek wat haalbaar lijkt voor jou"
+    },
     {
      "site": "immoweb",
      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/lubbeek/3210/21956416",
      "agency": "Century 21 Connect"
     }
    ],
-   "carriedOver": true,
    "collections": [
     "mol",
     "leuven"
    ],
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-29"
+   "lastSeen": "2027-01-02"
   },
   {
    "key": "astridstraat|15|3120",
@@ -10762,7 +10686,6 @@
    "bedrooms": 4,
    "living": 257,
    "plot": 1019,
-   "epc": "C",
    "epcKwh": 286,
    "year": 1972,
    "facades": 4,
